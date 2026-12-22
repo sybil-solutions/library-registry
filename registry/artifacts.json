@@ -3384,6 +3384,31 @@
       }
     ]
   },
+  "woman-in-white": {
+    "artifactSha256": "0b355f05e72c48878baebf9aa63ec13cb6b0d2fe74d1ba4e4148639ebc8e5fff",
+    "files": [
+      {
+        "path": "data/woman-in-white/all.json",
+        "bytes": 1440901,
+        "sha256": "890d15211bdb448871766a477bdcab1dd943ef94abddadc1eb5ac21c539e40c1"
+      },
+      {
+        "path": "data/woman-in-white/meta.json",
+        "bytes": 4570,
+        "sha256": "92d001cfbf5d19cff24c41839681c3e92a58ee8d2845be095a9ccd6411468de0"
+      },
+      {
+        "path": "data/woman-in-white/woman-in-white.json",
+        "bytes": 1436362,
+        "sha256": "a12fc1da31ff57c59a5f001a44ff4cb2aca71adc27fe50ae14b74de2a88240e7"
+      },
+      {
+        "path": "assets/covers/woman-in-white.jpg",
+        "bytes": 17207,
+        "sha256": "9bc2598a1da43f9d5f40e8ea97c5fce8c614cff97b35dc79d1051af1efff2e7b"
+      }
+    ]
+  },
   "wuthering-heights": {
     "artifactSha256": "3a1ad30233646577c0ff3dd5218b9ef32889e87f13d0c9f4775ca51a1e7f7ce4",
     "files": [

@@ -1,0 +1,37 @@
+{
+  "id": "woman-in-white",
+  "book": "woman-in-white",
+  "title": "The Woman in White",
+  "author": "Wilkie Collins",
+  "translator": "",
+  "written": "1859–1860",
+  "pages": 600,
+  "parts": 63,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 42,
+  "cover": "assets/covers/woman-in-white.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/583",
+  "license": "Public domain in the USA · Project Gutenberg #583",
+  "description": "Wilkie Collins’s complete Gothic sensation novel, told through the interlocking narratives of Walter Hartright, Marian Halcombe, and their witnesses as they uncover the conspiracy surrounding the woman in white.",
+  "downloadUrl": "",
+  "sourceSha256": "d4f2546d9fbf4e1115d47e1cf4777ef26416088f525654ff1f091ef3feee5ec2",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #583. Wilkie Collins’s novel was first published in 1859–1860 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Wilkie Collins’s complete Gothic sensation novel, told through the interlocking narratives of Walter Hartright, Marian Halcombe, and their witnesses as they uncover the conspiracy surrounding the woman in white.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #583",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #583. Wilkie Collins’s novel was first published in 1859–1860 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/583",
+  "artifactSha256": "0b355f05e72c48878baebf9aa63ec13cb6b0d2fe74d1ba4e4148639ebc8e5fff",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/583",
+    "revision": "",
+    "sha256": "d4f2546d9fbf4e1115d47e1cf4777ef26416088f525654ff1f091ef3feee5ec2"
+  }
+}

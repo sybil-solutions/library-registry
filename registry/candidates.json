@@ -716,6 +716,27 @@
         "The Republic of Plato is the longest",
         "pilgrimage of a thousand years"
       ]
+    },
+    {
+      "id": "woman-in-white",
+      "pg": 583,
+      "title": "The Woman in White",
+      "author": "Wilkie Collins",
+      "pages": 600,
+      "written": "1859–1860",
+      "group": "dark",
+      "rank": 42,
+      "translator": "",
+      "profile": "registry-v7-custom",
+      "description": "Wilkie Collins’s complete Gothic sensation novel, told through the interlocking narratives of Walter Hartright, Marian Halcombe, and their witnesses as they uncover the conspiracy surrounding the woman in white.",
+      "reason": "A landmark English sensation novel beside the library’s Gothic and psychological fiction shelf.",
+      "status": "accepted",
+      "expect": [
+        63,
+        "The Story Begun by Walter Hartright",
+        "This is the story of what a Woman’s patience can endure",
+        "let Marian end our Story"
+      ]
     }
   ],
   "accepted": [],
