@@ -1,0 +1,37 @@
+{
+  "id": "leopardi-essays-dialogues",
+  "book": "leopardi-essays-dialogues",
+  "title": "Essays and Dialogues",
+  "author": "Giacomo Leopardi",
+  "written": "1824–1834",
+  "pages": 216,
+  "parts": 25,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 32,
+  "cover": "assets/covers/leopardi-essays-dialogues.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/52356",
+  "license": "Public domain in the USA · Project Gutenberg #52356",
+  "translator": "Charles Edwardes",
+  "description": "All twenty-four Operette morali and the Biographical Sketch in Charles Edwardes’s 1882 public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #52356. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "All twenty-four Operette morali and the Biographical Sketch in Charles Edwardes’s 1882 public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #52356",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #52356. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/52356",
+  "artifactSha256": "2f89f9975be2607e7b2e3a6115cee7a1eba5e54d10bbdfb2e0540b8a09bc699d",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/52356",
+    "revision": "",
+    "sha256": ""
+  }
+}

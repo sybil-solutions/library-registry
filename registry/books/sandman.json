@@ -1,0 +1,37 @@
+{
+  "id": "sandman",
+  "book": "sandman",
+  "title": "The Sandman",
+  "author": "E. T. A. Hoffmann",
+  "written": "1816",
+  "pages": 40,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 6,
+  "cover": "assets/covers/sandman.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/31377",
+  "license": "Public domain in the USA",
+  "translator": "J. T. Bealby",
+  "description": "The complete story and footnotes from Weird Tales, vol. I, 1885.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete story and footnotes from Weird Tales, vol. I, 1885.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/31377",
+  "artifactSha256": "0f9de26995bc3f8949de59ce97b144fd138ab00c04590f6ed0aaad2e9be3cf33",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/31377",
+    "revision": "",
+    "sha256": ""
+  }
+}

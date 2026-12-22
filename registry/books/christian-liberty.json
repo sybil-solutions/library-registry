@@ -1,0 +1,37 @@
+{
+  "id": "christian-liberty",
+  "book": "christian-liberty",
+  "title": "Concerning Christian Liberty",
+  "author": "Martin Luther",
+  "written": "1520",
+  "pages": 45,
+  "parts": 2,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 20,
+  "cover": "assets/covers/christian-liberty.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1911",
+  "license": "Public domain in the USA · Project Gutenberg #1911",
+  "translator": "R. S. Grignon",
+  "description": "The complete Grignon translation with the dedicatory letter to Pope Leo X followed by Concerning Christian Liberty. No invented chapter divisions.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1911. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete Grignon translation with the dedicatory letter to Pope Leo X followed by Concerning Christian Liberty. No invented chapter divisions.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1911",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1911. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1911",
+  "artifactSha256": "28efaf93555ae01f1e5e8fd7e5fb017d084176694ab1313e19f4b4ecab53a27d",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1911",
+    "revision": "",
+    "sha256": ""
+  }
+}

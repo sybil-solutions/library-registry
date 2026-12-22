@@ -1,0 +1,38 @@
+{
+  "id": "hunger-artist",
+  "book": "hunger-artist",
+  "title": "A Hunger Artist",
+  "author": "Franz Kafka",
+  "written": "1922",
+  "pages": 40,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 20,
+  "cover": "",
+  "sourceUrl": "https://www.kafka.org/translations/english/a-hunger-artist-transl-by-ian-johnston/",
+  "license": "Public-domain declaration by the translator, released October 2003",
+  "translator": "Ian Johnston",
+  "description": "The complete A Hunger Artist, released by Ian Johnston for public-domain reuse.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public-domain declaration by the translator, released October 2003. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete A Hunger Artist, released by Ian Johnston for public-domain reuse.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain declaration by the translator, released October 2003",
+    "jurisdiction": "US",
+    "basis": "Public-domain declaration by the translator, released October 2003. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.kafka.org/translations/english/a-hunger-artist-transl-by-ian-johnston/",
+  "artifactSha256": "7d16ee109a5a7f36b3b14b8d3481adc6e0f5240c39adea19cedc698933204e40",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.kafka.org/translations/english/a-hunger-artist-transl-by-ian-johnston/",
+    "revision": "",
+    "sha256": "7d16ee109a5a7f36b3b14b8d3481adc6e0f5240c39adea19cedc698933204e40",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

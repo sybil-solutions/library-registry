@@ -1,0 +1,37 @@
+{
+  "id": "horla",
+  "book": "horla",
+  "title": "The Horla",
+  "author": "Guy de Maupassant",
+  "written": "1887",
+  "pages": 40,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 1,
+  "cover": "assets/covers/horla.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/guy-de-maupassant/short-fiction/various-translators",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "Standard Ebooks collected English translations",
+  "description": "Guy de Maupassant is considered one of the preeminent writers in the realm of the short story. In a little over a decade he produced almost three hundred stories, many of which (e.g. “Boule de Suif,” “The Little Soldier”) are judged to be classics of the genre. As a protégé of Flaubert and contemporary of Zola , Maupassant was an early practitioner of naturalism, and his stories often reflect the stark, harsh outlook that marked that movement. Brutality—towards women, as a result of war, or just representing the baseness of humankind—is a common thread. Yet stories like “Beside the Bed” and “Country Courts” show that he had a sense of humor as well. But no matter the subject, what sets Maupassant’s stories apart is his unerring ability to paint the details of the story’s setting and participants in such a way that the reader feels as if they are part of the action. This edition includes all Maupassant stories that are known to have been translated into English, including five that have not appeared in any other English collection. It does not include the sixty-six so-called “fake” Maupassants, stories that were attributed to Maupassant but not written by him that appeared in several English collections at the turn of the twentieth century.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/guy-de-maupassant_short-fiction_various-translators",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/guy-de-maupassant/short-fiction/various-translators",
+  "artifactSha256": "0a82da3067bb500c600516d4e81c6279ab864973b61efa2f7964b96eea6d9330",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/guy-de-maupassant/short-fiction/various-translators",
+    "revision": "https://github.com/standardebooks/guy-de-maupassant_short-fiction_various-translators",
+    "sha256": ""
+  }
+}

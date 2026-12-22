@@ -1,0 +1,37 @@
+{
+  "id": "willows",
+  "book": "willows",
+  "title": "The Willows",
+  "author": "Algernon Blackwood",
+  "written": "1907",
+  "pages": 60,
+  "parts": 5,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 5,
+  "cover": "assets/covers/willows.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/11438",
+  "license": "Public domain in the USA",
+  "translator": "Algernon Blackwood",
+  "description": "The complete five-section story from Algernon Blackwood, 1907, sourced from Project Gutenberg #11438.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete five-section story from Algernon Blackwood, 1907, sourced from Project Gutenberg #11438.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/11438",
+  "artifactSha256": "a2deb3b9323bcb654462ad19203761f1c40a5aebcdbe830ecb0ca62b761a79bf",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/11438",
+    "revision": "",
+    "sha256": ""
+  }
+}

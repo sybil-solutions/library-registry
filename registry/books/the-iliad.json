@@ -1,0 +1,37 @@
+{
+  "id": "the-iliad",
+  "book": "the-iliad",
+  "title": "The Iliad",
+  "author": "Homer",
+  "written": "c. 8th century BCE",
+  "pages": 560,
+  "parts": 25,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 28,
+  "cover": "assets/covers/the-iliad.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/the-iliad",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "William Cullen Bryant",
+  "description": "Homer’s complete twenty-four books in William Cullen Bryant’s public-domain English translation.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/phh3t5lv8r1v17dssn0lcwuj-0023-the-iliad-homer.epub",
+  "sourceSha256": "a574612088ff6d8e859611482be16c8c9ad551e1709d689c1b988009d5647509",
+  "repoUrl": "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "Homer’s complete twenty-four books in William Cullen Bryant’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/the-iliad",
+  "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/the-iliad",
+    "revision": "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant",
+    "sha256": "a574612088ff6d8e859611482be16c8c9ad551e1709d689c1b988009d5647509"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fathers-sons",
+  "book": "fathers-sons",
+  "title": "Fathers and Sons",
+  "author": "Ivan Turgenev",
+  "written": "1862",
+  "pages": 250,
+  "parts": 28,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 12,
+  "cover": "assets/covers/fathers-sons.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/47935",
+  "license": "Public domain in the USA · Project Gutenberg #47935",
+  "translator": "C. J. Hogarth",
+  "description": "The complete twenty-eight-chapter novel in C. J. Hogarth’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #47935. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete twenty-eight-chapter novel in C. J. Hogarth’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #47935",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #47935. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/47935",
+  "artifactSha256": "2663f2a1689e505284690247a4218b1829fbac3c8d86782856b5aa01482581cb",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/47935",
+    "revision": "",
+    "sha256": ""
+  }
+}

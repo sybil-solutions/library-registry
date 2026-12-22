@@ -1,0 +1,37 @@
+{
+  "id": "mountains-madness",
+  "book": "mountains-madness",
+  "title": "At the Mountains of Madness",
+  "author": "H. P. Lovecraft",
+  "written": "1936",
+  "pages": 90,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 27,
+  "cover": "assets/covers/mountains-madness.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/70652",
+  "license": "Public domain in the USA · Project Gutenberg #70652",
+  "translator": "",
+  "description": "The complete novella from its first publication text.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #70652. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete novella from its first publication text.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #70652",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #70652. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/70652",
+  "artifactSha256": "3cb8962a2538750538d8f10c4cb948ad8dff930711fa2ef4736d24e9cb6ad738",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/70652",
+    "revision": "",
+    "sha256": ""
+  }
+}

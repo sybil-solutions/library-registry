@@ -1,0 +1,37 @@
+{
+  "id": "sorrows-young-werther",
+  "book": "sorrows-young-werther",
+  "title": "The Sorrows of Young Werther",
+  "author": "Johann Wolfgang von Goethe",
+  "written": "1774",
+  "pages": 130,
+  "parts": 3,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 33,
+  "cover": "assets/covers/sorrows-young-werther.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2527",
+  "license": "Public domain in the USA · Project Gutenberg #2527",
+  "translator": "R. Dillon Boylan",
+  "description": "Goethe’s complete epistolary novel in R. Dillon Boylan’s public-domain English translation, with the editor’s preface.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2527. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Goethe’s complete epistolary novel in R. Dillon Boylan’s public-domain English translation, with the editor’s preface.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2527",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2527. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2527",
+  "artifactSha256": "a9913de0c581e12a8c8a4ccd41ba60d0b9f76150e6a65d9703f864244a2ce525",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2527",
+    "revision": "",
+    "sha256": ""
+  }
+}

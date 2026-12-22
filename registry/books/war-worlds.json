@@ -1,0 +1,37 @@
+{
+  "id": "war-worlds",
+  "book": "war-worlds",
+  "title": "The War of the Worlds",
+  "author": "H. G. Wells",
+  "written": "1898",
+  "pages": 190,
+  "parts": 27,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 19,
+  "cover": "assets/covers/war-worlds.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/36",
+  "license": "Public domain in the USA · Project Gutenberg #36",
+  "translator": "",
+  "description": "The complete two-book novel.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #36. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete two-book novel.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #36",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #36. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/36",
+  "artifactSha256": "3e30334bc4e3b55e165a649aceee016ee5f76d7aa25a91fd048f1301b7da7011",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/36",
+    "revision": "",
+    "sha256": ""
+  }
+}

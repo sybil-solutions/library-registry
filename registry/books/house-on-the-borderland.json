@@ -1,0 +1,37 @@
+{
+  "id": "house-on-the-borderland",
+  "book": "house-on-the-borderland",
+  "title": "The House on the Borderland",
+  "author": "William Hope Hodgson",
+  "written": "1908",
+  "pages": 200,
+  "parts": 27,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 35,
+  "cover": "assets/covers/house-on-the-borderland.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10002",
+  "license": "Public domain in the USA · Project Gutenberg #10002",
+  "translator": "",
+  "description": "Hodgson’s complete cosmic-horror novel, including the author’s introduction and manuscript fragments.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10002. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Hodgson’s complete cosmic-horror novel, including the author’s introduction and manuscript fragments.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10002",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10002. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10002",
+  "artifactSha256": "b409b50a1b9cf332ac549127c415b09c3d32dab1edb7b7a2410d54fbdbc277a2",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10002",
+    "revision": "",
+    "sha256": ""
+  }
+}

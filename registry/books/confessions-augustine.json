@@ -1,0 +1,37 @@
+{
+  "id": "confessions-augustine",
+  "book": "confessions-augustine",
+  "title": "The Confessions of Saint Augustine",
+  "author": "Saint Augustine",
+  "written": "c. 397–400",
+  "pages": 420,
+  "parts": 13,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 24,
+  "cover": "assets/covers/confessions-augustine.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3296",
+  "license": "Public domain in the USA · Project Gutenberg #3296",
+  "translator": "E. B. Pusey",
+  "description": "All thirteen books of Augustine’s spiritual autobiography in E. B. Pusey’s public-domain translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3296. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "All thirteen books of Augustine’s spiritual autobiography in E. B. Pusey’s public-domain translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3296",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3296. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3296",
+  "artifactSha256": "0a904ee5fa2b78d151b023efbbe94d471f51d867f4fcaef71306d31e33a6cf94",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3296",
+    "revision": "",
+    "sha256": ""
+  }
+}

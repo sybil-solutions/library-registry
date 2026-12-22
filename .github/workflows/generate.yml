@@ -1,0 +1,32 @@
+name: Generate release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Validate registry
+        run: python3 tools/check.py
+      - name: Download current release content cache
+        run: |
+          tag=$(python3 -c "import json; print(json.load(open('release.json'))['version'])")
+          gh release download "$tag" --repo sybil-solutions/library-registry --pattern library-content.tar.gz --dir .cache
+          mkdir -p .cache/content
+          tar -xzf .cache/library-content.tar.gz -C .cache/content
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Build release artifacts
+        run: python3 tools/build_release.py --content-dir .cache/content
+      - name: Verify generated release
+        run: python3 tools/check.py --release

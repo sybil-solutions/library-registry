@@ -1,0 +1,37 @@
+{
+  "id": "time-machine",
+  "book": "time-machine",
+  "title": "The Time Machine",
+  "author": "H. G. Wells",
+  "written": "1895",
+  "pages": 100,
+  "parts": 17,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 18,
+  "cover": "assets/covers/time-machine.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/35",
+  "license": "Public domain in the USA · Project Gutenberg #35",
+  "translator": "",
+  "description": "The complete novella with its framing chapters and epilogue.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #35. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete novella with its framing chapters and epilogue.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #35",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #35. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/35",
+  "artifactSha256": "ba92c825fad4409f0cb502ff15441ed513fc9dac3427b0d64abd9f4472ad278b",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35",
+    "revision": "",
+    "sha256": ""
+  }
+}

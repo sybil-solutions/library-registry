@@ -1,0 +1,37 @@
+{
+  "id": "duel-chekhov",
+  "book": "duel-chekhov",
+  "title": "The Duel",
+  "author": "Anton Chekhov",
+  "written": "1891",
+  "pages": 140,
+  "parts": 21,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 8,
+  "cover": "assets/covers/duel-chekhov.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/13505",
+  "license": "Public domain in the USA · Project Gutenberg #13505",
+  "translator": "Constance Garnett",
+  "description": "The complete twenty-one-chapter novella in Constance Garnett’s public-domain English translation, extracted from The Duel and Other Stories without including subsequent stories.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #13505. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete twenty-one-chapter novella in Constance Garnett’s public-domain English translation, extracted from The Duel and Other Stories without including subsequent stories.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #13505",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #13505. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/13505",
+  "artifactSha256": "0f5b32f3d006f6901ced88667cf1bf55506453b5d0da3a81423349c6fbe65297",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/13505",
+    "revision": "",
+    "sha256": ""
+  }
+}

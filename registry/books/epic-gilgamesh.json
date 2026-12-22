@@ -1,0 +1,38 @@
+{
+  "id": "epic-gilgamesh",
+  "book": "epic-gilgamesh",
+  "title": "The Epic of Gilgamesh",
+  "author": "Anonymous",
+  "written": "c. 2100–1200 BC",
+  "pages": 120,
+  "parts": 13,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 11,
+  "cover": "assets/covers/epic-gilgamesh.jpg",
+  "sourceUrl": "https://www.globalgreyebooks.com/epic-of-gilgamesh-ebook.html",
+  "license": "Public domain in the USA",
+  "translator": "R. Campbell Thompson",
+  "description": "Thompson’s twelve-tablet edition, including lacunae and restorations. Not a universally complete reconstruction; later discoveries and the independent Sumerian poems are outside this edition.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "Thompson’s twelve-tablet edition, including lacunae and restorations. Not a universally complete reconstruction; later discoveries and the independent Sumerian poems are outside this edition.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.globalgreyebooks.com/epic-of-gilgamesh-ebook.html",
+  "artifactSha256": "564d526bdc2d575b177bd39bacd574a8f895c695769b635f4435766cf7d6df83",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.globalgreyebooks.com/epic-of-gilgamesh-ebook.html",
+    "revision": "",
+    "sha256": "564d526bdc2d575b177bd39bacd574a8f895c695769b635f4435766cf7d6df83",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "paradise-lost",
+  "book": "paradise-lost",
+  "title": "Paradise Lost",
+  "author": "John Milton",
+  "written": "1667–1674",
+  "pages": 300,
+  "parts": 10,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 30,
+  "cover": "assets/covers/paradise-lost.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/20",
+  "license": "Public domain in the USA · Project Gutenberg #20",
+  "translator": "",
+  "description": "Milton’s complete epic in ten books from the 1674 edition, from the Fall of Man through the expulsion from Eden.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #20. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Milton’s complete epic in ten books from the 1674 edition, from the Fall of Man through the expulsion from Eden.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #20",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #20. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/20",
+  "artifactSha256": "7b61147543df2d73711176b1922b594d5887b200dde68e93b3d08c6815871a52",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/20",
+    "revision": "",
+    "sha256": ""
+  }
+}

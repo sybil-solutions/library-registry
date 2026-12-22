@@ -1,0 +1,37 @@
+{
+  "id": "pride-prejudice",
+  "book": "pride-prejudice",
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "written": "1813",
+  "pages": 430,
+  "parts": 61,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 25,
+  "cover": "assets/covers/pride-prejudice.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/pride-prejudice",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "",
+  "description": "Austen’s complete novel in three volumes, with all sixty-one chapters.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/t5n1n7qn1r662izg5nijj2m7-0002-pride-prejudice-jane-austen.epub",
+  "sourceSha256": "0e1368aae76eceee164509e1d49637f7e067a01d057aec02ca58317c665a418d",
+  "repoUrl": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "Austen’s complete novel in three volumes, with all sixty-one chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/pride-prejudice",
+  "artifactSha256": "f32725af8fe66aa5299d31cfc4393a9d8adaf119c3a214dc62fc1be37e57febe",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/pride-prejudice",
+    "revision": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
+    "sha256": "0e1368aae76eceee164509e1d49637f7e067a01d057aec02ca58317c665a418d"
+  }
+}

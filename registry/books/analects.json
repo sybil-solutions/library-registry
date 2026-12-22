@@ -1,0 +1,37 @@
+{
+  "id": "analects",
+  "book": "analects",
+  "title": "The Analects of Confucius",
+  "author": "Confucius",
+  "written": "c. 4th century BCE",
+  "pages": 140,
+  "parts": 20,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 26,
+  "cover": "assets/covers/analects.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3330",
+  "license": "Public domain in the USA · Project Gutenberg #3330",
+  "translator": "James Legge",
+  "description": "Confucius’s complete twenty books in James Legge’s public-domain translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3330. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Confucius’s complete twenty books in James Legge’s public-domain translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3330",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3330. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3330",
+  "artifactSha256": "2302df2219666070e8014cb3a914d3180f533240dbcc2304a9f53ea6c6b4d30f",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3330",
+    "revision": "",
+    "sha256": ""
+  }
+}

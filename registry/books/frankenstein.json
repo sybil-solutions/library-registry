@@ -1,0 +1,37 @@
+{
+  "id": "frankenstein",
+  "book": "frankenstein",
+  "title": "Frankenstein",
+  "author": "Mary Shelley",
+  "written": "1818",
+  "pages": 280,
+  "parts": 28,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 31,
+  "cover": "assets/covers/frankenstein.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/84",
+  "license": "Public domain in the USA · Project Gutenberg #84",
+  "translator": "",
+  "description": "The complete 1818 text in its four letters and twenty-four chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #84. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete 1818 text in its four letters and twenty-four chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #84",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #84. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/84",
+  "artifactSha256": "d053458f861f5cc82a499a8077f641f2ecf86c1f3e038b03836a569faef82578",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/84",
+    "revision": "",
+    "sha256": ""
+  }
+}

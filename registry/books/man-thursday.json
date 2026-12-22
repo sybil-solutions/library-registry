@@ -1,0 +1,37 @@
+{
+  "id": "man-thursday",
+  "book": "man-thursday",
+  "title": "The Man Who Was Thursday",
+  "author": "G. K. Chesterton",
+  "written": "1908",
+  "pages": 180,
+  "parts": 15,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 2,
+  "cover": "assets/covers/man-thursday.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/g-k-chesterton/the-man-who-was-thursday",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "",
+  "description": "Sometimes described as thrilling, sometimes as comic, and sometimes as metaphysical or spiritual, The Man Who Was Thursday is perhaps a little of each. The tale begins when an undercover policeman infiltrates a mysterious Anarchist group. As the novel progresses, things become more comic and improbable, and eventually evolve in to a sort of abstract, dreamlike state. Filled with Christian allegory, Thursday is a glittering, fascinating exploration of good versus evil and theology through the lens of adventure, wit, and the surreal.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/g-k-chesterton_the-man-who-was-thursday",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-man-who-was-thursday",
+  "artifactSha256": "9016823ae2953666e24030569f27113dcb0e2b8ed05b82520f1259e55254a241",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/g-k-chesterton/the-man-who-was-thursday",
+    "revision": "https://github.com/standardebooks/g-k-chesterton_the-man-who-was-thursday",
+    "sha256": ""
+  }
+}

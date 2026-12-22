@@ -1,0 +1,37 @@
+{
+  "id": "poor-folk",
+  "book": "poor-folk",
+  "title": "Poor Folk",
+  "author": "Fyodor Dostoevsky",
+  "written": "1846",
+  "pages": 180,
+  "parts": 52,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 5,
+  "cover": "assets/covers/poor-folk.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2302",
+  "license": "Public domain in the USA · Project Gutenberg #2302",
+  "translator": "C. J. Hogarth",
+  "description": "The complete epistolary novel in C. J. Hogarth’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2302. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete epistolary novel in C. J. Hogarth’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2302",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2302. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2302",
+  "artifactSha256": "5bfcc2c52a985cf3f51c1f491a0fa3ae479ab43c18af622ba5f697bb5f169e69",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2302",
+    "revision": "",
+    "sha256": ""
+  }
+}

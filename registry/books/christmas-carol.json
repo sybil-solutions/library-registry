@@ -1,0 +1,37 @@
+{
+  "id": "christmas-carol",
+  "book": "christmas-carol",
+  "title": "A Christmas Carol",
+  "author": "Charles Dickens",
+  "written": "1843",
+  "pages": 90,
+  "parts": 6,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 16,
+  "cover": "assets/covers/christmas-carol.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/46",
+  "license": "Public domain in the USA · Project Gutenberg #46",
+  "translator": "",
+  "description": "The complete five-stave novella with its preface.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #46. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete five-stave novella with its preface.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #46",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #46. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/46",
+  "artifactSha256": "aebfd7aedc2072f97c0dc9f7fad9b6efdd5b639fda0b499f8e6c1758ed954fc2",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/46",
+    "revision": "",
+    "sha256": ""
+  }
+}

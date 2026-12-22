@@ -1,0 +1,37 @@
+{
+  "id": "odyssey",
+  "book": "odyssey",
+  "title": "The Odyssey",
+  "author": "Homer",
+  "written": "c. 8th century BCE",
+  "pages": 450,
+  "parts": 26,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 32,
+  "cover": "assets/covers/odyssey.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1727",
+  "license": "Public domain in the USA · Project Gutenberg #1727",
+  "translator": "Samuel Butler",
+  "description": "Homer’s complete twenty-four books in Samuel Butler’s public-domain English prose translation, with both of the translator’s prefaces.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1727. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Homer’s complete twenty-four books in Samuel Butler’s public-domain English prose translation, with both of the translator’s prefaces.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1727",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1727. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1727",
+  "artifactSha256": "18d36cb10f90b117f442fe64a23335ec12e43aa11efc51ec5d38befea948cd80",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1727",
+    "revision": "",
+    "sha256": ""
+  }
+}

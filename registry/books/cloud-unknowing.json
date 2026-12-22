@@ -1,0 +1,38 @@
+{
+  "id": "cloud-unknowing",
+  "book": "cloud-unknowing",
+  "title": "The Cloud of Unknowing",
+  "author": "Anonymous",
+  "written": "14th century",
+  "pages": 150,
+  "parts": 77,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 5,
+  "cover": "assets/covers/cloud-unknowing.jpg",
+  "sourceUrl": "https://soulspiritself.com/texts/cloud-of-unknowing/",
+  "license": "Public domain in the USA",
+  "translator": "Evelyn Underhill, 1922",
+  "description": "All 75 chapters plus the Prayer on the Prologue and Prologue, transcribed from the CCEL text without substituting IA OCR.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "All 75 chapters plus the Prayer on the Prologue and Prologue, transcribed from the CCEL text without substituting IA OCR.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://soulspiritself.com/texts/cloud-of-unknowing/",
+  "artifactSha256": "a6099a6a3a213ce8968b550de7c0bb3a9dc3538000fa6a05ff8f48508eccac93",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://soulspiritself.com/texts/cloud-of-unknowing/",
+    "revision": "",
+    "sha256": "a6099a6a3a213ce8968b550de7c0bb3a9dc3538000fa6a05ff8f48508eccac93",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "demons",
+  "book": "demons",
+  "title": "Demons",
+  "author": "Fyodor Dostoevsky",
+  "written": "1872",
+  "pages": 780,
+  "parts": 23,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 3,
+  "cover": "assets/covers/demons.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/8117",
+  "license": "Public domain in the USA · Project Gutenberg #8117",
+  "translator": "Constance Garnett",
+  "description": "The complete novel—Garnett’s translation is titled The Possessed, also known as The Devils.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #8117. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete novel—Garnett’s translation is titled The Possessed, also known as The Devils.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #8117",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #8117. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/8117",
+  "artifactSha256": "4bb4d14f0b3d1cf2db7f9bcef2c1c771f4e7bb8d8deb52f1cd047ec0790571f6",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/8117",
+    "revision": "",
+    "sha256": ""
+  }
+}

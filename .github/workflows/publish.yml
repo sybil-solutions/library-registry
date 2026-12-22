@@ -1,0 +1,40 @@
+name: Publish release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag (for example registry-v2)
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Download current release cache
+        run: |
+          tag=$(python3 -c "import json; print(json.load(open('release.json'))['version'])")
+          gh release download "$tag" --repo sybil-solutions/library-registry --pattern library-content.tar.gz --dir .cache
+          mkdir -p .cache/content
+          tar -xzf .cache/library-content.tar.gz -C .cache/content
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Build release
+        run: python3 tools/build_release.py --content-dir .cache/content
+      - name: Publish GitHub release
+        run: |
+          gh release create "${{ inputs.tag }}" \
+            dist/library-content.tar.gz dist/manifest.json dist/library.json dist/model-tail.js \
+            dist/catalog.json dist/LICENSES.md dist/SOURCE-STATUS.md \
+            --repo sybil-solutions/library-registry --title "${{ inputs.tag }}" --notes "Generated library registry release"
+        env:
+          GH_TOKEN: ${{ github.token }}

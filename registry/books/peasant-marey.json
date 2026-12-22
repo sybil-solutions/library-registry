@@ -1,0 +1,37 @@
+{
+  "id": "peasant-marey",
+  "book": "peasant-marey",
+  "title": "The Peasant Marey",
+  "author": "Fyodor Dostoevsky",
+  "written": "1876",
+  "pages": 10,
+  "parts": 1,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 26,
+  "cover": "assets/covers/peasant-marey.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/40745",
+  "license": "Public domain in the USA · Project Gutenberg #40745",
+  "translator": "Constance Garnett",
+  "description": "The complete story, separated from the end of The Heavenly Christmas Tree.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #40745. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete story, separated from the end of The Heavenly Christmas Tree.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #40745",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #40745. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/40745",
+  "artifactSha256": "981019af2466d51780b3e552070c76f74f044eb5ff9b5e8f369d152ec7e90fcb",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/40745",
+    "revision": "",
+    "sha256": ""
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "studies-in-pessimism",
+  "book": "studies-in-pessimism",
+  "title": "Studies in Pessimism",
+  "author": "Arthur Schopenhauer",
+  "written": "1851",
+  "pages": 120,
+  "parts": 10,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 31,
+  "cover": "assets/covers/studies-in-pessimism.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10732",
+  "license": "Public domain in the USA · Project Gutenberg #10732",
+  "translator": "T. Bailey Saunders",
+  "description": "All nine essays of Schopenhauer’s Studies in Pessimism, with the translator’s note, in T. Bailey Saunders’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10732. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "All nine essays of Schopenhauer’s Studies in Pessimism, with the translator’s note, in T. Bailey Saunders’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10732",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10732. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10732",
+  "artifactSha256": "8a857e8c6429294e566126236e6d43715495542119651bac8f480c085dca7ded",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10732",
+    "revision": "",
+    "sha256": ""
+  }
+}

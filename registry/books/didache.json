@@ -1,0 +1,38 @@
+{
+  "id": "didache",
+  "book": "didache",
+  "title": "The Didache",
+  "author": "Charles H. Hoole",
+  "written": "c. 50–100",
+  "pages": 20,
+  "parts": 16,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 21,
+  "cover": "assets/covers/didache.jpg",
+  "sourceUrl": "https://www.earlychristianwritings.com/text/didache-hoole.html",
+  "license": "Public domain in the USA · 1894",
+  "translator": "Charles H. Hoole",
+  "description": "The complete 16 chapters and 100 verse labels from Hoole’s 1894 translation, ending at {The End of the Didache}.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · 1894. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete 16 chapters and 100 verse labels from Hoole’s 1894 translation, ending at {The End of the Didache}.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · 1894",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · 1894. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.earlychristianwritings.com/text/didache-hoole.html",
+  "artifactSha256": "7e36e0a060b5604bb6d115e71933e6bce2b207197e1a9b9459a061deb5d8d28a",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.earlychristianwritings.com/text/didache-hoole.html",
+    "revision": "",
+    "sha256": "7e36e0a060b5604bb6d115e71933e6bce2b207197e1a9b9459a061deb5d8d28a",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

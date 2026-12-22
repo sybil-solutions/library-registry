@@ -1,0 +1,37 @@
+{
+  "id": "war-peace",
+  "book": "war-peace",
+  "title": "War and Peace",
+  "author": "Leo Tolstoy",
+  "written": "1869",
+  "pages": 1225,
+  "parts": 365,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 10,
+  "cover": "assets/covers/war-peace.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2600",
+  "license": "Public domain in the USA · Project Gutenberg #2600",
+  "translator": "Louise and Aylmer Maude",
+  "description": "The complete fifteen books and two epilogues in Louise and Aylmer Maude’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2600. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete fifteen books and two epilogues in Louise and Aylmer Maude’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2600",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2600. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2600",
+  "artifactSha256": "7ad17456b52c11f4ebd26c0c9f8d696bf0182d8bad899493aa627370a7e2f1fe",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2600",
+    "revision": "",
+    "sha256": ""
+  }
+}

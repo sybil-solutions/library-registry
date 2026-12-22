@@ -1,0 +1,37 @@
+{
+  "id": "moby-dick",
+  "book": "moby-dick",
+  "title": "Moby-Dick",
+  "author": "Herman Melville",
+  "written": "1851",
+  "pages": 650,
+  "parts": 139,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 24,
+  "cover": "assets/covers/moby-dick.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/moby-dick",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "",
+  "description": "Melville’s complete novel, from Loomings through The Chase.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/ltcntopi8e763wftwpy4zgz7-0020-moby-dick-herman-melville.epub",
+  "sourceSha256": "754573f92f465d0283e7a6c372332b00e34a8d7bc03cd30ff5aca2ba5b4a58b1",
+  "repoUrl": "https://standardebooks.org/ebooks/herman-melville/moby-dick",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "Melville’s complete novel, from Loomings through The Chase.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/moby-dick",
+  "artifactSha256": "f54d5f3ba911e2cc45bcef17bafda7ebe19c24116d0acdd6a9ae94e1993f4fe2",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/moby-dick",
+    "revision": "https://standardebooks.org/ebooks/herman-melville/moby-dick",
+    "sha256": "754573f92f465d0283e7a6c372332b00e34a8d7bc03cd30ff5aca2ba5b4a58b1"
+  }
+}

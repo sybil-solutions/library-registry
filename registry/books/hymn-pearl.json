@@ -1,0 +1,38 @@
+{
+  "id": "hymn-pearl",
+  "book": "hymn-pearl",
+  "title": "The Hymn of the Pearl",
+  "author": "Anonymous",
+  "written": "c. 3rd century",
+  "pages": 10,
+  "parts": 3,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 13,
+  "cover": "assets/covers/hymn-pearl.jpg",
+  "sourceUrl": "http://www.gnosis.org/library/grs-mead/grsm_robeofglory.htm",
+  "license": "Public domain in the USA",
+  "translator": "G. R. S. Mead",
+  "description": "The complete hymn with Mead’s preamble, commentary and notes, from Echoes from the Gnosis, 1908.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete hymn with Mead’s preamble, commentary and notes, from Echoes from the Gnosis, 1908.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "http://www.gnosis.org/library/grs-mead/grsm_robeofglory.htm",
+  "artifactSha256": "7f344e5c627136945fb9d777ed8b4ed56485cd62fe9f0c1d479495e51fa7e84c",
+  "sourcePin": {
+    "kind": "url",
+    "url": "http://www.gnosis.org/library/grs-mead/grsm_robeofglory.htm",
+    "revision": "",
+    "sha256": "7f344e5c627136945fb9d777ed8b4ed56485cd62fe9f0c1d479495e51fa7e84c",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

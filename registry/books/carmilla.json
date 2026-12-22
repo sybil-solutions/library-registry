@@ -1,0 +1,37 @@
+{
+  "id": "carmilla",
+  "book": "carmilla",
+  "title": "Carmilla",
+  "author": "Joseph Sheridan Le Fanu",
+  "written": "1872",
+  "pages": 140,
+  "parts": 17,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 36,
+  "cover": "assets/covers/carmilla.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10007",
+  "license": "Public domain in the USA · Project Gutenberg #10007",
+  "translator": "",
+  "description": "Le Fanu’s complete Gothic vampire novella with prologue and sixteen chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10007. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Le Fanu’s complete Gothic vampire novella with prologue and sixteen chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10007",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10007. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10007",
+  "artifactSha256": "0bc739be34777b7ff096aae729f4f0cadfd95db66e85fe308bedef395b5d0f47",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10007",
+    "revision": "",
+    "sha256": ""
+  }
+}

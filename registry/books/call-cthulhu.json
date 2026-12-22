@@ -1,0 +1,37 @@
+{
+  "id": "call-cthulhu",
+  "book": "call-cthulhu",
+  "title": "The Call of Cthulhu",
+  "author": "H. P. Lovecraft",
+  "written": "1928",
+  "pages": 35,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 24,
+  "cover": "assets/covers/call-cthulhu.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/68283",
+  "license": "Public domain in the USA · Project Gutenberg #68283",
+  "translator": "",
+  "description": "The complete story from its first publication text.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #68283. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete story from its first publication text.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #68283",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #68283. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/68283",
+  "artifactSha256": "fca80cb179c596cfb6c4aec539da251cbb0625a5b2f3086694a32c26742177d6",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/68283",
+    "revision": "",
+    "sha256": ""
+  }
+}

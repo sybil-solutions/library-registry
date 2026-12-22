@@ -1,0 +1,37 @@
+{
+  "id": "dorian-gray",
+  "book": "dorian-gray",
+  "title": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "written": "1890",
+  "pages": 250,
+  "parts": 20,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 15,
+  "cover": "assets/covers/dorian-gray.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "",
+  "description": "The Picture of Dorian Gray was first published as a serial in Lippencott’s Monthly Magazine , and the publishers thought it would so offend readers that they removed nearly 500 words without Wilde’s approval. Wilde soon expanded it and republished it as a novel, including a short preface justifying his art. Even though his contemporaries considered it so offensive that some argued for his prosecution, Dorian Gray today survives as a classic philosophical novel that explores themes of aestheticism and double lives. Couched in Wilde’s trademark cutting wit, Dorian Gray is still being adapted today, with Dorian and his moldering portrait remaining cultural touchstones.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/oscar-wilde_the-picture-of-dorian-gray",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+  "artifactSha256": "eb0719fab1756e60d17dd43ee9620a44214855b5032c38058608863ff32df215",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray",
+    "revision": "https://github.com/standardebooks/oscar-wilde_the-picture-of-dorian-gray",
+    "sha256": ""
+  }
+}

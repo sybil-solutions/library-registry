@@ -1,0 +1,37 @@
+{
+  "id": "marriage-heaven-hell",
+  "book": "marriage-heaven-hell",
+  "title": "The Marriage of Heaven and Hell",
+  "author": "William Blake",
+  "written": "1790–1793",
+  "pages": 50,
+  "parts": 37,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 4,
+  "cover": "assets/covers/marriage-heaven-hell.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/45315",
+  "license": "Public domain in the USA",
+  "translator": "William Blake",
+  "description": "Blake’s complete text plus all 27 plates from the 1826–27 Fitzwilliam copy, as reproduced by Dent/Dutton in 1927.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "Blake’s complete text plus all 27 plates from the 1826–27 Fitzwilliam copy, as reproduced by Dent/Dutton in 1927.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/45315",
+  "artifactSha256": "db60cb5f816beddc184d47a9b734c5fe02fd95fa72c7d051e4b7a3c75aa4a04a",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/45315",
+    "revision": "",
+    "sha256": ""
+  }
+}

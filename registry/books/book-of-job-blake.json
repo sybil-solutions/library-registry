@@ -1,0 +1,37 @@
+{
+  "id": "book-of-job-blake",
+  "book": "book-of-job-blake",
+  "title": "The Book of Job — Blake’s Illustrations",
+  "author": "William Blake",
+  "written": "1825",
+  "pages": 22,
+  "parts": 23,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 13,
+  "cover": "assets/covers/book-of-job-blake.png",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/30526",
+  "license": "Public domain in the USA",
+  "translator": "William Blake",
+  "description": "Blake’s engraved title page and all 21 numbered illustrations, plus the source’s front matter. The plain text is not represented as a continuous transcription of the biblical Book of Job.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "Blake’s engraved title page and all 21 numbered illustrations, plus the source’s front matter. The plain text is not represented as a continuous transcription of the biblical Book of Job.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/30526",
+  "artifactSha256": "0fd94a4c5d45a25cf99af69faae060b981547f2b4e30860cd16ac4d4b1118b18",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/30526",
+    "revision": "",
+    "sha256": ""
+  }
+}

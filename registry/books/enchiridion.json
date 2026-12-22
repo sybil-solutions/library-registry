@@ -1,0 +1,37 @@
+{
+  "id": "enchiridion",
+  "book": "enchiridion",
+  "title": "The Enchiridion",
+  "author": "Epictetus",
+  "written": "c. 125",
+  "pages": 40,
+  "parts": 53,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 9,
+  "cover": "assets/covers/enchiridion.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/epictetus/short-works/george-long",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "George Long",
+  "description": "Born enslaved and lamed by his master, Epictetus studied Stoic philosophy while in bondage. Once freed, he survived Domitian’s banishment of all philosophers from Rome to settle in Greece, where he founded a school of philosophy. He quickly rose to prominence as a renowned Stoic scholar and teacher, and even though he was personally favored by emperors, he kept a simple life. While most of Epictetus’s writings were compiled in the Discourses by his student Arrian of Nicomedia, his writings were also summarized in a short manual called the “Enchiridion.” A short handbook with practical suggestions on how to live a good and satisfying life, it remained popular for centuries with translations to different languages completed as early as 1493, and was even a common school text in Scotland during the 18th century. This Standard Ebooks edition collects the “Enchiridion” together with Epictetus’s miscellaneous fragmentary teachings.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/epictetus_short-works_george-long",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/epictetus/short-works/george-long",
+  "artifactSha256": "75e294e4ccf47bd8244ac1b1f907950f7d5b4ce69055f0a56f1670715fa5d78b",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/epictetus/short-works/george-long",
+    "revision": "https://github.com/standardebooks/epictetus_short-works_george-long",
+    "sha256": ""
+  }
+}

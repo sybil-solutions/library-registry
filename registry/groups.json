@@ -1,0 +1,30 @@
+[
+  {
+    "id": "existential",
+    "title": "Existential & modern classics",
+    "match": [
+      "Existential literature"
+    ]
+  },
+  {
+    "id": "ancient",
+    "title": "Ancient & religious masterpieces",
+    "match": [
+      "Ancient & religious"
+    ]
+  },
+  {
+    "id": "dark",
+    "title": "Dark & psychologically disturbing",
+    "match": [
+      "Dark literature"
+    ]
+  },
+  {
+    "id": "classics",
+    "title": "Public-domain classics",
+    "match": [
+      "Public-domain classics"
+    ]
+  }
+]

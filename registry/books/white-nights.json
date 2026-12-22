@@ -1,0 +1,37 @@
+{
+  "id": "white-nights",
+  "book": "white-nights",
+  "title": "White Nights",
+  "author": "Fyodor Dostoevsky",
+  "written": "1848",
+  "pages": 80,
+  "parts": 6,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 6,
+  "cover": "assets/covers/white-nights.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/36034",
+  "license": "Public domain in the USA · Project Gutenberg #36034",
+  "translator": "Constance Garnett",
+  "description": "The complete sentimental story in Constance Garnett’s public-domain English translation, extracted as a standalone work from White Nights and Other Stories without including the other stories.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #36034. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete sentimental story in Constance Garnett’s public-domain English translation, extracted as a standalone work from White Nights and Other Stories without including the other stories.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #36034",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #36034. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/36034",
+  "artifactSha256": "a5731267ffa300e82f42c426927ae6f1619118c27e78b30f71ed8ed1772d5a15",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/36034",
+    "revision": "",
+    "sha256": ""
+  }
+}

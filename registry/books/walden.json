@@ -1,0 +1,37 @@
+{
+  "id": "walden",
+  "book": "walden",
+  "title": "Walden",
+  "author": "Henry David Thoreau",
+  "written": "1854",
+  "pages": 320,
+  "parts": 18,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 28,
+  "cover": "assets/covers/walden.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/walden",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "",
+  "description": "Thoreau’s complete eighteen-part account of two years at Walden Pond, including Economy, Where I Lived, and Conclusion.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/ufzgrn5iwaryelygiof76c1p-0056-walden-henry-david-thoreau.epub",
+  "sourceSha256": "279b592601939d2cfa1a9188d64e6b3a94919aa0fddb9a329092eb5c8864fd49",
+  "repoUrl": "",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "Thoreau’s complete eighteen-part account of two years at Walden Pond, including Economy, Where I Lived, and Conclusion.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/walden",
+  "artifactSha256": "9a75113fcf8f6419c952c9beddbaea3c34e7256cbf1bbfa5bee8bc2068ae0289",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/walden",
+    "revision": "",
+    "sha256": "279b592601939d2cfa1a9188d64e6b3a94919aa0fddb9a329092eb5c8864fd49"
+  }
+}

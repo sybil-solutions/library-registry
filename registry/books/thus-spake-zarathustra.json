@@ -1,0 +1,37 @@
+{
+  "id": "thus-spake-zarathustra",
+  "book": "thus-spake-zarathustra",
+  "title": "Thus Spake Zarathustra",
+  "author": "Friedrich Nietzsche",
+  "written": "1883–1885",
+  "pages": 350,
+  "parts": 84,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 29,
+  "cover": "assets/covers/thus-spake-zarathustra.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/thus-spake-zarathustra",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "Thomas Common",
+  "description": "The complete four-part philosophical novel and prologue in Thomas Common’s public-domain English translation.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/oacgjyyf6ya68ghs494427m6-0048-thus-spake-zarathustra-friedrich-nietzsche.epub",
+  "sourceSha256": "6bd8c2900a3e9595432b1b68e52229d200a331913a1d0aa3bde817a8a284d719",
+  "repoUrl": "",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "The complete four-part philosophical novel and prologue in Thomas Common’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/thus-spake-zarathustra",
+  "artifactSha256": "e2bb14ad8588c0f2d0e5e0a809811f37a1e3d74c126443553597b8adbdbee755",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/thus-spake-zarathustra",
+    "revision": "",
+    "sha256": "6bd8c2900a3e9595432b1b68e52229d200a331913a1d0aa3bde817a8a284d719"
+  }
+}

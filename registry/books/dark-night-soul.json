@@ -1,0 +1,38 @@
+{
+  "id": "dark-night-soul",
+  "book": "dark-night-soul",
+  "title": "The Dark Night of the Soul",
+  "author": "St. John of the Cross",
+  "written": "16th century",
+  "pages": 150,
+  "parts": 3,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 10,
+  "cover": "assets/covers/dark-night-soul.jpg",
+  "sourceUrl": "https://bibliothecacatholica.com/work/dark-night-of-the-soul/",
+  "license": "Public domain in the USA",
+  "translator": "David Lewis",
+  "description": "The complete 1908 edited English text of both nights, including the source’s closing note.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete 1908 edited English text of both nights, including the source’s closing note.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://bibliothecacatholica.com/work/dark-night-of-the-soul/",
+  "artifactSha256": "c66892c04e49612c26d1b15849a20448c36d6904de8855c5c6902578e7eb0e8e",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://bibliothecacatholica.com/work/dark-night-of-the-soul/",
+    "revision": "",
+    "sha256": "c66892c04e49612c26d1b15849a20448c36d6904de8855c5c6902578e7eb0e8e",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

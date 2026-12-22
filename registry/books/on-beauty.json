@@ -1,0 +1,38 @@
+{
+  "id": "on-beauty",
+  "book": "on-beauty",
+  "title": "The Enneads, I.6 — On Beauty",
+  "author": "Plotinus",
+  "written": "c. 270",
+  "pages": 20,
+  "parts": 1,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 8,
+  "cover": "assets/covers/on-beauty.jpg",
+  "sourceUrl": "https://archive.org/details/theenneads01plot",
+  "license": "Public domain in the USA",
+  "translator": "Stephen MacKenna",
+  "description": "The complete Ennead I.6, On Beauty, §§1–7, from the 1917 first volume, isolated at the boundaries of the source’s print pages.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named. 1917 volume cover and scan via Internet Archive.",
+  "editionNote": "The complete Ennead I.6, On Beauty, §§1–7, from the 1917 first volume, isolated at the boundaries of the source’s print pages. 1917 volume cover and scan via Internet Archive.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named. 1917 volume cover and scan via Internet Archive.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://archive.org/details/theenneads01plot",
+  "artifactSha256": "a94e73c01f2d09ff4c54b318b32ecc9581a0cda5aff78a03d59a462c2b2cacf1",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://archive.org/details/theenneads01plot",
+    "revision": "",
+    "sha256": "a94e73c01f2d09ff4c54b318b32ecc9581a0cda5aff78a03d59a462c2b2cacf1",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

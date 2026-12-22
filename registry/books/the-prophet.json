@@ -1,0 +1,37 @@
+{
+  "id": "the-prophet",
+  "book": "the-prophet",
+  "title": "The Prophet",
+  "author": "Kahlil Gibran",
+  "written": "1923",
+  "pages": 100,
+  "parts": 28,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 16,
+  "cover": "assets/covers/the-prophet.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/kahlil-gibran/the-prophet",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "",
+  "description": "The Prophet is Lebanese-American writer Kahlil Gibran’s best known work. In the book, the prophet Almustafa is returning home after 12 years in the fictional city of Orphalese. Before he boards his ship, he speaks to the people of Orphalese on a number of universal themes such as love, work, marriage, beauty, and death, which form this collection of 26 short fables or prose poetry. First published in 1923, The Prophet has never been out of print since, and has been translated into over a hundred languages.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/kahlil-gibran_the-prophet",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/kahlil-gibran/the-prophet",
+  "artifactSha256": "a0e5bc390378add4ed5713f6adb384bdff500b67ac5ce4818536eb10429327e9",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/kahlil-gibran/the-prophet",
+    "revision": "https://github.com/standardebooks/kahlil-gibran_the-prophet",
+    "sha256": ""
+  }
+}

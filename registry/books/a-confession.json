@@ -1,0 +1,37 @@
+{
+  "id": "a-confession",
+  "book": "a-confession",
+  "title": "A Confession",
+  "author": "Leo Tolstoy",
+  "written": "1879–1882",
+  "pages": 90,
+  "parts": 17,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 13,
+  "cover": "assets/covers/a-confession.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "Aylmer Maude",
+  "description": "Leo Tolstoy wrote this short meditation on sadness and the meaning of life when he was middle aged. He had already completed his masterworks, Anna Karenina and War and Peace , reared fourteen children, and gained fame and acclaim in Russia as a man of letters. But despite having attained that success, he still found himself unhappy and always returning to the disturbing idea that all achievement is meaningless. A Confession is his attempt to put these thoughts in words as he teetered on the brink of suicide. It forms the first in a four-volume series that included A Criticism of Dogmatic Theology , The Gospel in Brief , and What I Believe (also known as My Religion or My Faith ).",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/leo-tolstoy_a-confession_aylmer-maude",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude",
+  "artifactSha256": "683a9a91778ef0ef1fc1e392aefd45dc19f9f74a7cd715207514deb40a8a096f",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude",
+    "revision": "https://github.com/standardebooks/leo-tolstoy_a-confession_aylmer-maude",
+    "sha256": ""
+  }
+}

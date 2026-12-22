@@ -1,0 +1,38 @@
+{
+  "id": "metamorphosis",
+  "book": "metamorphosis",
+  "title": "The Metamorphosis",
+  "author": "Franz Kafka",
+  "written": "1915",
+  "pages": 70,
+  "parts": 3,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 12,
+  "cover": "assets/covers/metamorphosis.jpg",
+  "sourceUrl": "https://www.kafka.org/translations/english/the-metamorphosis-transl-ian-johnston/",
+  "license": "Public-domain declaration by the translator, released October 2003",
+  "translator": "Ian Johnston",
+  "description": "The complete three-chapter Ian Johnston translation, with its public-domain declaration.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public-domain declaration by the translator, released October 2003. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named. Cover photograph: H.-P. Haack, CC BY 3.0, via Wikimedia Commons.",
+  "editionNote": "The complete three-chapter Ian Johnston translation, with its public-domain declaration. Cover photograph: H.-P. Haack, CC BY 3.0, via Wikimedia Commons.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain declaration by the translator, released October 2003",
+    "jurisdiction": "US",
+    "basis": "Public-domain declaration by the translator, released October 2003. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named. Cover photograph: H.-P. Haack, CC BY 3.0, via Wikimedia Commons.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.kafka.org/translations/english/the-metamorphosis-transl-ian-johnston/",
+  "artifactSha256": "71379446e162372f8aa52781528b96c7766cf0999b54e458110c27967d697f76",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.kafka.org/translations/english/the-metamorphosis-transl-ian-johnston/",
+    "revision": "",
+    "sha256": "71379446e162372f8aa52781528b96c7766cf0999b54e458110c27967d697f76",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

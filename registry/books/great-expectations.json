@@ -1,0 +1,37 @@
+{
+  "id": "great-expectations",
+  "book": "great-expectations",
+  "title": "Great Expectations",
+  "author": "Charles Dickens",
+  "written": "1861",
+  "pages": 540,
+  "parts": 59,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 15,
+  "cover": "assets/covers/great-expectations.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1400",
+  "license": "Public domain in the USA · Project Gutenberg #1400",
+  "translator": "",
+  "description": "The complete sixty-one-chapter novel from the 1867 edition.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1400. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete sixty-one-chapter novel from the 1867 edition.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1400",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1400. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1400",
+  "artifactSha256": "20840353d5d2afbf6e48a2e0b868a431a92dd5016a09fec10ca4967731b16dff",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1400",
+    "revision": "",
+    "sha256": ""
+  }
+}

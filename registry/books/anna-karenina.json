@@ -1,0 +1,37 @@
+{
+  "id": "anna-karenina",
+  "book": "anna-karenina",
+  "title": "Anna Karenina",
+  "author": "Leo Tolstoy",
+  "written": "1878",
+  "pages": 860,
+  "parts": 239,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 9,
+  "cover": "assets/covers/anna-karenina.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1399",
+  "license": "Public domain in the USA · Project Gutenberg #1399",
+  "translator": "Constance Garnett",
+  "description": "The complete eight-part novel in Constance Garnett’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1399. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete eight-part novel in Constance Garnett’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1399",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1399. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1399",
+  "artifactSha256": "f047b86fe10b8b9b969eea1ef7493d688b05792b4a900f6f645c93bfff22a852",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1399",
+    "revision": "",
+    "sha256": ""
+  }
+}

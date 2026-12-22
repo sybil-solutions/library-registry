@@ -1,0 +1,37 @@
+{
+  "id": "symposium",
+  "book": "symposium",
+  "title": "The Symposium",
+  "author": "Plato",
+  "written": "c. 385–370 BC",
+  "pages": 90,
+  "parts": 2,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 9,
+  "cover": "assets/covers/symposium.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "Benjamin Jowett",
+  "description": "Alfred North Whitehead once said, “the safest general characterization of the European philosophical tradition is that it consists of a series of footnotes to Plato .” It’s hard to overstate Plato’s influence on the West’s philosophical heritage and its civilization. As the first philosopher whose works survived to the present day, his writings and ideas are often characterized as the starting point of Western philosophy. Nor was his influence confined to the modern form of philosophy—Plato also affected political, religious, and spiritual thinkers, including early Christian theologians. Plato’s works are written as dramatic dialogues. His focus is often on following the argument itself—the “dialectic”—rather than working toward a specific conclusion. His mentor, Socrates, is frequently the principal speaker, but scholars still debate whether Plato was expressing Socrates’ views or merely using Socrates as a mouthpiece for his own ideas. In general, there are forty-five major works attributed to Plato, and all but one are dialogues. Modern scholars agree that roughly half of those were definitely written by him, some of those are definitely forgeries, and the rest they’re still unsure about. In this translation Jowett includes all but one of the works that modern scholars agree are authentic, along with an appendix of selected spurious dialogues. Over time, opinion on which works attributed to Plato were definitely written by him has changed; the only work that modern scholars believe is authentic that Jowett doesn’t include in this collection is “Hippias Major.”",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/plato_dialogues_benjamin-jowett",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett",
+  "artifactSha256": "5448ec1b7e35130ed0cafdf7ceaf69bdb19e573a860f57c1ac80b90dc1d13b76",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett",
+    "revision": "https://github.com/standardebooks/plato_dialogues_benjamin-jowett",
+    "sha256": ""
+  }
+}

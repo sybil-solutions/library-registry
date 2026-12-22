@@ -1,0 +1,37 @@
+{
+  "id": "imitation-christ",
+  "book": "imitation-christ",
+  "title": "The Imitation of Christ",
+  "author": "Thomas à Kempis",
+  "written": "c. 1418–1427",
+  "pages": 220,
+  "parts": 115,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 4,
+  "cover": "assets/covers/imitation-christ.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/thomas-a-kempis/the-imitation-of-christ/william-benham",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "William Benham",
+  "description": "The Imitation of Christ is a Christian devotional book dating to the early 15th century, originally written anonymously but popularly attributed to Thomas à Kempis . A popular piece of religious literature since it was first circulated, the Imitation is divided into four books that instruct the reader to forego worldly goods, to follow Christ, and to receive the sacrament of Communion, all in order to attain spiritual peace. Admired by numerous Christian theologians and mystics throughout the course of centuries, it is today considered to be the most-read Christian devotional work besides the Bible, going through over 745 printings before 1650. The Imitation even found an audience in India with the 19th-century Hindu philosopher-monk Ramakrishna, who cherished it along with the Bhagavad Gita as one of his favorite books.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/thomas-a-kempis_the-imitation-of-christ_william-benham",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/thomas-a-kempis/the-imitation-of-christ/william-benham",
+  "artifactSha256": "821ec87666ce4887f9516597a79b97a9d0668a055efa31b52993eb4b0ff1345d",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/thomas-a-kempis/the-imitation-of-christ/william-benham",
+    "revision": "https://github.com/standardebooks/thomas-a-kempis_the-imitation-of-christ_william-benham",
+    "sha256": ""
+  }
+}

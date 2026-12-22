@@ -1,0 +1,37 @@
+{
+  "id": "rossetti",
+  "book": "vita-nuova",
+  "title": "La Vita Nuova",
+  "author": "Dante Alighieri",
+  "written": "1899",
+  "pages": 0,
+  "parts": 4,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 999,
+  "cover": "assets/cover.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/41085",
+  "license": "Public domain",
+  "translator": "Dante Gabriel Rossetti",
+  "description": "Dante’s intimate book of prose and poetry recounts his love for Beatrice, from their first meeting through grief and poetic transformation. This is the complete English translation by Dante Gabriel Rossetti, with the prefaces and all 33 notes.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Dante Alighieri (1265–1321); English translation by Dante Gabriel Rossetti (1828–1882). The Siddal edition, Ellis and Elvey, London, 1899.",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain",
+    "jurisdiction": "US",
+    "basis": "Dante Alighieri (1265–1321); English translation by Dante Gabriel Rossetti (1828–1882). The Siddal edition, Ellis and Elvey, London, 1899.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/41085",
+  "artifactSha256": "e9bb5bd96ce8cd7b55712c827d4c53799b8ef0564b37e6e76b4b1b1971def559",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/41085",
+    "revision": "",
+    "sha256": ""
+  }
+}

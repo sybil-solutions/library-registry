@@ -1,0 +1,37 @@
+{
+  "id": "oedipus-trilogy",
+  "book": "oedipus-trilogy",
+  "title": "The Oedipus Trilogy",
+  "author": "Sophocles",
+  "written": "c. 441–401 BCE",
+  "pages": 150,
+  "parts": 3,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 27,
+  "cover": "assets/covers/oedipus-trilogy.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/31",
+  "license": "Public domain in the USA · Project Gutenberg #31",
+  "translator": "Francis Storr",
+  "description": "The complete texts of Oedipus the King, Oedipus at Colonus, and Antigone in Francis Storr’s public-domain verse translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #31. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete texts of Oedipus the King, Oedipus at Colonus, and Antigone in Francis Storr’s public-domain verse translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #31",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #31. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/31",
+  "artifactSha256": "ee1b7fe482381ef024524344fb57d319872a5a3ba5da1eb127700e99439f2584",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/31",
+    "revision": "",
+    "sha256": ""
+  }
+}

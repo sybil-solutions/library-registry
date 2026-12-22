@@ -1,0 +1,38 @@
+{
+  "id": "on-incarnation",
+  "book": "on-incarnation",
+  "title": "On the Incarnation",
+  "author": "Athanasius",
+  "written": "c. 318",
+  "pages": 100,
+  "parts": 57,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 3,
+  "cover": "assets/covers/on-incarnation.jpg",
+  "sourceUrl": "https://www.newadvent.org/fathers/2802.htm",
+  "license": "Public domain in the USA",
+  "translator": "Archibald Robertson",
+  "description": "The complete 57-section treatise in Robertson’s revised 1891 translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete 57-section treatise in Robertson’s revised 1891 translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.newadvent.org/fathers/2802.htm",
+  "artifactSha256": "d8f63d2bc4cb69766199e1fba1d698d1c1eaf49783431cd194b5979f7d4c7e81",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.newadvent.org/fathers/2802.htm",
+    "revision": "",
+    "sha256": "d8f63d2bc4cb69766199e1fba1d698d1c1eaf49783431cd194b5979f7d4c7e81",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

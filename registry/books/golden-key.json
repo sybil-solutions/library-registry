@@ -1,0 +1,37 @@
+{
+  "id": "golden-key",
+  "book": "golden-key",
+  "title": "The Golden Key",
+  "author": "George MacDonald",
+  "written": "1867",
+  "pages": 40,
+  "parts": 1,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 16,
+  "cover": "assets/covers/golden-key.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/george-macdonald/short-fiction",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "",
+  "description": "Scottish author and Christian minister George MacDonald is widely regarded as the grandfather of modern fantasy literature, with his imaginative scope laying the foundation for the genre. While he wrote many realistic novels depicting Scottish country life, his enduring legacy rests on his fairy tales and fantasy stories, which deeply influenced literary giants like W. H. Auden, J. R. R. Tolkien , Madeleine L’Engle , and perhaps most notably, C. S. Lewis . Lewis famously wrote that he regarded MacDonald as his “master,” crediting MacDonald with “baptizing his imagination.” MacDonald’s writing is characterized by a distinctive blend of myth, theology, and the surreal. Unlike the rigid moralizing common in Victorian children’s literature, MacDonald believed that the imagination was a God-given faculty to be explored. His stories often operate on the logic of dreams, bypassing the intellect to speak directly to the subconscious. Ordered by date of first publication, this collection comprises George MacDonald’s complete body of short fiction. Included among these works is “Cross Purposes,” a whimsical fairy tale in which the Queen of Fairyland, weary of her well-behaved subjects, sends a graceful fairy and a mischievous goblin to bring mortal children to her court—an endeavour that leads to unexpected crossings of paths and enchanting misadventures. Also included is “The Shadows,” a haunting and allegorical tale that personifies shadows as wise, sorrowful beings who accompany and instruct a lonely man, offering profound reflections on human existence, suffering, and redemption. Taken together, these stories provide a comprehensive view of a writer whose work remains a cornerstone of the fantastic.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/george-macdonald_short-fiction",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/george-macdonald/short-fiction",
+  "artifactSha256": "2ad736966094191e8a041ca2be1aa6d566cb3139ac410062eb83122283e81a77",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/george-macdonald/short-fiction",
+    "revision": "https://github.com/standardebooks/george-macdonald_short-fiction",
+    "sha256": ""
+  }
+}

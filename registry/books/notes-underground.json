@@ -1,0 +1,37 @@
+{
+  "id": "notes-underground",
+  "book": "notes-underground",
+  "title": "Notes from Underground",
+  "author": "Fyodor Dostoevsky",
+  "written": "1864",
+  "pages": 130,
+  "parts": 22,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 1,
+  "cover": "assets/covers/notes-underground.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/fyodor-dostoevsky/notes-from-underground/constance-garnett",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "Constance Garnett",
+  "description": "Notes from Underground is a fictional collection of memoirs written by a civil servant living alone in St. Petersburg. The man is never named and is generally referred to as the Underground Man. The “underground” in the book refers to the narrator’s isolation, which he described in chapter 11 as “listening through a crack under the floor.” It is considered to be one of the first existentialist novels. With this book, Dostoevsky challenged the ideologies of his time, like nihilism and utopianism. The Underground Man shows how idealized rationality in utopias is inherently flawed, because it doesn’t account for the irrational side of humanity. This novel has had a big impact on many different works of literature and philosophy. It has influenced writers like Franz Kafka and Friedrich Nietzsche . A similar character is also found in Martin Scorsese’s Taxi Driver . Notes from Underground was published in 1864 as the first four issues of Epoch , a Russian magazine by Fyodor and Mikhail Dostoevsky. Presented here is Constance Garnett’s translation from 1918.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/fyodor-dostoevsky_notes-from-underground_constance-garnett",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/fyodor-dostoevsky/notes-from-underground/constance-garnett",
+  "artifactSha256": "948bb7420d457f2cebbdf368838b93905548c74bc411c446d7506c51f6ff8a80",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/fyodor-dostoevsky/notes-from-underground/constance-garnett",
+    "revision": "https://github.com/standardebooks/fyodor-dostoevsky_notes-from-underground_constance-garnett",
+    "sha256": ""
+  }
+}

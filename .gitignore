@@ -1,0 +1,4 @@
+.cache/
+dist/library-content.tar.gz
+__pycache__/
+*.pyc

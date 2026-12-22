@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Library registry book",
+  "type": "object",
+  "required": [
+    "id",
+    "book",
+    "title",
+    "author",
+    "written",
+    "pages",
+    "parts",
+    "group",
+    "groupId",
+    "rank",
+    "license",
+    "source",
+    "sourceUrl",
+    "rights",
+    "artifactSha256",
+    "sourcePin"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "book": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "translator": {
+      "type": "string"
+    },
+    "written": {
+      "type": "string"
+    },
+    "pages": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "parts": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "group": {
+      "type": "string"
+    },
+    "groupId": {
+      "type": "string"
+    },
+    "rank": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "license": {
+      "type": "string"
+    },
+    "sourceUrl": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "editionNote": {
+      "type": "string"
+    },
+    "artifactSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "license",
+        "jurisdiction",
+        "basis",
+        "checked"
+      ],
+      "properties": {
+        "license": {
+          "type": "string"
+        },
+        "jurisdiction": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "checked": {
+          "type": "string"
+        }
+      }
+    },
+    "source": {
+      "type": [
+        "object",
+        "string"
+      ]
+    }
+  }
+}

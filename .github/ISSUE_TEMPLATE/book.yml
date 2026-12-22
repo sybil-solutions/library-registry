@@ -1,0 +1,17 @@
+name: Suggest a book
+description: Propose a complete reusable edition
+title: "[Book] "
+labels: book
+body:
+  - type: input
+    id: title
+    attributes: {label: Title and author}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Source URL, revision or SHA-256}
+    validations: {required: true}
+  - type: textarea
+    id: rights
+    attributes: {label: Public-domain or open licence evidence}
+    validations: {required: true}

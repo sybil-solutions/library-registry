@@ -1,0 +1,37 @@
+{
+  "id": "crime-punishment",
+  "book": "crime-punishment",
+  "title": "Crime and Punishment",
+  "author": "Fyodor Dostoevsky",
+  "written": "1866",
+  "pages": 520,
+  "parts": 42,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 1,
+  "cover": "assets/covers/crime-punishment.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2554",
+  "license": "Public domain in the USA · Project Gutenberg #2554",
+  "translator": "Constance Garnett",
+  "description": "The complete six-part novel and epilogue in Constance Garnett’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2554. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete six-part novel and epilogue in Constance Garnett’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2554",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2554. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2554",
+  "artifactSha256": "be6406d996bcac171ac19932a16933e7b151c3f280ee4f03456d9b4f79d66674",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2554",
+    "revision": "",
+    "sha256": ""
+  }
+}

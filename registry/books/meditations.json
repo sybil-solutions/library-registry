@@ -1,0 +1,37 @@
+{
+  "id": "meditations",
+  "book": "meditations",
+  "title": "Meditations",
+  "author": "Marcus Aurelius",
+  "written": "c. 170–180",
+  "pages": 100,
+  "parts": 12,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 21,
+  "cover": "assets/covers/meditations.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "George Long",
+  "description": "Roman Emperor Marcus Aurelius Antoninus Augustus was the model of what we call a philosopher-king. Though his rule was troubled by war and conflict, he remained a thoughtful and even-handed ruler. Meditations isn’t a complete book, but rather a collection of his personal diary entries written over a ten-year campaign in Greece. The entries were never meant to be published; instead, they were a reminder to himself of how to remain calm, tranquil, and kind, even in the worst of situations. In them we see the emperor working out how to deal with the everyday problems all of us face: annoying coworkers, difficult family members, the expectations of others, unrealized goals and achievements, and, ultimately, happiness. The episodic nature of Meditations makes it hard to follow at times, but in exchange we get a deeply personal window into the life of one of Rome’s most unique emperors, and more importantly, a handbook of thoughtful advice on how to live a tranquil, satisfied, and productive life.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/marcus-aurelius_meditations_george-long",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+  "artifactSha256": "fe4c5095ccab726f2b9fa1b36842f9f3634f3e085a5fe80ceb8402f1892c7efd",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+    "revision": "https://github.com/standardebooks/marcus-aurelius_meditations_george-long",
+    "sha256": ""
+  }
+}

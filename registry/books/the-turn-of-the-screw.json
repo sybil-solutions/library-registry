@@ -1,0 +1,37 @@
+{
+  "id": "the-turn-of-the-screw",
+  "book": "the-turn-of-the-screw",
+  "title": "The Turn of the Screw",
+  "author": "Henry James",
+  "written": "1898",
+  "pages": 130,
+  "parts": 25,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 34,
+  "cover": "assets/covers/the-turn-of-the-screw.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/the-turn-of-the-screw",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "",
+  "description": "Henry James’s complete frame narrative and twenty-four chapters.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/dsk1llui0l6pdm34aurddzte-0089-the-turn-of-the-screw-henry-james.epub",
+  "sourceSha256": "a30bbd22d3c959943368b9e8c37fba04d6a0690ba2033d54a900509b72647bc9",
+  "repoUrl": "https://publicdomainlibrary.org/en/ebooks/the-turn-of-the-screw",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "Henry James’s complete frame narrative and twenty-four chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/the-turn-of-the-screw",
+  "artifactSha256": "9a9b522b162edd98bc90855cb5de239931ec44dd85e0a7d000ef0a01af3ab9fa",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/the-turn-of-the-screw",
+    "revision": "https://publicdomainlibrary.org/en/ebooks/the-turn-of-the-screw",
+    "sha256": "a30bbd22d3c959943368b9e8c37fba04d6a0690ba2033d54a900509b72647bc9"
+  }
+}

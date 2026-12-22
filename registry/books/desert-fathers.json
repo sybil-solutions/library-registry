@@ -1,0 +1,38 @@
+{
+  "id": "desert-fathers",
+  "book": "desert-fathers",
+  "title": "The Sayings of the Desert Fathers",
+  "author": "Multiple authors",
+  "written": "4th–5th century",
+  "pages": 250,
+  "parts": 19,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 15,
+  "cover": "assets/covers/desert-fathers.jpg",
+  "sourceUrl": "https://katholikon.org/paradise-of-the-holy-fathers",
+  "license": "Public domain in the USA",
+  "translator": "E. A. Wallis Budge",
+  "description": "The complete counsels and questions/answers of the 1907 Syriac recension, Book I §§1–14 and Book II §§1–4. Not a universally complete Apophthegmata Patrum or Benedicta Ward’s different selection.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete counsels and questions/answers of the 1907 Syriac recension, Book I §§1–14 and Book II §§1–4. Not a universally complete Apophthegmata Patrum or Benedicta Ward’s different selection.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://katholikon.org/paradise-of-the-holy-fathers",
+  "artifactSha256": "853a87e2977343b4097bf1ae741b644ffacea8b8801f3a7278d645034fd70f86",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://katholikon.org/paradise-of-the-holy-fathers",
+    "revision": "",
+    "sha256": "853a87e2977343b4097bf1ae741b644ffacea8b8801f3a7278d645034fd70f86",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

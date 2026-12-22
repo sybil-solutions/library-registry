@@ -1,0 +1,37 @@
+{
+  "id": "paradise-regained",
+  "book": "paradise-regained",
+  "title": "Paradise Regained",
+  "author": "John Milton",
+  "written": "1671",
+  "pages": 60,
+  "parts": 4,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 20,
+  "cover": "assets/covers/paradise-regained.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/58",
+  "license": "Public domain in the USA · Project Gutenberg #58",
+  "translator": "",
+  "description": "Milton’s complete four-book epic poem.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #58. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Milton’s complete four-book epic poem.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #58",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #58. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/58",
+  "artifactSha256": "2403b1d43f111bdf2ca788df1b439401e7c55b3732752ffa632bc85652dc41a0",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/58",
+    "revision": "",
+    "sha256": ""
+  }
+}

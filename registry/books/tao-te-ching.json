@@ -1,0 +1,37 @@
+{
+  "id": "tao-te-ching",
+  "book": "tao-te-ching",
+  "title": "The Tao Teh King",
+  "author": "Laozi",
+  "written": "c. 4th century BCE",
+  "pages": 80,
+  "parts": 81,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 25,
+  "cover": "assets/covers/tao-te-ching.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/216",
+  "license": "Public domain in the USA · Project Gutenberg #216",
+  "translator": "James Legge",
+  "description": "Laozi’s complete eighty-one chapters in James Legge’s public-domain translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #216. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Laozi’s complete eighty-one chapters in James Legge’s public-domain translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #216",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #216. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/216",
+  "artifactSha256": "e2b3a687ba88d9b1f19c33c45a7f0acd09d32f093d4a643e36edc16cf5978b62",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/216",
+    "revision": "",
+    "sha256": ""
+  }
+}

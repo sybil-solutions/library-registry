@@ -1,0 +1,37 @@
+{
+  "id": "black-monk",
+  "book": "black-monk",
+  "title": "The Black Monk",
+  "author": "Anton Chekhov",
+  "written": "1894",
+  "pages": 45,
+  "parts": 9,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 7,
+  "cover": "assets/covers/black-monk.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/13415",
+  "license": "Public domain in the USA",
+  "translator": "Constance Garnett",
+  "description": "The complete nine-chapter story from The Lady with the Dog and Other Stories, 1917.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete nine-chapter story from The Lady with the Dog and Other Stories, 1917.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/13415",
+  "artifactSha256": "738dc1658e82c0e290b52f53850e6d4002d4f21040cd4e0e3ec2b13606d13e25",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/13415",
+    "revision": "",
+    "sha256": ""
+  }
+}

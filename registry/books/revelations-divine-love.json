@@ -1,0 +1,38 @@
+{
+  "id": "revelations-divine-love",
+  "book": "revelations-divine-love",
+  "title": "Revelations of Divine Love — Comfortable Words for Christ’s Lovers",
+  "author": "Julian of Norwich",
+  "written": "c. 1373",
+  "pages": 100,
+  "parts": 25,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 17,
+  "cover": "assets/covers/revelations-divine-love.jpg",
+  "sourceUrl": "https://archive.org/details/comfortablewords00juliuoft",
+  "license": "Public domain in the USA · 1911 Harford Amherst Short Text edition",
+  "translator": "Rev. Dundas Harford",
+  "description": "The complete recovered Amherst Short Text, not the 86-chapter Long Text and not an abridgement. Rev. Dundas Harford’s spelling, punctuation and paragraphing, including all 25 chapters and the introduction, through CHAPTER XXV before the GLOSSARY.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · 1911 Harford Amherst Short Text edition. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete recovered Amherst Short Text, not the 86-chapter Long Text and not an abridgement. Rev. Dundas Harford’s spelling, punctuation and paragraphing, including all 25 chapters and the introduction, through CHAPTER XXV before the GLOSSARY.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · 1911 Harford Amherst Short Text edition",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · 1911 Harford Amherst Short Text edition. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://archive.org/details/comfortablewords00juliuoft",
+  "artifactSha256": "261de13f04189fb85ab93dd1c65333b3b3b67b8b0ba41a210db9b53b5654b6e4",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://archive.org/details/comfortablewords00juliuoft",
+    "revision": "",
+    "sha256": "261de13f04189fb85ab93dd1c65333b3b3b67b8b0ba41a210db9b53b5654b6e4",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ghost-stories-antiquary",
+  "book": "ghost-stories-antiquary",
+  "title": "Ghost Stories of an Antiquary",
+  "author": "M. R. James",
+  "written": "1904",
+  "pages": 180,
+  "parts": 8,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 37,
+  "cover": "assets/covers/ghost-stories-antiquary.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/8486",
+  "license": "Public domain in the USA · Project Gutenberg #8486",
+  "translator": "",
+  "description": "All eight stories of M. R. James’s first collection, including Lost Hearts and Oh, Whistle, and I’ll Come to You, My Lad.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #8486. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "All eight stories of M. R. James’s first collection, including Lost Hearts and Oh, Whistle, and I’ll Come to You, My Lad.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #8486",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #8486. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/8486",
+  "artifactSha256": "1f7eeb46b52920ad84dd11a95d0feeddc939839551e4a83847f2daa20b77776c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/8486",
+    "revision": "",
+    "sha256": ""
+  }
+}

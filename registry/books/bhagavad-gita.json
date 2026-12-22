@@ -1,0 +1,37 @@
+{
+  "id": "bhagavad-gita",
+  "book": "bhagavad-gita",
+  "title": "The Song Celestial — Bhagavad-Gita",
+  "author": "Vyasa",
+  "written": "c. 2nd century BCE",
+  "pages": 100,
+  "parts": 19,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 21,
+  "cover": "assets/covers/bhagavad-gita.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2388",
+  "license": "Public domain in the USA · Project Gutenberg #2388",
+  "translator": "Edwin Arnold",
+  "description": "Sir Edwin Arnold’s complete verse translation, with his preface and notes.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2388. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Sir Edwin Arnold’s complete verse translation, with his preface and notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2388",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2388. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2388",
+  "artifactSha256": "b3e7743516d21755939c87d3671e917be4dd1c0f6fc5188c9a4b836fb5ad1c6c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2388",
+    "revision": "",
+    "sha256": ""
+  }
+}

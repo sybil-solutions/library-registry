@@ -1,0 +1,37 @@
+{
+  "id": "yellow-wallpaper",
+  "book": "yellow-wallpaper",
+  "title": "The Yellow Wallpaper",
+  "author": "Charlotte Perkins Gilman",
+  "written": "1892",
+  "pages": 40,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 21,
+  "cover": "assets/covers/yellow-wallpaper.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1952",
+  "license": "Public domain in the USA · Project Gutenberg #1952",
+  "translator": "Charlotte Perkins Gilman",
+  "description": "The complete text of The Yellow Wallpaper in the public-domain English edition.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1952. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete text of The Yellow Wallpaper in the public-domain English edition.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1952",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1952. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1952",
+  "artifactSha256": "ecbb59dd44f52550845a3a7312d1c8cb6efd264db3fa542e90f482b42015137e",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1952",
+    "revision": "",
+    "sha256": ""
+  }
+}

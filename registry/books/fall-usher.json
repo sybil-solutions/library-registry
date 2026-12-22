@@ -1,0 +1,37 @@
+{
+  "id": "fall-usher",
+  "book": "fall-usher",
+  "title": "The Fall of the House of Usher",
+  "author": "Edgar Allan Poe",
+  "written": "1839",
+  "pages": 25,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 29,
+  "cover": "assets/covers/fall-usher.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/932",
+  "license": "Public domain in the USA · Project Gutenberg #932",
+  "translator": "",
+  "description": "The complete story with Poe’s epigraph and footnotes.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #932. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete story with Poe’s epigraph and footnotes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #932",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #932. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/932",
+  "artifactSha256": "7f475c721fb84374b49f632e34df5e36142a967428424abdc41b1bf155220b50",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/932",
+    "revision": "",
+    "sha256": ""
+  }
+}

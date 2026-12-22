@@ -1,0 +1,37 @@
+{
+  "id": "brothers-karamazov",
+  "book": "brothers-karamazov",
+  "title": "The Brothers Karamazov",
+  "author": "Fyodor Dostoevsky",
+  "written": "1880",
+  "pages": 840,
+  "parts": 96,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 2,
+  "cover": "assets/covers/brothers-karamazov.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/28054",
+  "license": "Public domain in the USA · Project Gutenberg #28054",
+  "translator": "Constance Garnett",
+  "description": "The complete twelve-book novel and epilogue in Constance Garnett’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #28054. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete twelve-book novel and epilogue in Constance Garnett’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #28054",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #28054. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/28054",
+  "artifactSha256": "d644a9420d26b296e6c8b40ec49ecde19485110c828f6f63b9302a2a58827ebf",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/28054",
+    "revision": "",
+    "sha256": ""
+  }
+}

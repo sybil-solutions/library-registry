@@ -1,0 +1,37 @@
+{
+  "id": "around-world",
+  "book": "around-world",
+  "title": "Around the World in Eighty Days",
+  "author": "Jules Verne",
+  "written": "1872",
+  "pages": 210,
+  "parts": 37,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 14,
+  "cover": "assets/covers/around-world.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/103",
+  "license": "Public domain in the USA · Project Gutenberg #103",
+  "translator": "George Makepeace Towle",
+  "description": "The complete thirty-seven-chapter novel in George Makepeace Towle’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #103. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete thirty-seven-chapter novel in George Makepeace Towle’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #103",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #103. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/103",
+  "artifactSha256": "39d31f331b0516eac9c73578d6844cc45f514e0ff9e627617b83e57dd1ecc78f",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/103",
+    "revision": "",
+    "sha256": ""
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "queen-spades",
+  "book": "queen-spades",
+  "title": "The Queen of Spades",
+  "author": "Alexander Pushkin",
+  "written": "1834",
+  "pages": 20,
+  "parts": 1,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 13,
+  "cover": "assets/covers/queen-spades.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/23058",
+  "license": "Public domain in the USA · Project Gutenberg #23058",
+  "translator": "H. Twitchell",
+  "description": "The complete story in H. Twitchell’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #23058. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete story in H. Twitchell’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #23058",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #23058. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/23058",
+  "artifactSha256": "168bf10c8bb5030d421c350365365fc8361d5758eab19506d86e0dd3486631e8",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/23058",
+    "revision": "",
+    "sha256": ""
+  }
+}

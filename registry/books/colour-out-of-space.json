@@ -1,0 +1,37 @@
+{
+  "id": "colour-out-of-space",
+  "book": "colour-out-of-space",
+  "title": "The Colour Out of Space",
+  "author": "H. P. Lovecraft",
+  "written": "1927",
+  "pages": 35,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 28,
+  "cover": "assets/covers/colour-out-of-space.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/68236",
+  "license": "Public domain in the USA · Project Gutenberg #68236",
+  "translator": "",
+  "description": "The complete story from its first publication text.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #68236. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete story from its first publication text.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #68236",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #68236. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/68236",
+  "artifactSha256": "6a1d0922d8d76b9a62a2650bc9bb7b97ed07474f5ecedbc90e6848a1095d4fb6",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/68236",
+    "revision": "",
+    "sha256": ""
+  }
+}

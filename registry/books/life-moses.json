@@ -1,0 +1,38 @@
+{
+  "id": "life-moses",
+  "book": "life-moses",
+  "title": "The Life of Moses",
+  "author": "Gregory of Nyssa",
+  "written": "4th century",
+  "pages": 140,
+  "parts": 37,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 2,
+  "cover": "assets/covers/life-moses.jpg",
+  "sourceUrl": "https://voicesofthefathers.org/library/life-of-moses",
+  "license": "CC BY-NC 4.0 · noncommercial reuse only",
+  "translator": "Voices of the Fathers",
+  "description": "Gregory of Nyssa’s complete treatise in 37 reading sections: I.1–77 and II.1–321. This modern English edition is openly licensed for noncommercial use; it is not public domain.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "CC BY-NC 4.0 · noncommercial reuse only. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named. Philippe de Champaigne, Moses Presenting the Tablets of the Law, c.1648; public-domain painting via Wikimedia Commons.",
+  "editionNote": "Gregory of Nyssa’s complete treatise in 37 reading sections: I.1–77 and II.1–321. This modern English edition is openly licensed for noncommercial use; it is not public domain. Philippe de Champaigne, Moses Presenting the Tablets of the Law, c.1648; public-domain painting via Wikimedia Commons.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "CC BY-NC 4.0 · noncommercial reuse only",
+    "jurisdiction": "US",
+    "basis": "CC BY-NC 4.0 · noncommercial reuse only. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named. Philippe de Champaigne, Moses Presenting the Tablets of the Law, c.1648; public-domain painting via Wikimedia Commons.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://voicesofthefathers.org/library/life-of-moses",
+  "artifactSha256": "fdc85ca146a08e45c10609464c9923aa01065411607cafd8219d4535e0d53bc1",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://voicesofthefathers.org/library/life-of-moses",
+    "revision": "",
+    "sha256": "fdc85ca146a08e45c10609464c9923aa01065411607cafd8219d4535e0d53bc1",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

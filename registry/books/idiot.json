@@ -1,0 +1,37 @@
+{
+  "id": "idiot",
+  "book": "idiot",
+  "title": "The Idiot",
+  "author": "Fyodor Dostoevsky",
+  "written": "1869",
+  "pages": 700,
+  "parts": 50,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 4,
+  "cover": "assets/covers/idiot.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2638",
+  "license": "Public domain in the USA · Project Gutenberg #2638",
+  "translator": "Eva Martin",
+  "description": "The complete four-part novel in Eva Martin’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2638. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete four-part novel in Eva Martin’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2638",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2638. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2638",
+  "artifactSha256": "e64e1d765546f02b0aebf88f3b9bd3a287a075bb7f251ff460740812fd0f274e",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2638",
+    "revision": "",
+    "sha256": ""
+  }
+}

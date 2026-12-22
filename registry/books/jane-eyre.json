@@ -1,0 +1,37 @@
+{
+  "id": "jane-eyre",
+  "book": "jane-eyre",
+  "title": "Jane Eyre",
+  "author": "Charlotte Brontë",
+  "written": "1847",
+  "pages": 530,
+  "parts": 40,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 26,
+  "cover": "assets/covers/jane-eyre.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/jane-eyre",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "",
+  "description": "Charlotte Brontë’s complete novel in thirty-eight chapters.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/s9rs1kmaune3moodxxcfdct2-0005-jane-eyre-charlotte-bronte.epub",
+  "sourceSha256": "dda29fa960de6519bb448c08141e312db3ef8746a26686e345777ee973d942e2",
+  "repoUrl": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "Charlotte Brontë’s complete novel in thirty-eight chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/jane-eyre",
+  "artifactSha256": "162436b57203cf55c972f1f700d8a5c76760dcd1ed6942e96fbfb1637ce57fe9",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/jane-eyre",
+    "revision": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre",
+    "sha256": "dda29fa960de6519bb448c08141e312db3ef8746a26686e345777ee973d942e2"
+  }
+}

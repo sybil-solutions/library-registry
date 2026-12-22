@@ -1,0 +1,37 @@
+{
+  "id": "dubliners",
+  "book": "dubliners",
+  "title": "Dubliners",
+  "author": "James Joyce",
+  "written": "1914",
+  "pages": 230,
+  "parts": 15,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 33,
+  "cover": "assets/covers/dubliners.jpg",
+  "sourceUrl": "https://publicdomainlibrary.org/en/ebooks/dubliners",
+  "license": "Public domain in the USA · CC0 edition contributions",
+  "translator": "",
+  "description": "All fifteen stories of Joyce’s Dubliners, from The Sisters through The Dead.",
+  "downloadUrl": "https://publicdomainlibrary.org/uploads/attachments/bv2xfz8sno0kivla44otgxsp-0062-dubliners-james-joyce.epub",
+  "sourceSha256": "6a2be4030c4b7a5f0a99c9b0752e724f7433ae8da91a44f2ec44f0b4a2a2d45a",
+  "repoUrl": "https://publicdomainlibrary.org/en/ebooks/dubliners",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "All fifteen stories of Joyce’s Dubliners, from The Sisters through The Dead.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://publicdomainlibrary.org/en/ebooks/dubliners",
+  "artifactSha256": "19dc2b972271d702ff210e3da89b21e71c845bf2c5ab793307f0d1ced4f97e43",
+  "sourcePin": {
+    "kind": "public-domain-library",
+    "url": "https://publicdomainlibrary.org/en/ebooks/dubliners",
+    "revision": "https://publicdomainlibrary.org/en/ebooks/dubliners",
+    "sha256": "6a2be4030c4b7a5f0a99c9b0752e724f7433ae8da91a44f2ec44f0b4a2a2d45a"
+  }
+}

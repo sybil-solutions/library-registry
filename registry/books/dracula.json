@@ -1,0 +1,37 @@
+{
+  "id": "dracula",
+  "book": "dracula",
+  "title": "Dracula",
+  "author": "Bram Stoker",
+  "written": "1897",
+  "pages": 420,
+  "parts": 27,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 30,
+  "cover": "assets/covers/dracula.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/345",
+  "license": "Public domain in the USA · Project Gutenberg #345",
+  "translator": "",
+  "description": "The complete epistolary novel; publisher catalogue pages after the story are omitted.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #345. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "The complete epistolary novel; publisher catalogue pages after the story are omitted.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #345",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #345. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/345",
+  "artifactSha256": "35372238d76ffe7846f9a41c32a7af79840f54fbbb3d6d356b5bf5bcfeaa8803",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/345",
+    "revision": "",
+    "sha256": ""
+  }
+}

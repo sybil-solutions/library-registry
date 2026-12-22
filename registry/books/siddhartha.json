@@ -1,0 +1,37 @@
+{
+  "id": "siddhartha",
+  "book": "siddhartha",
+  "title": "Siddhartha",
+  "author": "Hermann Hesse",
+  "written": "1922",
+  "pages": 150,
+  "parts": 14,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 17,
+  "cover": "assets/covers/siddhartha.jpg",
+  "sourceUrl": "https://standardebooks.org/ebooks/hermann-hesse/siddhartha/various-translators",
+  "license": "Public-domain source text · CC0 edition contributions",
+  "translator": "Gunther Olesch, Anke Dreher, Amy Coulter, Stefan Langer and Semyon Chaichenets",
+  "description": "Hermann Hesse wrote Siddhartha during a period in his life in which he suffered what he described as a “sickness with life.” He claimed to be unable to complete the book because he had not experienced the kind of nirvana that Siddhartha, the main character, wants to achieve—so Hesse surrounded himself with sacred Buddhist and Hindu teachings and lived as a recluse in order to complete this work. Siddhartha is a short, simple tale of a man’s quest to achieve enlightenment and happiness. Over twelve short chapters the reader follows Siddhartha through his time as a young adult, to his exploration of spirituality as a traveling ascetic, to his delvings in lust, business, and greed, to his time as an old man. At each stage of his life Siddhartha yearns for nirvana, finally achieving it only after realizing that it’s all of life’s experiences that form it, not the teachings of any one man. Today Siddhartha remains an influential text in new Western spirituality.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "https://github.com/standardebooks/hermann-hesse_siddhartha_various-translators",
+  "copyright": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+  "editionNote": "",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public-domain source text · CC0 edition contributions",
+    "jurisdiction": "US",
+    "basis": "The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "checked": "2026-12-22"
+  },
+  "source": "https://standardebooks.org/ebooks/hermann-hesse/siddhartha/various-translators",
+  "artifactSha256": "d9f116db36719fd2092b6d1122f17c64abd272a000b3184550fb21a20ab7bea3",
+  "sourcePin": {
+    "kind": "standard-ebooks",
+    "url": "https://standardebooks.org/ebooks/hermann-hesse/siddhartha/various-translators",
+    "revision": "https://github.com/standardebooks/hermann-hesse_siddhartha_various-translators",
+    "sha256": ""
+  }
+}

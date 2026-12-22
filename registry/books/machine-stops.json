@@ -1,0 +1,37 @@
+{
+  "id": "machine-stops",
+  "book": "machine-stops",
+  "title": "The Machine Stops",
+  "author": "E. M. Forster",
+  "written": "1909",
+  "pages": 45,
+  "parts": 1,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 22,
+  "cover": "assets/covers/machine-stops.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/72890",
+  "license": "Public domain in the USA",
+  "translator": "E. M. Forster",
+  "description": "The Machine Stops, complete, extracted from The Eternal Moment and Other Stories without including subsequent stories.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The Machine Stops, complete, extracted from The Eternal Moment and Other Stories without including subsequent stories.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/72890",
+  "artifactSha256": "369014ef3c3e23b9866a988a41964fefcce7bbe492df18471991b3b5a9567d6a",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/72890",
+    "revision": "",
+    "sha256": ""
+  }
+}

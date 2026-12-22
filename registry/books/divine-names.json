@@ -1,0 +1,38 @@
+{
+  "id": "divine-names",
+  "book": "divine-names",
+  "title": "The Divine Names",
+  "author": "Pseudo-Dionysius",
+  "written": "5th–6th century",
+  "pages": 120,
+  "parts": 15,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 7,
+  "cover": "assets/covers/divine-names.jpg",
+  "sourceUrl": "https://katholikon.org/dionysius-the-areopagite/divine-names",
+  "license": "Public domain in the USA",
+  "translator": "John Parker",
+  "description": "The complete 13 chapters, preface, and Ignatius note from the 1897 translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete 13 chapters, preface, and Ignatius note from the 1897 translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://katholikon.org/dionysius-the-areopagite/divine-names",
+  "artifactSha256": "e77d57ec5972d24188ec42dabed1d1699a1249222619764940be5e2304d3a3b4",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://katholikon.org/dionysius-the-areopagite/divine-names",
+    "revision": "",
+    "sha256": "e77d57ec5972d24188ec42dabed1d1699a1249222619764940be5e2304d3a3b4",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

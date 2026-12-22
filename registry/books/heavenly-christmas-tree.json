@@ -1,0 +1,37 @@
+{
+  "id": "heavenly-christmas-tree",
+  "book": "heavenly-christmas-tree",
+  "title": "The Heavenly Christmas Tree",
+  "author": "Fyodor Dostoevsky",
+  "written": "1876",
+  "pages": 20,
+  "parts": 1,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 27,
+  "cover": "assets/covers/heavenly-christmas-tree.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/40745",
+  "license": "Public domain in the USA · Project Gutenberg #40745",
+  "translator": "Constance Garnett",
+  "description": "A complete Christmas tale from An Honest Thief and Other Stories, ending exactly before The Peasant Marey.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #40745. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "A complete Christmas tale from An Honest Thief and Other Stories, ending exactly before The Peasant Marey.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #40745",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #40745. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/40745",
+  "artifactSha256": "e9237742fbd00805f109c82c7ab8726c62081522d61fa2f46741037de56524aa",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/40745",
+    "revision": "",
+    "sha256": ""
+  }
+}

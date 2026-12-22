@@ -1,0 +1,37 @@
+{
+  "id": "castle-of-otranto",
+  "book": "castle-of-otranto",
+  "title": "The Castle of Otranto",
+  "author": "Horace Walpole",
+  "written": "1764",
+  "pages": 100,
+  "parts": 8,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 39,
+  "cover": "assets/covers/castle-of-otranto.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/696",
+  "license": "Public domain in the USA · Project Gutenberg #696",
+  "translator": "",
+  "description": "Horace Walpole’s complete Gothic novel in five chapters, with Henry Morley’s introduction, the preface to the first edition, and the dedication sonnet.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #696. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Horace Walpole’s complete Gothic novel in five chapters, with Henry Morley’s introduction, the preface to the first edition, and the dedication sonnet.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #696",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #696. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/696",
+  "artifactSha256": "23daedff207bf7fc65064c42949cd3f18a07d6a99d3bb0e0597d1d2f147cc72a",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/696",
+    "revision": "",
+    "sha256": ""
+  }
+}

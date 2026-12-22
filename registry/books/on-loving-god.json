@@ -1,0 +1,38 @@
+{
+  "id": "on-loving-god",
+  "book": "on-loving-god",
+  "title": "On Loving God",
+  "author": "Bernard of Clairvaux",
+  "written": "c. 1128",
+  "pages": 50,
+  "parts": 16,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 19,
+  "cover": "assets/covers/on-loving-god.jpg",
+  "sourceUrl": "https://exchanged.education/read/49/on-loving-god",
+  "license": "Public domain in the US",
+  "translator": "William Harman van Allen",
+  "description": "All 15 chapters and dedication from Saint Bernard On Loving God, translated by William Harman van Allen, Caldey Books no. 1, 1909. Not the incomplete Patmore selection.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the US. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "All 15 chapters and dedication from Saint Bernard On Loving God, translated by William Harman van Allen, Caldey Books no. 1, 1909. Not the incomplete Patmore selection.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the US",
+    "jurisdiction": "US",
+    "basis": "Public domain in the US. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://exchanged.education/read/49/on-loving-god",
+  "artifactSha256": "8ed975e437b91ee689ebfe6873757fb3894a4613319aae79d49a66cd2f23cec3",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://exchanged.education/read/49/on-loving-god",
+    "revision": "",
+    "sha256": "8ed975e437b91ee689ebfe6873757fb3894a4613319aae79d49a66cd2f23cec3",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

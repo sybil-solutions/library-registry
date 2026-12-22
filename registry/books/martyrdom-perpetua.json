@@ -1,0 +1,38 @@
+{
+  "id": "martyrdom-perpetua",
+  "book": "martyrdom-perpetua",
+  "title": "The Martyrdom of Perpetua and Felicity",
+  "author": "Multiple authors",
+  "written": "c. 203",
+  "pages": 25,
+  "parts": 7,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 14,
+  "cover": "assets/covers/martyrdom-perpetua.jpg",
+  "sourceUrl": "https://www.tertullian.org/anf/anf03/anf03-54.htm",
+  "license": "Public domain in the USA",
+  "translator": "R. E. Wallis",
+  "description": "The complete preface and six chapters of the Passion of Perpetua and Felicity from Ante-Nicene Fathers III, 1885.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "The complete preface and six chapters of the Passion of Perpetua and Felicity from Ante-Nicene Fathers III, 1885.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.tertullian.org/anf/anf03/anf03-54.htm",
+  "artifactSha256": "9941e63020dc0674e52245183c5765d99e39c50caabe4289a89fbdf6fc4a2d6e",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.tertullian.org/anf/anf03/anf03-54.htm",
+    "revision": "",
+    "sha256": "9941e63020dc0674e52245183c5765d99e39c50caabe4289a89fbdf6fc4a2d6e",
+    "pinBasis": "normalized-artifact digest carried forward from website import"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1-enoch",
+  "book": "1-enoch",
+  "title": "1 Enoch",
+  "author": "Multiple authors",
+  "written": "c. 300–100 BC",
+  "pages": 150,
+  "parts": 108,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 12,
+  "cover": "assets/covers/1-enoch.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/77935",
+  "license": "Public domain in the USA",
+  "translator": "R. H. Charles",
+  "description": "All 108 chapters of 1 Enoch from Charles’s second-edition translation.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+  "editionNote": "All 108 chapters of 1 Enoch from Charles’s second-edition translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA. Source and edition provenance are retained in the collection notices; Project Gutenberg, Standard Ebooks and other host terms apply separately where named.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/77935",
+  "artifactSha256": "77adc65523c31634f954cc38d74adbfc1f3037828b55cdcfdab602ecd74cad4c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/77935",
+    "revision": "",
+    "sha256": ""
+  }
+}
