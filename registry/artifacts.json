@@ -2634,6 +2634,31 @@
       }
     ]
   },
+  "republic": {
+    "artifactSha256": "bdee65bf6ffc7469a900367d1fb1303a251231bcb914191f0a80454f284d7a53",
+    "files": [
+      {
+        "path": "data/republic/all.json",
+        "bytes": 1278287,
+        "sha256": "ecf6368937c28ae27ced19b6d5c3e7aec4a97259e25385bfbc447bd420cb49c4"
+      },
+      {
+        "path": "data/republic/meta.json",
+        "bytes": 1455,
+        "sha256": "492a419c9e30adc61fc22c6adb1fc02b85cb120e42ef57ce1d1fd22beef21501"
+      },
+      {
+        "path": "data/republic/republic.json",
+        "bytes": 1276863,
+        "sha256": "02cd4348f98b98723d6b8fa3febe1d003c6544b8252805e841bd0556f7268bc0"
+      },
+      {
+        "path": "assets/covers/republic.jpg",
+        "bytes": 13952,
+        "sha256": "384830b7cc6e980b4c83274e9b64c891ccb0d411529cc6f2cb8c77ceb1b42c8f"
+      }
+    ]
+  },
   "resurrection": {
     "artifactSha256": "9b14304122182c70c093f18a64b4da5036cf38094c8b5b16338c19d48bff14fc",
     "files": [

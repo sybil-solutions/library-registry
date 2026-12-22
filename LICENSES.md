@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **128 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **129 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -903,6 +903,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #36238](https://www.gutenberg.org/ebooks/36238)
 - **Licence:** Public domain in the USA · Project Gutenberg #36238
 - **Coverage:** 15 reading parts; 54,461 words.
+
+### The Republic — Plato
+
+- **Edition/translation:** Benjamin Jowett (c. 380 BC)
+- **Source:** [Project Gutenberg #1497](https://www.gutenberg.org/ebooks/1497)
+- **Licence:** Public domain in the USA · Project Gutenberg #1497
+- **Coverage:** 12 reading parts; 216,208 words.
 
 ## Typefaces
 

@@ -1,0 +1,37 @@
+{
+  "id": "republic",
+  "book": "republic",
+  "title": "The Republic",
+  "author": "Plato",
+  "written": "c. 380 BC",
+  "pages": 500,
+  "parts": 12,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 28,
+  "cover": "assets/covers/republic.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1497",
+  "license": "Public domain in the USA · Project Gutenberg #1497",
+  "translator": "Benjamin Jowett",
+  "description": "Plato’s complete dialogue on justice and the ideal city in Benjamin Jowett’s public-domain English translation, with the full introduction and analysis and all ten books.",
+  "downloadUrl": "",
+  "sourceSha256": "aac4dd19283dc765702b604afb00638da80ab671903623ab20ae0bc367629536",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1497. Benjamin Jowett’s English translation of Plato’s Republic was first published in 1871 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Plato’s complete dialogue on justice and the ideal city in Benjamin Jowett’s public-domain English translation, with the full introduction and analysis and all ten books.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1497",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1497. Benjamin Jowett’s English translation of Plato’s Republic was first published in 1871 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1497",
+  "artifactSha256": "bdee65bf6ffc7469a900367d1fb1303a251231bcb914191f0a80454f284d7a53",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1497",
+    "revision": "",
+    "sha256": "aac4dd19283dc765702b604afb00638da80ab671903623ab20ae0bc367629536"
+  }
+}

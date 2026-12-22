@@ -695,6 +695,27 @@
         "As a novel-writer and a dramatist",
         "The king of the gnomes"
       ]
+    },
+    {
+      "id": "republic",
+      "pg": 1497,
+      "title": "The Republic",
+      "author": "Plato",
+      "pages": 500,
+      "written": "c. 380 BC",
+      "group": "ancient",
+      "rank": 28,
+      "translator": "Benjamin Jowett",
+      "profile": "registry-v6-custom",
+      "description": "Plato’s complete dialogue on justice and the ideal city in Benjamin Jowett’s public-domain English translation, with the full introduction and analysis and all ten books.",
+      "reason": "Completes the core Plato shelf beside Symposium and Phaedo on the ancient philosophy shelf.",
+      "status": "accepted",
+      "expect": [
+        12,
+        "Introduction and Analysis",
+        "The Republic of Plato is the longest",
+        "pilgrimage of a thousand years"
+      ]
     }
   ],
   "accepted": [],
