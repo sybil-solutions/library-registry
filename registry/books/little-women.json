@@ -1,0 +1,37 @@
+{
+  "id": "little-women",
+  "book": "little-women",
+  "title": "Little Women",
+  "author": "Louisa May Alcott",
+  "written": "1868",
+  "pages": 450,
+  "parts": 47,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 34,
+  "cover": "assets/covers/little-women.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/514",
+  "license": "Public domain in the USA · Project Gutenberg #514",
+  "translator": "",
+  "description": "Louisa May Alcott’s complete four-part novel of Meg, Jo, Beth and Amy March growing up during and after the American Civil War.",
+  "downloadUrl": "",
+  "sourceSha256": "66a9592f4f279d84b1f144e390d8e0f955fed5bef87fea60e95829834b2e7a03",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #514. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Louisa May Alcott’s complete four-part novel of Meg, Jo, Beth and Amy March growing up during and after the American Civil War.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #514",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #514; edition verified public domain in the USA on Project Gutenberg.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/514",
+  "artifactSha256": "2f7eaef29f0cbcaf1e8aa78ca5ec12d7686e0fd9e8ee266c82d311db064d69eb",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/514",
+    "revision": "",
+    "sha256": "66a9592f4f279d84b1f144e390d8e0f955fed5bef87fea60e95829834b2e7a03"
+  }
+}

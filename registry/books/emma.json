@@ -1,0 +1,37 @@
+{
+  "id": "emma",
+  "book": "emma",
+  "title": "Emma",
+  "author": "Jane Austen",
+  "written": "1815",
+  "pages": 430,
+  "parts": 55,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 33,
+  "cover": "assets/covers/emma.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/158",
+  "license": "Public domain in the USA · Project Gutenberg #158",
+  "translator": "",
+  "description": "Jane Austen’s comic novel of Emma Woodhouse, whose matchmaking schemes unsettle Highbury until Mr. Knightley challenges her judgment.",
+  "downloadUrl": "",
+  "sourceSha256": "523735a2dd01b99bc56320340e0fea974af893bac022aeec04b5579bf592cc06",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #158. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Jane Austen’s comic novel of Emma Woodhouse, whose matchmaking schemes unsettle Highbury until Mr. Knightley challenges her judgment.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #158",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #158; edition verified public domain in the USA on Project Gutenberg.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/158",
+  "artifactSha256": "e08ee57dfa18c47a3a9ee1d152c3b21b9ead0e11318485e936fb7476cf19a027",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/158",
+    "revision": "",
+    "sha256": "523735a2dd01b99bc56320340e0fea974af893bac022aeec04b5579bf592cc06"
+  }
+}

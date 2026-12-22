@@ -1,0 +1,37 @@
+{
+  "id": "treasure-island",
+  "book": "treasure-island",
+  "title": "Treasure Island",
+  "author": "Robert Louis Stevenson",
+  "written": "1883",
+  "pages": 240,
+  "parts": 34,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 35,
+  "cover": "assets/covers/treasure-island.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/120",
+  "license": "Public domain in the USA · Project Gutenberg #120",
+  "translator": "",
+  "description": "Robert Louis Stevenson’s complete pirate adventure, from Billy Bones at the Admiral Benbow to Jim Hawkins’s voyage for Flint’s treasure.",
+  "downloadUrl": "",
+  "sourceSha256": "52758fe30fb635ab34f82460c96691f2acf0a88c59e303b7360976181edb8aae",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #120. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Robert Louis Stevenson’s complete pirate adventure, from Billy Bones at the Admiral Benbow to Jim Hawkins’s voyage for Flint’s treasure.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #120",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #120; edition verified public domain in the USA on Project Gutenberg.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/120",
+  "artifactSha256": "733930b26f9532479a95c30f8f80c1e51402891cd1b4388489d9efe698a27131",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/120",
+    "revision": "",
+    "sha256": "52758fe30fb635ab34f82460c96691f2acf0a88c59e303b7360976181edb8aae"
+  }
+}

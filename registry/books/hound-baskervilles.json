@@ -1,0 +1,37 @@
+{
+  "id": "hound-baskervilles",
+  "book": "hound-baskervilles",
+  "title": "The Hound of the Baskervilles",
+  "author": "Arthur Conan Doyle",
+  "written": "1902",
+  "pages": 220,
+  "parts": 15,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 41,
+  "cover": "assets/covers/hound-baskervilles.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2852",
+  "license": "Public domain in the USA · Project Gutenberg #2852",
+  "translator": "",
+  "description": "Arthur Conan Doyle’s complete Sherlock Holmes novel of the spectral hound haunting the Baskerville family on Dartmoor.",
+  "downloadUrl": "",
+  "sourceSha256": "3b42d20ce88ebef4e54b0c6177a234d22297b90ba62373de33f6e64e92e4dfce",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2852. Project Gutenberg’s public-domain edition text and cover are used with its licence notice omitted from the reading text.",
+  "editionNote": "Arthur Conan Doyle’s complete Sherlock Holmes novel of the spectral hound haunting the Baskerville family on Dartmoor.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2852",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2852; edition verified public domain in the USA on Project Gutenberg.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2852",
+  "artifactSha256": "ddf473a56fea1d72f32ac1f6ee470f3f40207c694d777970c6683805e5d06485",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2852",
+    "revision": "",
+    "sha256": "3b42d20ce88ebef4e54b0c6177a234d22297b90ba62373de33f6e64e92e4dfce"
+  }
+}

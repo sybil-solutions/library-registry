@@ -573,6 +573,86 @@
         "Opinions about Tolstoy",
         "time alone will prove"
       ]
+    },
+    {
+      "id": "emma",
+      "pg": 158,
+      "title": "Emma",
+      "author": "Jane Austen",
+      "pages": 430,
+      "written": "1815",
+      "group": "classics",
+      "rank": 33,
+      "translator": "",
+      "profile": "registry-v2-custom",
+      "description": "Jane Austen’s comic novel of Emma Woodhouse, whose matchmaking schemes unsettle Highbury until Mr. Knightley challenges her judgment.",
+      "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
+      "status": "accepted",
+      "expect": [
+        55,
+        "Chapter I",
+        "Chapter I"
+      ]
+    },
+    {
+      "id": "little-women",
+      "pg": 514,
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "pages": 450,
+      "written": "1868",
+      "group": "classics",
+      "rank": 34,
+      "translator": "",
+      "profile": "registry-v2-custom",
+      "description": "Louisa May Alcott’s complete four-part novel of Meg, Jo, Beth and Amy March growing up during and after the American Civil War.",
+      "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
+      "status": "accepted",
+      "expect": [
+        47,
+        "Chapter One · Playing Pilgrims",
+        "Chapter One · Playing Pilgrims"
+      ]
+    },
+    {
+      "id": "treasure-island",
+      "pg": 120,
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "pages": 240,
+      "written": "1883",
+      "group": "classics",
+      "rank": 35,
+      "translator": "",
+      "profile": "registry-v2-custom",
+      "description": "Robert Louis Stevenson’s complete pirate adventure, from Billy Bones at the Admiral Benbow to Jim Hawkins’s voyage for Flint’s treasure.",
+      "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
+      "status": "accepted",
+      "expect": [
+        34,
+        "I · The Old Sea-dog at the “Admiral Benbow”",
+        "I · The Old Sea-dog at the “Admiral Benbow”"
+      ]
+    },
+    {
+      "id": "hound-baskervilles",
+      "pg": 2852,
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "pages": 220,
+      "written": "1902",
+      "group": "dark",
+      "rank": 41,
+      "translator": "",
+      "profile": "registry-v2-custom",
+      "description": "Arthur Conan Doyle’s complete Sherlock Holmes novel of the spectral hound haunting the Baskerville family on Dartmoor.",
+      "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
+      "status": "accepted",
+      "expect": [
+        15,
+        "Chapter 1 · Mr. Sherlock Holmes",
+        "Chapter 1 · Mr. Sherlock Holmes"
+      ]
     }
   ],
   "accepted": [],
