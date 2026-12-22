@@ -737,6 +737,27 @@
         "This is the story of what a Woman’s patience can endure",
         "let Marian end our Story"
       ]
+    },
+    {
+      "id": "three-musketeers",
+      "pg": 1257,
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "pages": 600,
+      "written": "1844",
+      "group": "classics",
+      "rank": 37,
+      "translator": "",
+      "profile": "registry-v8-custom",
+      "description": "Alexandre Dumas’s complete historical adventure novel, following d’Artagnan, Athos, Porthos, and Aramis through their service to Louis XIII and their struggle against Cardinal Richelieu.",
+      "reason": "A landmark public-domain adventure classic beside the library’s Dumas-era novel shelf.",
+      "status": "accepted",
+      "expect": [
+        69,
+        "Author’s Preface",
+        "In which it is proved",
+        "at the expense of his generous Eminence"
+      ]
     }
   ],
   "accepted": [],

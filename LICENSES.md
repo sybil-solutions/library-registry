@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **130 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **131 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -917,6 +917,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #583](https://www.gutenberg.org/ebooks/583)
 - **Licence:** Public domain in the USA · Project Gutenberg #583
 - **Coverage:** 63 reading parts; 244,367 words.
+
+### The Three Musketeers — Alexandre Dumas
+
+- **Edition/translation:** English translation (1844)
+- **Source:** [Project Gutenberg #1257](https://www.gutenberg.org/ebooks/1257)
+- **Licence:** Public domain in the USA · Project Gutenberg #1257
+- **Coverage:** 69 reading parts; 228,576 words.
 
 ## Typefaces
 

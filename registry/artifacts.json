@@ -3084,6 +3084,31 @@
       }
     ]
   },
+  "three-musketeers": {
+    "artifactSha256": "46a418fb51cf03e6b933200a82d8fa1efc7b2fb68312498c75c0780b81ebef31",
+    "files": [
+      {
+        "path": "data/three-musketeers/all.json",
+        "bytes": 1463597,
+        "sha256": "eebaf9ea09a840640b526c63ded1f858e70cb6fe87de552ff488b1405ca4fadf"
+      },
+      {
+        "path": "data/three-musketeers/meta.json",
+        "bytes": 4101,
+        "sha256": "57b029b8ebe58ed5f922c839bb8479fbd5c9dda72699e0f36e2db49a1b355f4f"
+      },
+      {
+        "path": "data/three-musketeers/three-musketeers.json",
+        "bytes": 1459527,
+        "sha256": "1361cdf327279c644e0281728769453ae23707b58fd220844e0431f2b066ad43"
+      },
+      {
+        "path": "assets/covers/three-musketeers.jpg",
+        "bytes": 19876,
+        "sha256": "e0dd8e88dd387b83d9e4c2667b177990e7f2dfb13a60b89ad3bbed0e4d4ca845"
+      }
+    ]
+  },
   "thus-spake-zarathustra": {
     "artifactSha256": "e2bb14ad8588c0f2d0e5e0a809811f37a1e3d74c126443553597b8adbdbee755",
     "files": [

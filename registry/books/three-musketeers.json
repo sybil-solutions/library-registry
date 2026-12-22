@@ -1,0 +1,37 @@
+{
+  "id": "three-musketeers",
+  "book": "three-musketeers",
+  "title": "The Three Musketeers",
+  "author": "Alexandre Dumas",
+  "translator": "",
+  "written": "1844",
+  "pages": 600,
+  "parts": 69,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 37,
+  "cover": "assets/covers/three-musketeers.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1257",
+  "license": "Public domain in the USA · Project Gutenberg #1257",
+  "description": "Alexandre Dumas’s complete historical adventure novel, following d’Artagnan, Athos, Porthos, and Aramis through their service to Louis XIII and their struggle against Cardinal Richelieu.",
+  "downloadUrl": "",
+  "sourceSha256": "db23b3b6455706489c62b32104a55c6788c9ac8da0b9f825c33fcd7a9fc55167",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1257. Alexandre Dumas’s novel was first published in 1844, and this public-domain English translation is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Alexandre Dumas’s complete historical adventure novel, following d’Artagnan, Athos, Porthos, and Aramis through their service to Louis XIII and their struggle against Cardinal Richelieu.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1257",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1257. Alexandre Dumas’s novel was first published in 1844, and this public-domain English translation is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1257",
+  "artifactSha256": "46a418fb51cf03e6b933200a82d8fa1efc7b2fb68312498c75c0780b81ebef31",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1257",
+    "revision": "",
+    "sha256": "db23b3b6455706489c62b32104a55c6788c9ac8da0b9f825c33fcd7a9fc55167"
+  }
+}
