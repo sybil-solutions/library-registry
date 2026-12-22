@@ -821,6 +821,27 @@
         "First Period · Chapter I",
         "Epilogue · III · The Statement of Mr. Murthwaite (1850)"
       ]
+    },
+    {
+      "id": "count-of-monte-cristo",
+      "pg": 1184,
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "pages": 900,
+      "written": "1844–1845",
+      "group": "classics",
+      "rank": 40,
+      "translator": "",
+      "profile": "registry-v11-custom",
+      "description": "Alexandre Dumas’s complete novel of Edmond Dantès’s imprisonment, escape, and vast revenge, across all five volumes and 117 chapters, with the translator’s notes.",
+      "reason": "A landmark public-domain adventure novel beside The Three Musketeers on the classic-fiction shelf.",
+      "status": "accepted",
+      "expect": [
+        118,
+        "Chapter 1. Marseilles—The Arrival",
+        "On the 24th of February, 1815",
+        "Wait and hope"
+      ]
     }
   ],
   "accepted": [],

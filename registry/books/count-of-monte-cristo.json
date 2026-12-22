@@ -1,0 +1,37 @@
+{
+  "id": "count-of-monte-cristo",
+  "book": "count-of-monte-cristo",
+  "title": "The Count of Monte Cristo",
+  "author": "Alexandre Dumas",
+  "translator": "",
+  "written": "1844–1845",
+  "pages": 900,
+  "parts": 118,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 40,
+  "cover": "assets/covers/count-of-monte-cristo.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1184",
+  "license": "Public domain in the USA · Project Gutenberg #1184",
+  "description": "Alexandre Dumas’s complete novel of Edmond Dantès’s imprisonment, escape, and vast revenge, across all five volumes and 117 chapters, with the translator’s notes.",
+  "downloadUrl": "",
+  "sourceSha256": "e43e57bd482ae70799d8f7c4056d5d9059662e7e73cde36767701c5cb6e39dcb",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1184. Alexandre Dumas’s novel was first published in 1844–1845, and this public-domain English edition is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Alexandre Dumas’s complete novel of Edmond Dantès’s imprisonment, escape, and vast revenge, across all five volumes and 117 chapters, with the translator’s notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1184",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1184. Alexandre Dumas’s novel was first published in 1844–1845, and this public-domain English edition is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1184",
+  "artifactSha256": "185594a164fb29a00b75154947e0492b33b96719c8a0fe6dda61156e0400d96c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1184",
+    "revision": "",
+    "sha256": "e43e57bd482ae70799d8f7c4056d5d9059662e7e73cde36767701c5cb6e39dcb"
+  }
+}

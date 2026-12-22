@@ -684,6 +684,31 @@
       }
     ]
   },
+  "count-of-monte-cristo": {
+    "artifactSha256": "185594a164fb29a00b75154947e0492b33b96719c8a0fe6dda61156e0400d96c",
+    "files": [
+      {
+        "path": "data/count-of-monte-cristo/all.json",
+        "bytes": 2923159,
+        "sha256": "3b38642a28cfc9f7a63203ebeb7aeace5e23024410acf51fe895d60d905b90dc"
+      },
+      {
+        "path": "data/count-of-monte-cristo/count-of-monte-cristo.json",
+        "bytes": 2918154,
+        "sha256": "637094ba45be214bbbcd0a45ba0e01904623600ffe59b0bf0f5115c35aa1205e"
+      },
+      {
+        "path": "data/count-of-monte-cristo/meta.json",
+        "bytes": 5037,
+        "sha256": "cc75203a54fc8f46fdbdb65263e3130ab2b8febe53d0b196686c0a7f0a8a0057"
+      },
+      {
+        "path": "assets/covers/count-of-monte-cristo.jpg",
+        "bytes": 16414,
+        "sha256": "57d7ccb82c55a3cc5686f46924e0c77d226fdf836d52f5b9a3fdb53ff69bf80c"
+      }
+    ]
+  },
   "country-doctor": {
     "artifactSha256": "0356f02761af64454547bbb36f4994f90356d1da7fbe855a7875d98aa4cc4242",
     "files": [
