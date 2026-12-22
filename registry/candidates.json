@@ -1,0 +1,559 @@
+{
+  "candidates": [
+    {
+      "id": "dhammapada",
+      "pg": 2017,
+      "title": "The Dhammapada",
+      "author": "Gautama Buddha",
+      "pages": 90,
+      "written": "c. 3rd century BCE",
+      "group": "ancient",
+      "rank": 23,
+      "translator": "F. Max Müller",
+      "profile": "numbered-h2",
+      "description": "The complete twenty-six chapters of the Pali Buddhist classic in F. Max Müller’s public-domain translation.",
+      "reason": "Ancient sacred wisdom shared with the library’s mystical and religious shelf.",
+      "status": "accepted",
+      "expect": [
+        26,
+        "Chapter I. The Twin-Verses",
+        "All that we are is the result",
+        "whose perfections are all perfect"
+      ]
+    },
+    {
+      "id": "confessions-augustine",
+      "pg": 3296,
+      "title": "The Confessions of Saint Augustine",
+      "author": "Saint Augustine",
+      "pages": 420,
+      "written": "c. 397–400",
+      "group": "ancient",
+      "rank": 24,
+      "translator": "E. B. Pusey",
+      "profile": "books-roman",
+      "description": "All thirteen books of Augustine’s spiritual autobiography in E. B. Pusey’s public-domain translation.",
+      "reason": "Foundational inner-life classic beside Boethius, Teresa of Ávila and La Vita Nuova.",
+      "status": "accepted",
+      "expect": [
+        13,
+        "Book I",
+        "Great art Thou, O Lord",
+        "so shall it be opened. Amen"
+      ]
+    },
+    {
+      "id": "house-on-the-borderland",
+      "pg": 10002,
+      "title": "The House on the Borderland",
+      "author": "William Hope Hodgson",
+      "pages": 200,
+      "written": "1908",
+      "group": "dark",
+      "rank": 35,
+      "translator": "",
+      "profile": "roman-titled",
+      "description": "Hodgson’s complete cosmic-horror novel, including the author’s introduction and manuscript fragments.",
+      "reason": "A landmark weird-fiction novel beside Machen, Blackwood and Lovecraft.",
+      "status": "accepted",
+      "expect": [
+        27,
+        "I ·",
+        "Right away in the west of Ireland",
+        "hangs the eternal shroud of spray"
+      ]
+    },
+    {
+      "id": "carmilla",
+      "pg": 10007,
+      "title": "Carmilla",
+      "author": "Joseph Sheridan Le Fanu",
+      "pages": 140,
+      "written": "1872",
+      "group": "dark",
+      "rank": 36,
+      "translator": "",
+      "profile": "roman-titled-prologue",
+      "description": "Le Fanu’s complete Gothic vampire novella with prologue and sixteen chapters.",
+      "reason": "A foundational Gothic novella close to Dracula and The Turn of the Screw.",
+      "status": "accepted",
+      "expect": [
+        17,
+        "Prologue",
+        "Upon a paper attached",
+        "light step of Carmilla"
+      ]
+    },
+    {
+      "id": "ghost-stories-antiquary",
+      "pg": 8486,
+      "title": "Ghost Stories of an Antiquary",
+      "author": "M. R. James",
+      "pages": 180,
+      "written": "1904",
+      "group": "dark",
+      "rank": 37,
+      "translator": "",
+      "profile": "named-h2",
+      "description": "All eight stories of M. R. James’s first collection, including Lost Hearts and Oh, Whistle, and I’ll Come to You, My Lad.",
+      "reason": "Definitive antiquarian ghost stories beside The Willows and The Great God Pan.",
+      "status": "accepted",
+      "expect": [
+        8,
+        "CANON",
+        "St Bertrand de Comminges",
+        "Keep that which is committed"
+      ]
+    },
+    {
+      "id": "petrarch-secret",
+      "pg": 49450,
+      "title": "Petrarch’s Secret",
+      "author": "Francesco Petrarca",
+      "pages": 240,
+      "written": "1342–1353",
+      "group": "existential",
+      "rank": 30,
+      "translator": "William H. Draper",
+      "profile": "dialogues",
+      "description": "Three dialogues between Petrarch and Augustine, with introduction and author’s preface, in William H. Draper’s public-domain translation.",
+      "reason": "Direct companion to La Vita Nuova and Dante’s inner-life dialogues.",
+      "status": "accepted",
+      "expect": [
+        5,
+        "Introduction",
+        "Most modern writers on Petrarch",
+        "Tusculan Orations"
+      ]
+    },
+    {
+      "id": "decameron",
+      "pg": 23700,
+      "title": "The Decameron",
+      "author": "Giovanni Boccaccio",
+      "pages": 840,
+      "written": "1348–1353",
+      "group": "classics",
+      "rank": 29,
+      "translator": "John Payne",
+      "profile": "decameron",
+      "description": "The complete one hundred stories, framed by the ten days, in John Payne’s public-domain translation.",
+      "reason": "The great Italian prose masterpiece beside Dante and Petrarch.",
+      "status": "accepted",
+      "expect": [
+        102,
+        "Proem",
+        "A kindly thing it is",
+        "PRINCE GALAHALT"
+      ]
+    },
+    {
+      "id": "tao-te-ching",
+      "pg": 216,
+      "title": "The Tao Teh King",
+      "author": "Laozi",
+      "pages": 80,
+      "written": "c. 4th century BCE",
+      "group": "ancient",
+      "rank": 25,
+      "translator": "James Legge",
+      "profile": "tao",
+      "description": "Laozi’s complete eighty-one chapters in James Legge’s public-domain translation.",
+      "reason": "Core classical wisdom beside the Bhagavad-Gita, Dhammapada and Analects.",
+      "status": "accepted",
+      "expect": [
+        81,
+        "Chapter 1",
+        "The Tao that can be trodden",
+        "the doing in the way of the sage he does not strive."
+      ]
+    },
+    {
+      "id": "analects",
+      "pg": 3330,
+      "title": "The Analects of Confucius",
+      "author": "Confucius",
+      "pages": 140,
+      "written": "c. 4th century BCE",
+      "group": "ancient",
+      "rank": 26,
+      "translator": "James Legge",
+      "profile": "analects",
+      "description": "Confucius’s complete twenty books in James Legge’s public-domain translation.",
+      "reason": "Core Chinese philosophical classic matching the Tao Te Ching and Dhammapada.",
+      "status": "accepted",
+      "expect": [
+        20,
+        "Book I",
+        "CHAPTER I.",
+        "impossible to know men"
+      ]
+    },
+    {
+      "id": "paradise-lost",
+      "pg": 20,
+      "title": "Paradise Lost",
+      "author": "John Milton",
+      "pages": 300,
+      "written": "1667–1674",
+      "group": "classics",
+      "rank": 30,
+      "translator": "",
+      "profile": "books-numeral",
+      "description": "Milton’s complete epic in ten books from the 1674 edition, from the Fall of Man through the expulsion from Eden.",
+      "reason": "Canonical companion to Paradise Regained beside Dante and Milton.",
+      "status": "accepted",
+      "expect": [
+        10,
+        "Book I",
+        "Of Mans First Disobedience",
+        "Through Eden took thir solitarie way."
+      ],
+      "source_sha256": "6787a99afe8781963a1393ab21c13a6fe7d2ff698572915ce5d077603129fe9b",
+      "cover_sha256": "d2de3c729144d203b9055bc5b93d4076cd6b3d9241fc43bd7ce2b368a8453d8c",
+      "imported_at": "2026-12-22T01:24:33Z",
+      "deployment": "https://8bd8001f.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "studies-in-pessimism",
+      "pg": 10732,
+      "title": "Studies in Pessimism",
+      "author": "Arthur Schopenhauer",
+      "pages": 120,
+      "written": "1851",
+      "group": "existential",
+      "rank": 31,
+      "translator": "T. Bailey Saunders",
+      "profile": "named-h2",
+      "description": "All nine essays of Schopenhauer’s Studies in Pessimism, with the translator’s note, in T. Bailey Saunders’s public-domain English translation.",
+      "reason": "Canonical pessimistic philosophy on suffering and inner life, balancing the existential shelf beside Kierkegaard, Boethius and Nietzsche.",
+      "status": "accepted",
+      "expect": [
+        10,
+        "NOTE",
+        "The Essays here presented form a further selection from Schopenhauer's Parerga",
+        "who has some heat in himself prefers to remain outside, where he will neither prick other people nor get pricked himself."
+      ],
+      "source_sha256": "82ba80fdafba2f29e234d0f4360bc6bf0fee2b854755f7c3eff5469abb75c74e",
+      "cover_sha256": "0c2188620407f05f13aaeb31a8dfe55d836fc8225f85e9fb84c61450f7635a1b",
+      "state_history": [
+        "attempt_failed",
+        "imported",
+        "tested",
+        "deployed"
+      ],
+      "imported_at": "2026-12-22T02:27:23Z",
+      "deployment": "https://b89effdd.sybil-library.pages.dev"
+    },
+    {
+      "id": "the-monk",
+      "pg": 601,
+      "title": "The Monk: A Romance",
+      "author": "Matthew Gregory Lewis",
+      "pages": 440,
+      "written": "1796",
+      "group": "dark",
+      "rank": 38,
+      "translator": "",
+      "profile": "roman-chapters",
+      "description": "Matthew Lewis’s complete Gothic novel in twelve chapters, with the author’s preface and advertisement.",
+      "reason": "A foundational Gothic romance beside The Castle of Otranto and Melmoth the Wanderer, strengthening the dark shelf.",
+      "status": "accepted",
+      "expect": [
+        13,
+        "Preface",
+        "Scarcely had the Abbey Bell tolled for five minutes",
+        "look with severity on your own."
+      ],
+      "source_sha256": "2063ab32fc4fa26b004114ed94a10e9ed358965cbba7faa280ee3556f6341b91",
+      "cover_sha256": "a448f8ecfd4b69f959dcd834c9e13d18aaf9481d8034ac2c299c688e1f623e34",
+      "state_history": [
+        "attempt_failed",
+        "imported",
+        "tested",
+        "deployed"
+      ],
+      "imported_at": "2026-12-22T03:24:17Z",
+      "deployment": "https://a632bb89.sybil-library.pages.dev"
+    },
+    {
+      "id": "aeneid",
+      "pg": 228,
+      "title": "The Aeneid",
+      "author": "Virgil",
+      "pages": 400,
+      "written": "29–19 BCE",
+      "group": "classics",
+      "rank": 31,
+      "translator": "John Dryden",
+      "profile": "named-h2",
+      "description": "Virgil’s complete twelve-book epic in John Dryden’s public-domain verse translation.",
+      "reason": "Rome’s foundational epic and Dante’s guide, pairing naturally with Homer’s Iliad and the Divine Comedy.",
+      "status": "accepted",
+      "expect": [
+        12,
+        "BOOK I",
+        "Arms, and the man I sing",
+        "disdainful soul came rushing through the wound"
+      ],
+      "source_sha256": "0e070e60ed4dda558df1e4ffa906bd3aaad100a241cdbee417499d894ec0bdc2",
+      "cover_sha256": "832eb9215664e99a676a8c112a56a2d612ef9418fe41ef99af6f781fa35f1dd8",
+      "state_history": [
+        "attempt_failed",
+        "imported",
+        "tested",
+        "deployed"
+      ],
+      "imported_at": "2026-12-22T04:24:41Z",
+      "deployment": "https://a32977e1.sybil-library.pages.dev"
+    },
+    {
+      "id": "leopardi-essays-dialogues",
+      "pg": 52356,
+      "title": "Essays and Dialogues",
+      "author": "Giacomo Leopardi",
+      "pages": 216,
+      "written": "1824–1834",
+      "group": "existential",
+      "rank": 32,
+      "translator": "Charles Edwardes",
+      "profile": "dialogues-h4",
+      "description": "All twenty-four Operette morali and the Biographical Sketch in Charles Edwardes’s 1882 public-domain English translation.",
+      "reason": "Leopardi’s foundational existential dialogues and essays stand beside Schopenhauer on the library’s existential shelf.",
+      "status": "accepted",
+      "expect": [
+        25,
+        "Biographical Sketch",
+        "Manure with Despair, but let it be genuine",
+        "[1] Written in 1834."
+      ],
+      "source_sha256": "3eb7a0d33f85fd973bbcca0d6b094597a58ea7500985a3e7937ce83e637a0377",
+      "cover_sha256": "c53adec3a10e85707d8d85ff690ae09b842a804c4b297085fdca8f1cd3f5163a",
+      "imported_at": "2026-12-22T05:26:19Z",
+      "deployment": "https://81027047.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "castle-of-otranto",
+      "pg": 696,
+      "title": "The Castle of Otranto",
+      "author": "Horace Walpole",
+      "pages": 100,
+      "written": "1764",
+      "group": "dark",
+      "rank": 39,
+      "translator": "",
+      "profile": "roman-chapters-preface",
+      "description": "Horace Walpole’s complete Gothic novel in five chapters, with Henry Morley’s introduction, the preface to the first edition, and the dedication sonnet.",
+      "reason": "The first Gothic novel, cited beside The Monk and foundational to the dark shelf.",
+      "status": "accepted",
+      "expect": [
+        8,
+        "Introduction",
+        "Horace Walpole was the youngest son",
+        "melancholy that had taken possession of his soul."
+      ],
+      "source_sha256": "1d7958dda47e472431d6758e93ad0b03f3c0f3441c0f17c066cbff08b90324e6",
+      "cover_sha256": "9841ec2d4b82a45aeed6eb0efcec6ca7efc472af906fb6692df66ba2c1555dd0",
+      "imported_at": "2026-12-22T06:23:38Z",
+      "deployment": "https://6467142d.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "sorrows-young-werther",
+      "pg": 2527,
+      "title": "The Sorrows of Young Werther",
+      "author": "Johann Wolfgang von Goethe",
+      "pages": 130,
+      "written": "1774",
+      "group": "existential",
+      "rank": 33,
+      "translator": "R. Dillon Boylan",
+      "profile": "named-h2",
+      "description": "Goethe’s complete epistolary novel in R. Dillon Boylan’s public-domain English translation, with the editor’s preface.",
+      "reason": "Foundational novel of sensibility and inner turmoil, standing beside Kierkegaard, Dostoevsky and Leopardi on the existential shelf.",
+      "status": "accepted",
+      "expect": [
+        3,
+        "PREFACE",
+        "I have carefully collected whatever",
+        "No priest attended."
+      ],
+      "source_sha256": "304d5cd4dd666ee43758dd47a99768514cdd2e11aaa5de2efe679168f61de61e",
+      "cover_sha256": "4b34d756bfec76654965f328cf7d92cd4d7a1d2030b1f86542819737f49f1123",
+      "imported_at": "2026-12-22T07:24:15Z",
+      "deployment": "https://6916f4df.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "oedipus-trilogy",
+      "pg": 31,
+      "title": "The Oedipus Trilogy",
+      "author": "Sophocles",
+      "pages": 150,
+      "written": "c. 441–401 BCE",
+      "group": "ancient",
+      "rank": 27,
+      "translator": "Francis Storr",
+      "profile": "drama-h2",
+      "description": "The complete texts of Oedipus the King, Oedipus at Colonus, and Antigone in Francis Storr’s public-domain verse translation.",
+      "reason": "Canonical Greek tragedy for the ancient shelf, pairing with Homer and Virgil and extending the library’s classical drama.",
+      "status": "accepted",
+      "expect": [
+        3,
+        "Oedipus the King",
+        "To Laius, King of Thebes, an oracle foretold",
+        "Wisdom brings to age at last."
+      ],
+      "source_sha256": "72575910f8060c141c12bd795464d2e47c86f3abb1aa942aab4cf5858f8cc642",
+      "cover_sha256": "c2dfd7616eaeb31ec3cfab21460eae4aa74ff53178b227c7a6eb240b28d08169",
+      "imported_at": "2026-12-22T08:24:44Z",
+      "deployment": "https://6fb90d22.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "odyssey",
+      "pg": 1727,
+      "title": "The Odyssey",
+      "author": "Homer",
+      "pages": 450,
+      "written": "c. 8th century BCE",
+      "group": "classics",
+      "rank": 32,
+      "translator": "Samuel Butler",
+      "profile": "books-numeral-preface",
+      "description": "Homer’s complete twenty-four books in Samuel Butler’s public-domain English prose translation, with both of the translator’s prefaces.",
+      "reason": "Homer’s Odyssey completes the epic pair beside the library’s Iliad and Virgil’s Aeneid, strengthening the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        26,
+        "Preface To First Edition",
+        "This translation is intended to supplement",
+        "covenant of peace between the two contending parties."
+      ],
+      "source_sha256": "1253b02b0b8125fd277a064447f0ac08347a8f35ef58f1f4d424fd01ef581ad7",
+      "cover_sha256": "1db2b1bc20cc7dd1eba40801ebde08465b617dcefaa5642e1d8fb0494d1db47e",
+      "imported_at": "2026-12-22T09:24:13Z",
+      "deployment": "https://30793aa4.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "beyond-good-and-evil",
+      "pg": 4363,
+      "title": "Beyond Good and Evil",
+      "author": "Friedrich Nietzsche",
+      "pages": 200,
+      "written": "1886",
+      "group": "existential",
+      "rank": 34,
+      "translator": "Helen Zimmern",
+      "profile": "named-h2",
+      "description": "Nietzsche’s complete prelude to a philosophy of the future in nine chapters, with his preface and the closing poem From the Heights, in Helen Zimmern’s public-domain English translation.",
+      "reason": "Canonical Nietzsche companion to Thus Spake Zarathustra, standing beside Schopenhauer, Kierkegaard and Leopardi on the existential shelf.",
+      "status": "accepted",
+      "expect": [
+        11,
+        "PREFACE",
+        "SUPPOSING that Truth is a woman",
+        "And Light and Dark were one that wedding-morn."
+      ],
+      "source_sha256": "f0f90a63431bafe6376b64277b922f9ae30a69c82da54a0c362449cfab70dc6f",
+      "cover_sha256": "3880e5a01bf56bb715c5345b1283eb79ccf190bbcf66eb6639fe009d4e14f1ad",
+      "imported_at": "2026-12-22T10:24:17Z",
+      "deployment": "https://d2d195ab.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    },
+    {
+      "id": "witch-and-other-stories",
+      "pg": 1944,
+      "title": "The Witch and Other Stories",
+      "author": "Anton Chekhov",
+      "pages": 250,
+      "written": "1885–1900",
+      "group": "existential",
+      "rank": 35,
+      "translator": "Constance Garnett",
+      "profile": "named-h2",
+      "description": "Fifteen complete stories in Constance Garnett’s public-domain English translation, including The Witch, Gusev, The Student, In the Ravine, and Peasants.",
+      "reason": "Canonical Chekhov short fiction for the existential shelf, pairing with the library’s Chekhov editions and Russian psychological realism.",
+      "status": "accepted",
+      "expect": [
+        15,
+        "THE WITCH",
+        "IT was approaching nightfall.",
+        "give, for Christ’s sake, that God’s blessing, the Heavenly Kingdom"
+      ],
+      "source_sha256": "04cba52154f84b3eadef6fa1bc66d3cdf28217f5bd12caabbe118aeb0a640d2d",
+      "cover_sha256": "89e17ff305f3c7d0623b6c10c782245bccd31cf32084c5711c72682d9dbd1841",
+      "state_history": [
+        "attempt_failed",
+        "imported",
+        "tested",
+        "deployed"
+      ],
+      "imported_at": "2026-12-22T11:25:27Z",
+      "deployment": "https://18cce5cc.sybil-library.pages.dev"
+    },
+    {
+      "id": "scarlet-letter",
+      "pg": 33,
+      "title": "The Scarlet Letter",
+      "author": "Nathaniel Hawthorne",
+      "pages": 240,
+      "written": "1850",
+      "group": "dark",
+      "rank": 40,
+      "translator": "",
+      "profile": "preface-numeral-chapters",
+      "description": "Nathaniel Hawthorne’s complete novel of guilt, secrecy, and Puritan judgment, including The Custom-House and all twenty-four chapters.",
+      "reason": "Canonical American psychological novel of conscience and punishment, standing beside Dracula, Frankenstein, and The Monk on the dark shelf.",
+      "status": "accepted",
+      "expect": [
+        25,
+        "The Custom-House",
+        "It is a little remarkable",
+        "ON A FIELD, SABLE, THE LETTER A, GULES."
+      ],
+      "source_sha256": "63ab8c2c8fdc13b846bfa9a50c25121d2551cf638aee2565ce53a5174c3447c5",
+      "cover_sha256": "18a1e8cd6db9eb15ce8794b5b4a43885588b89ce69ef755468d570958f48807a",
+      "imported_at": "2026-12-22T12:26:30Z",
+      "deployment": "https://bd0668b1.sybil-library.pages.dev",
+      "state_history": [
+        "imported",
+        "tested",
+        "deployed"
+      ]
+    }
+  ],
+  "accepted": [],
+  "rejected": []
+}
