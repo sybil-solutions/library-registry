@@ -653,6 +653,27 @@
         "Chapter 1 · Mr. Sherlock Holmes",
         "Chapter 1 · Mr. Sherlock Holmes"
       ]
+    },
+    {
+      "id": "kreutzer-sonata",
+      "pg": 689,
+      "title": "The Kreutzer Sonata and Other Stories",
+      "author": "Leo Tolstoy",
+      "pages": 220,
+      "written": "1889",
+      "group": "existential",
+      "rank": 37,
+      "translator": "Benjamin Ricketson Tucker",
+      "profile": "registry-v4-custom",
+      "description": "Five complete Tolstoy stories in Benjamin R. Tucker’s public-domain English translation: the novella The Kreutzer Sonata, its authorial afterword, Ivan the Fool, A Lost Opportunity, Polikushka, and The Candle.",
+      "reason": "Adds Tolstoy’s late novella and four short stories beside the library’s Tolstoy shelf.",
+      "status": "accepted",
+      "expect": [
+        50,
+        "Translator’s Preface",
+        "On comparing with the original Russian",
+        "not in evil, but in goodness"
+      ]
     }
   ],
   "accepted": [],

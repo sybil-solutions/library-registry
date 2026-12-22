@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **126 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **127 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -889,6 +889,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [https://www.gutenberg.org/ebooks/120](https://www.gutenberg.org/ebooks/120)
 - **Licence:** Public domain in the USA · Project Gutenberg #120
 - **Coverage:** 34 reading parts; 67,667 words.
+
+### The Kreutzer Sonata and Other Stories — Leo Tolstoy
+
+- **Edition/translation:** Benjamin Ricketson Tucker (1889)
+- **Source:** [Project Gutenberg #689](https://www.gutenberg.org/ebooks/689)
+- **Licence:** Public domain in the USA · Project Gutenberg #689
+- **Coverage:** 50 reading parts; 63,861 words.
 
 ## Typefaces
 

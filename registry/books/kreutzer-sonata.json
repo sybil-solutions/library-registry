@@ -1,0 +1,37 @@
+{
+  "id": "kreutzer-sonata",
+  "book": "kreutzer-sonata",
+  "title": "The Kreutzer Sonata and Other Stories",
+  "author": "Leo Tolstoy",
+  "written": "1889",
+  "pages": 220,
+  "parts": 50,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 37,
+  "cover": "assets/covers/kreutzer-sonata.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/689",
+  "license": "Public domain in the USA · Project Gutenberg #689",
+  "translator": "Benjamin Ricketson Tucker",
+  "description": "Five complete Tolstoy stories in Benjamin R. Tucker’s public-domain English translation: the novella The Kreutzer Sonata, its authorial afterword, Ivan the Fool, A Lost Opportunity, Polikushka, and The Candle.",
+  "downloadUrl": "",
+  "sourceSha256": "8eb1edc9f088e6718e4d4e4f99f5dcd4eb5114eeb703851b9fb54910b4c6df18",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #689. Benjamin R. Tucker’s English translation of this collection was published in 1890 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Five complete Tolstoy stories in Benjamin R. Tucker’s public-domain English translation: the novella The Kreutzer Sonata, its authorial afterword, Ivan the Fool, A Lost Opportunity, Polikushka, and The Candle.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #689",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #689. Benjamin R. Tucker’s English translation of this collection was published in 1890 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/689",
+  "artifactSha256": "ce080083b65fb63227aafff6b4a4aaaf571df8b2ce6252c43e45553da2d8ca5b",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/689",
+    "revision": "",
+    "sha256": "8eb1edc9f088e6718e4d4e4f99f5dcd4eb5114eeb703851b9fb54910b4c6df18"
+  }
+}
