@@ -800,6 +800,27 @@
         "Bibliography",
         "Chronology"
       ]
+    },
+    {
+      "id": "moonstone",
+      "pg": 155,
+      "title": "The Moonstone",
+      "author": "Wilkie Collins",
+      "pages": 500,
+      "written": "1868",
+      "group": "dark",
+      "rank": 43,
+      "translator": "",
+      "profile": "registry-v10-custom",
+      "description": "Wilkie Collins’s complete epistolary detective novel, told through the linked narratives of the Moonstone’s theft, its investigation, and the unraveling of the mystery.",
+      "reason": "Foundational English detective novel beside The Woman in White on the Gothic and mystery shelf.",
+      "status": "accepted",
+      "expect": [
+        66,
+        "Prologue · I",
+        "First Period · Chapter I",
+        "Epilogue · III · The Statement of Mr. Murthwaite (1850)"
+      ]
     }
   ],
   "accepted": [],

@@ -1,0 +1,37 @@
+{
+  "id": "moonstone",
+  "book": "moonstone",
+  "title": "The Moonstone",
+  "author": "Wilkie Collins",
+  "translator": "",
+  "written": "1868",
+  "pages": 500,
+  "parts": 66,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 43,
+  "cover": "assets/covers/moonstone.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/155",
+  "license": "Public domain in the USA · Project Gutenberg #155",
+  "description": "Wilkie Collins’s complete epistolary detective novel, told through the linked narratives of the Moonstone’s theft, its investigation, and the unraveling of the mystery.",
+  "downloadUrl": "",
+  "sourceSha256": "59af9d5c877b41459bb68d1edaaf8e3a87afef56901d8e64f05a420fe0134b45",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #155. Wilkie Collins’s novel was first published in 1868 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Wilkie Collins’s complete epistolary detective novel, told through the linked narratives of the Moonstone’s theft, its investigation, and the unraveling of the mystery.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #155",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #155. Wilkie Collins’s novel was first published in 1868 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/155",
+  "artifactSha256": "631066658b064c7b925afb41f54dec8ee04908991a17f498690538459b5b1d86",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/155",
+    "revision": "",
+    "sha256": "59af9d5c877b41459bb68d1edaaf8e3a87afef56901d8e64f05a420fe0134b45"
+  }
+}

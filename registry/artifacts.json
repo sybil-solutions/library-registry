@@ -2234,6 +2234,31 @@
       }
     ]
   },
+  "moonstone": {
+    "artifactSha256": "631066658b064c7b925afb41f54dec8ee04908991a17f498690538459b5b1d86",
+    "files": [
+      {
+        "path": "data/moonstone/all.json",
+        "bytes": 1154526,
+        "sha256": "501ff215cb6f97aad288b015531531505cf4a2d1c830467dd6adfe00fe88060a"
+      },
+      {
+        "path": "data/moonstone/meta.json",
+        "bytes": 3782,
+        "sha256": "43b0dd3bc3b755a162824c37b32f796b36797b1d1ab51fff1880493ce3a6d262"
+      },
+      {
+        "path": "data/moonstone/moonstone.json",
+        "bytes": 1150775,
+        "sha256": "7a2c7e9d602b1eef629114b6de72661672757c49e941afd937a43bdcee253936"
+      },
+      {
+        "path": "assets/covers/moonstone.jpg",
+        "bytes": 35457,
+        "sha256": "b4ef6e6d033dc20ae4df9915ce00833fe85008dd0c38fdcbdd26e5b08a1d0049"
+      }
+    ]
+  },
   "mountains-madness": {
     "artifactSha256": "3cb8962a2538750538d8f10c4cb948ad8dff930711fa2ef4736d24e9cb6ad738",
     "files": [
