@@ -1,0 +1,37 @@
+{
+  "id": "mantle-and-other-stories",
+  "book": "mantle-and-other-stories",
+  "title": "The Mantle, and Other Stories",
+  "author": "Nikolai Gogol",
+  "written": "1831–1842",
+  "pages": 220,
+  "parts": 15,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 36,
+  "cover": "assets/covers/mantle-and-other-stories.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/36238",
+  "license": "Public domain in the USA · Project Gutenberg #36238",
+  "translator": "Claud Field",
+  "description": "Five complete Gogol stories in Claud Field’s public-domain English translation, with Prosper Mérimée’s preface: The Mantle, The Nose, Memoirs of a Madman, A May Night, and The Viy.",
+  "downloadUrl": "",
+  "sourceSha256": "c63cb7dd63c6582419cfa0451fd7651957ff8cb249947dd7b4b1f41db4d1940b",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #36238. Claud Field’s English translation of this collection was published in 1916 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Five complete Gogol stories in Claud Field’s public-domain English translation, with Prosper Mérimée’s preface: The Mantle, The Nose, Memoirs of a Madman, A May Night, and The Viy.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #36238",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #36238. Claud Field’s English translation of this collection was published in 1916 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/36238",
+  "artifactSha256": "16c372465fbb81ef05bc0dfaf3db08b22ad1987ad82d273e5c0d311123f17170",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/36238",
+    "revision": "",
+    "sha256": "c63cb7dd63c6582419cfa0451fd7651957ff8cb249947dd7b4b1f41db4d1940b"
+  }
+}

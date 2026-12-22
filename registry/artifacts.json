@@ -1899,6 +1899,31 @@
       }
     ]
   },
+  "mantle-and-other-stories": {
+    "artifactSha256": "16c372465fbb81ef05bc0dfaf3db08b22ad1987ad82d273e5c0d311123f17170",
+    "files": [
+      {
+        "path": "data/mantle-and-other-stories/all.json",
+        "bytes": 325318,
+        "sha256": "4f6a3e3c81cf4fd304307a6074ecdcbe50a010bff632fdb0e9ab04bd96520a4f"
+      },
+      {
+        "path": "data/mantle-and-other-stories/mantle-and-other-stories.json",
+        "bytes": 323536,
+        "sha256": "c4bfd5d01fbc7fe27250330f951a0dbbd2ea05afb892f320c596126db2ddecc4"
+      },
+      {
+        "path": "data/mantle-and-other-stories/meta.json",
+        "bytes": 1812,
+        "sha256": "be42e27d88740eafd8a8fa014d6a4767503d6e9a9b84a3068867fe3a3bc8ea99"
+      },
+      {
+        "path": "assets/covers/mantle-and-other-stories.jpg",
+        "bytes": 12717,
+        "sha256": "85f9f2d5faada9faea48e5ddd8c136a24d5101c92c5184e95a3b081b8b044890"
+      }
+    ]
+  },
   "marriage-heaven-hell": {
     "artifactSha256": "db60cb5f816beddc184d47a9b734c5fe02fd95fa72c7d051e4b7a3c75aa4a04a",
     "files": [

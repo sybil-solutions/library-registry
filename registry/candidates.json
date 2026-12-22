@@ -674,6 +674,27 @@
         "On comparing with the original Russian",
         "not in evil, but in goodness"
       ]
+    },
+    {
+      "id": "mantle-and-other-stories",
+      "pg": 36238,
+      "title": "The Mantle, and Other Stories",
+      "author": "Nikolai Gogol",
+      "pages": 220,
+      "written": "1831–1842",
+      "group": "classics",
+      "rank": 36,
+      "translator": "Claud Field",
+      "profile": "registry-v5-custom",
+      "description": "Five complete Gogol stories in Claud Field’s public-domain English translation, with Prosper Mérimée’s preface: The Mantle, The Nose, Memoirs of a Madman, A May Night, and The Viy.",
+      "reason": "Adds Gogol’s landmark short fiction beside Dead Souls on the Russian and classic fiction shelf.",
+      "status": "accepted",
+      "expect": [
+        15,
+        "Preface",
+        "As a novel-writer and a dramatist",
+        "The king of the gnomes"
+      ]
     }
   ],
   "accepted": [],
