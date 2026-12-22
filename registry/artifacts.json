@@ -659,6 +659,31 @@
       }
     ]
   },
+  "copernicus-of-antiquity": {
+    "artifactSha256": "324da299c75e6a0f05e7080652868facaa53efa04afc9efe70eca0ae11e3acef",
+    "files": [
+      {
+        "path": "data/copernicus-of-antiquity/all.json",
+        "bytes": 109254,
+        "sha256": "62f6730efa4683a9cfcc24a141436b513b85e41f8ef76250fb5f1979aadcdbfc"
+      },
+      {
+        "path": "data/copernicus-of-antiquity/copernicus-of-antiquity.json",
+        "bytes": 106573,
+        "sha256": "71710b3fd273c55eaf836ad12d35880384f7f2a992cc44a2360daec0f813b16a"
+      },
+      {
+        "path": "data/copernicus-of-antiquity/meta.json",
+        "bytes": 2711,
+        "sha256": "b5684a85da0c81c4bf18f2ceffad7c9e879ae3f3af44a2d234196c6f5e1b7111"
+      },
+      {
+        "path": "assets/covers/copernicus-of-antiquity.jpg",
+        "bytes": 19527,
+        "sha256": "5511b54866b483ebc40c6f11217d8dc6184f52e987663fb76b4649d14dd479d0"
+      }
+    ]
+  },
   "country-doctor": {
     "artifactSha256": "0356f02761af64454547bbb36f4994f90356d1da7fbe855a7875d98aa4cc4242",
     "files": [
@@ -1326,6 +1351,31 @@
         "path": "assets/covers/golden-key.jpg",
         "bytes": 747465,
         "sha256": "76dd11d03fdb6cc83d334da0215cc313d03ad80113ac950c01e0886038fcc562"
+      }
+    ]
+  },
+  "gradual-acceptance-copernican-theory": {
+    "artifactSha256": "a540ff74b148394d01b5c6e9dc25c53621314e945be122093989e7385db33d7c",
+    "files": [
+      {
+        "path": "data/gradual-acceptance-copernican-theory/all.json",
+        "bytes": 317159,
+        "sha256": "fc9005238548b06a8ae0ff314b634d24e997dbcaf454d49648e9f4af3299c878"
+      },
+      {
+        "path": "data/gradual-acceptance-copernican-theory/gradual-acceptance-copernican-theory.json",
+        "bytes": 314613,
+        "sha256": "53b50f458d3bf942de4a18b2b35cb648a3dcdf90ba03d5abfa35a2372fd6a705"
+      },
+      {
+        "path": "data/gradual-acceptance-copernican-theory/meta.json",
+        "bytes": 2576,
+        "sha256": "7d333f8de664897796975ca355afa221c7960e2d2dd4fba58257ec6519f606a8"
+      },
+      {
+        "path": "assets/covers/gradual-acceptance-copernican-theory.jpg",
+        "bytes": 23533,
+        "sha256": "8508576902b81d70e5205032565740fbc58fc8c594c583bc7493b41024d50ead"
       }
     ]
   },

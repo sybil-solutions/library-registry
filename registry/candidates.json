@@ -758,6 +758,48 @@
         "In which it is proved",
         "at the expense of his generous Eminence"
       ]
+    },
+    {
+      "id": "gradual-acceptance-copernican-theory",
+      "pg": 35744,
+      "title": "The Gradual Acceptance of the Copernican Theory of the Universe",
+      "author": "Dorothy Stimson",
+      "pages": 200,
+      "written": "1917",
+      "group": "classics",
+      "rank": 38,
+      "translator": "",
+      "profile": "registry-v9-custom",
+      "description": "Dorothy Stimson’s complete 1917 study of how Copernicus’s heliocentric theory was received, defended, and gradually accepted, with contemporary documents, appendices, bibliography, and source notes.",
+      "reason": "Public-domain history of Copernicus and the Copernican revolution for the library shelf.",
+      "status": "accepted",
+      "expect": [
+        16,
+        "Explanation",
+        "Preface",
+        "Ecclesiastes I: 4"
+      ]
+    },
+    {
+      "id": "copernicus-of-antiquity",
+      "pg": 58498,
+      "title": "The Copernicus of Antiquity (Aristarchus of Samos)",
+      "author": "Thomas Little Heath",
+      "pages": 200,
+      "written": "1920",
+      "group": "classics",
+      "rank": 39,
+      "translator": "",
+      "profile": "registry-v9-custom",
+      "description": "Sir Thomas Heath’s complete 1920 study of Aristarchus of Samos, the ancient Greek astronomer who first proposed a heliocentric universe, with the history of Greek astronomy before him, bibliography, and chronology.",
+      "reason": "Public-domain companion to the Copernicus study on the history-of-science shelf.",
+      "status": "accepted",
+      "expect": [
+        21,
+        "Part I · Greek Astronomy to Aristarchus",
+        "Bibliography",
+        "Chronology"
+      ]
     }
   ],
   "accepted": [],

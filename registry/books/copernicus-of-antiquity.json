@@ -1,0 +1,37 @@
+{
+  "id": "copernicus-of-antiquity",
+  "book": "copernicus-of-antiquity",
+  "title": "The Copernicus of Antiquity (Aristarchus of Samos)",
+  "author": "Thomas Little Heath",
+  "translator": "",
+  "written": 1920,
+  "pages": 200,
+  "parts": 21,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 39,
+  "cover": "assets/covers/copernicus-of-antiquity.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/58498",
+  "license": "Public domain in the USA · Project Gutenberg #58498",
+  "description": "Sir Thomas Heath’s complete 1920 study of Aristarchus of Samos, the ancient Greek astronomer who first proposed a heliocentric universe, with the history of Greek astronomy before him, bibliography, and chronology.",
+  "downloadUrl": "",
+  "sourceSha256": "531ea4021e40c0a0cf44b7f7e5550b659f9a647b2fc9fd2882bee70d436982cb",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #58498. Sir Thomas Little Heath’s study was published in 1920 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Sir Thomas Heath’s complete 1920 study of Aristarchus of Samos, the ancient Greek astronomer who first proposed a heliocentric universe, with the history of Greek astronomy before him, bibliography, and chronology.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #58498",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #58498. Sir Thomas Little Heath’s study was published in 1920 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/58498",
+  "artifactSha256": "324da299c75e6a0f05e7080652868facaa53efa04afc9efe70eca0ae11e3acef",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/58498",
+    "revision": "",
+    "sha256": "531ea4021e40c0a0cf44b7f7e5550b659f9a647b2fc9fd2882bee70d436982cb"
+  }
+}

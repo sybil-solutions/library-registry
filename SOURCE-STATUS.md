@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **131 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **133 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -135,6 +135,8 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Republic** — Plato: Public domain in the USA · Project Gutenberg #1497; [Project Gutenberg #1497](https://www.gutenberg.org/ebooks/1497).
 - **The Woman in White** — Wilkie Collins: Public domain in the USA · Project Gutenberg #583; [Project Gutenberg #583](https://www.gutenberg.org/ebooks/583).
 - **The Three Musketeers** — Alexandre Dumas: Public domain in the USA · Project Gutenberg #1257; [Project Gutenberg #1257](https://www.gutenberg.org/ebooks/1257).
+- **The Gradual Acceptance of the Copernican Theory of the Universe** — Dorothy Stimson: Public domain in the USA · Project Gutenberg #35744; [Project Gutenberg #35744](https://www.gutenberg.org/ebooks/35744).
+- **The Copernicus of Antiquity (Aristarchus of Samos)** — Thomas Little Heath: Public domain in the USA · Project Gutenberg #58498; [Project Gutenberg #58498](https://www.gutenberg.org/ebooks/58498).
 - **Treasure Island** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #120; [https://www.gutenberg.org/ebooks/120](https://www.gutenberg.org/ebooks/120).
 
 ## Not imported: permission or translation rights unavailable
