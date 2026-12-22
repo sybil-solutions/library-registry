@@ -552,6 +552,27 @@
         "tested",
         "deployed"
       ]
+    },
+    {
+      "id": "resurrection",
+      "pg": 1938,
+      "title": "Resurrection",
+      "author": "Leo Tolstoy",
+      "pages": 420,
+      "written": "1899",
+      "group": "existential",
+      "rank": 36,
+      "translator": "Louise Maude",
+      "profile": "chapters-books",
+      "description": "Leo Tolstoy’s final great novel, in Louise Maude’s public-domain English translation: Prince Nekhludoff’s moral awakening after he serves on the jury that condemns Katusha Maslova.",
+      "reason": "Tolstoy’s last major novel belongs beside Anna Karenina, War and Peace and A Confession on the Russian and existential shelves.",
+      "status": "accepted",
+      "expect": [
+        130,
+        "Translator’s Preface",
+        "Opinions about Tolstoy",
+        "time alone will prove"
+      ]
     }
   ],
   "accepted": [],

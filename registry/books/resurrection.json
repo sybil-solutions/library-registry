@@ -1,0 +1,37 @@
+{
+  "id": "resurrection",
+  "book": "resurrection",
+  "title": "Resurrection",
+  "author": "Leo Tolstoy",
+  "written": "1899",
+  "pages": 420,
+  "parts": 130,
+  "group": "Existential literature",
+  "groupId": "existential",
+  "rank": 36,
+  "cover": "assets/covers/resurrection.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1938",
+  "license": "Public domain in the USA · Project Gutenberg #1938",
+  "translator": "Louise Maude",
+  "description": "Leo Tolstoy’s final great novel, in Louise Maude’s public-domain English translation: Prince Nekhludoff’s moral awakening after he serves on the jury that condemns Katusha Maslova.",
+  "downloadUrl": "",
+  "sourceSha256": "5c309e9958678e0157c7c49548971782c0691acf35ce3b52aeb7d349cbd36ded",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1938. Louise Maude’s English translation was first published in 1899; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Leo Tolstoy’s final great novel, in Louise Maude’s public-domain English translation: Prince Nekhludoff’s moral awakening after he serves on the jury that condemns Katusha Maslova.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1938",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1938. Louise Maude’s English translation was first published in 1899; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-22"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1938",
+  "artifactSha256": "9b14304122182c70c093f18a64b4da5036cf38094c8b5b16338c19d48bff14fc",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1938",
+    "revision": "",
+    "sha256": "5c309e9958678e0157c7c49548971782c0691acf35ce3b52aeb7d349cbd36ded"
+  }
+}
