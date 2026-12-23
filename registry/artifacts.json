@@ -3384,6 +3384,31 @@
       }
     ]
   },
+  "the-man-who-laughs": {
+    "artifactSha256": "953d3a81fd188f7c9bdcf5544bfe38ea6f6e427005be399bef00a69c5e0bfa5b",
+    "files": [
+      {
+        "path": "data/the-man-who-laughs/all.json",
+        "bytes": 1246581,
+        "sha256": "33b2f26213b053adc5097146856da3ab772b9d386a992ceff718b23447a413c9"
+      },
+      {
+        "path": "data/the-man-who-laughs/meta.json",
+        "bytes": 8791,
+        "sha256": "065fc35ec1bd494edc03bdfd857a9058202dbb11d2019234600bfcb82ad3733e"
+      },
+      {
+        "path": "data/the-man-who-laughs/the-man-who-laughs.json",
+        "bytes": 1237822,
+        "sha256": "2c90069b7f78ef389142f25d06151ebb5501a66b9e4a7f79525e08463d38d1f1"
+      },
+      {
+        "path": "assets/covers/the-man-who-laughs.jpg",
+        "bytes": 16912,
+        "sha256": "6f05e58ecca36ae1d8f75f72fae01fe39a398b74fb1000b1ab9790e9e45e8bb3"
+      }
+    ]
+  },
   "the-monk": {
     "artifactSha256": "e6debdcc3ae3d59086bc2c387bd8930b6e47159a333ac25958afbd5b3e253229",
     "files": [

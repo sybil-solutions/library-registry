@@ -1,0 +1,37 @@
+{
+  "id": "the-man-who-laughs",
+  "book": "the-man-who-laughs",
+  "title": "The Man Who Laughs",
+  "author": "Victor Hugo",
+  "translator": "",
+  "written": "1869",
+  "pages": 640,
+  "parts": 103,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 51,
+  "cover": "assets/covers/the-man-who-laughs.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/12587",
+  "license": "Public domain in the USA · Project Gutenberg #12587",
+  "description": "Victor Hugo’s historical romance of Gwynplaine, Dea, Ursus and the Comprachicos in seventeenth-century England, subtitled A Romance of English History, complete with both preliminary chapters, both parts, every book and all one hundred and one chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "bb99b64ff43f12a5a3ce43337c65c8807399289fca0b89b82bd8555c3f20efef",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #12587. This public-domain English translation of The Man Who Laughs is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Victor Hugo’s historical romance of Gwynplaine, Dea, Ursus and the Comprachicos in seventeenth-century England, subtitled A Romance of English History, complete with both preliminary chapters, both parts, every book and all one hundred and one chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #12587",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #12587. This public-domain English translation of The Man Who Laughs is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/12587",
+  "artifactSha256": "953d3a81fd188f7c9bdcf5544bfe38ea6f6e427005be399bef00a69c5e0bfa5b",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/12587",
+    "revision": "",
+    "sha256": "bb99b64ff43f12a5a3ce43337c65c8807399289fca0b89b82bd8555c3f20efef"
+  }
+}

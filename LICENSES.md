@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **148 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **149 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1043,6 +1043,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #32338](https://www.gutenberg.org/ebooks/32338)
 - **Licence:** Public domain in the USA · Project Gutenberg #32338
 - **Coverage:** All three parts, fourteen books and ninety-six chapters (96 reading parts); 142,436 words.
+
+### The Man Who Laughs — Victor Hugo
+
+- **Edition/translation:** Public-domain English translation
+- **Source:** [Project Gutenberg #12587](https://www.gutenberg.org/ebooks/12587)
+- **Licence:** Public domain in the USA · Project Gutenberg #12587
+- **Coverage:** Both preliminary chapters, both parts, all books and chapters through the conclusion (103 reading parts); 203,885 words.
 
 ## Typefaces
 

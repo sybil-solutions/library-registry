@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **148 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **149 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -139,6 +139,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Copernicus of Antiquity (Aristarchus of Samos)** — Thomas Little Heath: Public domain in the USA · Project Gutenberg #58498; [Project Gutenberg #58498](https://www.gutenberg.org/ebooks/58498).
 - **The Moonstone** — Wilkie Collins: Public domain in the USA · Project Gutenberg #155; [Project Gutenberg #155](https://www.gutenberg.org/ebooks/155).
 - **The Count of Monte Cristo** — Alexandre Dumas: Public domain in the USA · Project Gutenberg #1184; [Project Gutenberg #1184](https://www.gutenberg.org/ebooks/1184).
+- **The Man Who Laughs** — Victor Hugo: Public domain in the USA · Project Gutenberg #12587; [Project Gutenberg #12587](https://www.gutenberg.org/ebooks/12587).
 - **Toilers of the Sea** — Victor Hugo, translated by W. Moy Thomas: Public domain in the USA · Project Gutenberg #32338; [Project Gutenberg #32338](https://www.gutenberg.org/ebooks/32338).
 - **Ninety-Three** — Victor Hugo, translated by Aline Delano: Public domain in the USA · Project Gutenberg #49372; [Project Gutenberg #49372](https://www.gutenberg.org/ebooks/49372).
 - **Taras Bulba** — Nikolai Gogol: Public domain in the USA · Project Gutenberg #1197; [Project Gutenberg #1197](https://www.gutenberg.org/ebooks/1197).

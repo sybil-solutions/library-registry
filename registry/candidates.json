@@ -1132,6 +1132,29 @@
         "Christmas Day in the year 182",
         "Nothing was visible now but the sea"
       ]
+    },
+    {
+      "id": "the-man-who-laughs",
+      "pg": 12587,
+      "title": "The Man Who Laughs",
+      "author": "Victor Hugo",
+      "pages": 640,
+      "written": "1869",
+      "group": "classics",
+      "rank": 51,
+      "translator": "",
+      "profile": "registry-v25-custom",
+      "description": "Victor Hugo’s historical romance of Gwynplaine, Dea, Ursus and the Comprachicos in seventeenth-century England, subtitled A Romance of English History, complete with both preliminary chapters, both parts, every book and all one hundred and one chapters.",
+      "reason": "Complete Victor Hugo novel in a public-domain English translation beside Les Misérables, Notre-Dame de Paris, Toilers of the Sea and Ninety-Three.",
+      "status": "accepted",
+      "expect": [
+        103,
+        "Preliminary Chapter — Ursus",
+        "Another Preliminary Chapter — The Comprachicos",
+        "Conclusion · Chapter IV — Nay; on High!",
+        "Ursus and Homo were fast friends",
+        "Nay; on High!"
+      ]
     }
   ],
   "accepted": [],
