@@ -1924,6 +1924,31 @@
       }
     ]
   },
+  "les-miserables": {
+    "artifactSha256": "36c93e2390f6e9b3f5678a0659958e41d247eaa0f83cae6d633a432c93d43779",
+    "files": [
+      {
+        "path": "data/les-miserables/all.json",
+        "bytes": 3479787,
+        "sha256": "e67bab29778125626148aeaf09f64af6b45c646c1274298253775af380221008"
+      },
+      {
+        "path": "data/les-miserables/les-miserables.json",
+        "bytes": 3435295,
+        "sha256": "e32129b624ec353e51ece4e0c64911219b160330d17cb2fb653e3a63e629987a"
+      },
+      {
+        "path": "data/les-miserables/meta.json",
+        "bytes": 44524,
+        "sha256": "5d3f321bef55de2415ded4347232e9ea6957b03370c722638c0dd535ab8e056b"
+      },
+      {
+        "path": "assets/covers/les-miserables.jpg",
+        "bytes": 28317,
+        "sha256": "2bdd287b5f5bb314c0e0459fc02627022bc998ef51f439d3311bb3c965d4e1af"
+      }
+    ]
+  },
   "life-moses": {
     "artifactSha256": "fdc85ca146a08e45c10609464c9923aa01065411607cafd8219d4535e0d53bc1",
     "files": [

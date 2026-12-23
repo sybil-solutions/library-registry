@@ -1,0 +1,37 @@
+{
+  "id": "les-miserables",
+  "book": "les-miserables",
+  "title": "Les Misérables",
+  "author": "Victor Hugo",
+  "translator": "Isabel Florence Hapgood",
+  "written": "1862",
+  "pages": 1488,
+  "parts": 367,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 46,
+  "cover": "assets/covers/les-miserables.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/135",
+  "license": "Public domain in the USA · Project Gutenberg #135",
+  "description": "Victor Hugo’s complete Les Misérables—all five volumes, every book and all 365 chapters, with the author’s preface and letter to his Italian publisher—in Isabel Florence Hapgood’s classic public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "14b423ab7d86eeb9c80f21e77eaaa5a90f05491cb5353f7d734668ae774ebbd0",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #135. Isabel Florence Hapgood’s English translation of Les Misérables was published by Thomas Y. Crowell & Co. in 1887 (Copyright 1887), placing it in the United States public domain before 1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Victor Hugo’s complete Les Misérables—all five volumes, every book and all 365 chapters, with the author’s preface and letter to his Italian publisher—in Isabel Florence Hapgood’s classic public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #135",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #135. Isabel Florence Hapgood’s English translation of Les Misérables was published by Thomas Y. Crowell & Co. in 1887 (Copyright 1887), placing it in the United States public domain before 1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/135",
+  "artifactSha256": "36c93e2390f6e9b3f5678a0659958e41d247eaa0f83cae6d633a432c93d43779",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/135",
+    "revision": "",
+    "sha256": "14b423ab7d86eeb9c80f21e77eaaa5a90f05491cb5353f7d734668ae774ebbd0"
+  }
+}

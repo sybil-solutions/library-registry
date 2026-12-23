@@ -1020,6 +1020,29 @@
         "At one o’clock in the afternoon of a spring day in the year 1868",
         "Anonymous Russia!"
       ]
+    },
+    {
+      "id": "les-miserables",
+      "pg": 135,
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "pages": 1488,
+      "written": "1862",
+      "group": "classics",
+      "rank": 46,
+      "translator": "Isabel Florence Hapgood",
+      "profile": "registry-v20-custom",
+      "description": "Victor Hugo’s complete Les Misérables—all five volumes, every book and all 365 chapters, with the author’s preface and letter to his Italian publisher—in Isabel Florence Hapgood’s classic public-domain English translation.",
+      "reason": "Landmark nineteenth-century novel absent from the public-domain classics shelf, in the complete public-domain Hapgood translation.",
+      "status": "accepted",
+      "expect": [
+        367,
+        "Preface",
+        "Volume I — Fantine · Book First — A Just Man · Chapter I — M. Myriel",
+        "Letter to M. Daelli",
+        "In 1815, M. Charles-François-Bienvenu Myriel was Bishop",
+        "as the night comes when day is gone"
+      ]
     }
   ],
   "accepted": [],
