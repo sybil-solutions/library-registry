@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **149 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **149 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional copyrighted title, *When Demons Surface* by Steve Dabbs, is carried as a complete personally purchased eBook with all rights reserved. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -155,13 +155,11 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Mysteries of Udolpho** — Ann Radcliffe: Public domain in the USA · Project Gutenberg #3268; [Project Gutenberg #3268](https://www.gutenberg.org/ebooks/3268).
 - **Treasure Island** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #120; [https://www.gutenberg.org/ebooks/120](https://www.gutenberg.org/ebooks/120).
 
-### When Demons Surface (preview included, full book not imported)
+### When Demons Surface (complete purchased eBook, not open-licensed)
 
-Steve Dabbs’s 2024 Baker Books title is in copyright. Its author-hosted promotional preview PDF (contents, chapter 1 and endnotes, pp. 11–25) carries Baker Books’ “Used by permission” notice and is included as a clearly labelled preview edition only. The complete 240-page book is not reproduced.
+Steve Dabbs’s 2024 Baker Books title is in copyright. A complete DRM-free EPUB was obtained from a personally purchased Google Play Books copy on 2026-12-23 and is carried for personal library reading with all rights reserved: all 17 chapters, appendix, acknowledgments, bibliography and endnotes (20 reading parts, 56,536 words). No public-domain or redistribution licence is claimed.
 
 [Authorised edition](https://www.amazon.com/When-Demons-Surface-Spiritual-Confronting/dp/1540904113/)
-
-## Not imported: permission or translation rights unavailable
 
 ### Fear and Trembling
 
