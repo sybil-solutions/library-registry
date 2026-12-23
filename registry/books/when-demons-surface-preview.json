@@ -1,0 +1,38 @@
+{
+  "id": "when-demons-surface-preview",
+  "book": "when-demons-surface-preview",
+  "title": "When Demons Surface — Chapter One Preview",
+  "author": "Steve Dabbs",
+  "written": "2024",
+  "pages": 24,
+  "parts": 1,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 90,
+  "cover": "assets/covers/when-demons-surface-preview.jpg",
+  "sourceUrl": "https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf",
+  "license": "Used by permission of Baker Books · © 2024 Steve Dabbs · promotional preview",
+  "translator": "",
+  "description": "Author-hosted Baker Books preview of When Demons Surface: chapter 1, “The Realm of Darkness Dispelled by the Light,” with the contents page and endnotes (pp. 11–25). This is a promotional preview, not the complete 240-page book.",
+  "downloadUrl": "",
+  "sourceSha256": "e5b56148ce624478682b3ff1c9767f390170392a9ebf93c8a5b45a1f01bf2f2f",
+  "repoUrl": "",
+  "copyright": "© 2024 Steve Dabbs. Published by Baker Books, a division of Baker Publishing Group. Excerpt used by permission; all rights reserved. This is the author-hosted chapter-one preview PDF (24 pages, pp. 11–25 of the 240-page edition). Cover image via Google Books.",
+  "editionNote": "Author-hosted Baker Books preview of When Demons Surface: chapter 1, “The Realm of Darkness Dispelled by the Light,” with the contents page and endnotes (pp. 11–25). This is a promotional preview, not the complete 240-page book.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Used by permission of Baker Books · © 2024 Steve Dabbs · promotional preview",
+    "jurisdiction": "US",
+    "basis": "Promotional chapter-one preview PDF supplied by the author at stevedabbs.org, carrying the Baker Books notice “Used by permission.” It is included here as a clearly labelled preview only; it is not a public-domain or openly licensed work, and no part beyond this author-hosted preview is reproduced.",
+    "checked": "2026-12-23"
+  },
+  "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
+  "source": "https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf",
+    "revision": "",
+    "sha256": "e5b56148ce624478682b3ff1c9767f390170392a9ebf93c8a5b45a1f01bf2f2f",
+    "pinBasis": "Author-hosted Baker Books preview PDF (24 pages), SHA-256 of the downloaded file."
+  }
+}

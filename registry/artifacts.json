@@ -3959,28 +3959,28 @@
       }
     ]
   },
-  "when-demons-surface": {
-    "artifactSha256": "36f5b054583614172c1cd77f3cf0ac2ebee45fb084a87f3ad8006388e1ee7f1a",
+  "when-demons-surface-preview": {
+    "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
     "files": [
       {
-        "path": "data/when-demons-surface/all.json",
-        "bytes": 371081,
-        "sha256": "65e90f10b0d960ad3908a8f019a7b1de35aeac0608659cbc97489c4f1b4e83c1"
+        "path": "data/when-demons-surface-preview/all.json",
+        "bytes": 27655,
+        "sha256": "99742f7e11ed4bf3ea823d86c27e1b35b8cf20094dfe8c6cfddf265ed8c26dd5"
       },
       {
-        "path": "data/when-demons-surface/meta.json",
-        "bytes": 2165,
-        "sha256": "1ccfdacdc9a3cbee47e45427cca5018010a6bbe65a9cfbd81cff78a98fd96896"
+        "path": "data/when-demons-surface-preview/meta.json",
+        "bytes": 1734,
+        "sha256": "671c11315b742aca460ee1c909c6be990e3a019918d7d50166cb9284b4de148b"
       },
       {
-        "path": "data/when-demons-surface/when-demons-surface.json",
-        "bytes": 368923,
-        "sha256": "1e482202dcc64ca31abc3a8bfdb6efc620c1c873017203dbb1d0430208a451fe"
+        "path": "data/when-demons-surface-preview/when-demons-surface-preview.json",
+        "bytes": 25927,
+        "sha256": "10b4922c4bb9d789c22df1d17d18dd201b7b94959bc481583172321f46b6ad24"
       },
       {
-        "path": "assets/covers/when-demons-surface.jpg",
-        "bytes": 256989,
-        "sha256": "ace07626b68efe1fc7e6c78b870cda31fb3e18d2123d4cc300226ecfb1030811"
+        "path": "assets/covers/when-demons-surface-preview.jpg",
+        "bytes": 158193,
+        "sha256": "5758e21972b2e375cb3668451812103c52fbc2720d733246ed1b1e5471f6305c"
       }
     ]
   }

@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **149 public-domain and openly licensed complete English reading editions**, plus one personally purchased copyrighted edition (*When Demons Surface*, purchased for personal reading with all rights reserved), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **149 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1051,12 +1051,12 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #12587
 - **Coverage:** Both preliminary chapters, both parts, all books and chapters through the conclusion (103 reading parts); 203,885 words.
 
-### When Demons Surface — Steve Dabbs
+### When Demons Surface — Chapter One Preview — Steve Dabbs
 
-- **Edition/translation:** Baker Books eBook (2024), complete 240-page edition
-- **Source:** [Google Play Books](https://play.google.com/store/books/details?id=plLgEAAAQBAJ) (purchased 2026-12-23)
-- **Licence:** Personal purchased copy · © 2024 Steve Dabbs · all rights reserved
-- **Coverage:** All 17 chapters, appendix, acknowledgments, bibliography and endnotes; 20 reading parts, 56,536 words. This is a purchased personal reading copy, not a public-domain or openly licensed edition.
+- **Edition/translation:** Baker Books author-hosted preview (2024)
+- **Source:** [https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf](https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf)
+- **Licence:** Used by permission of Baker Books · © 2024 Steve Dabbs · promotional preview
+- **Coverage:** Chapter 1, “The Realm of Darkness Dispelled by the Light,” with contents and endnotes (pp. 11–25 of the 240-page book); 1 reading part, 4,001 words. This is a promotional preview, not the complete book.
 
 ## Typefaces
 
