@@ -3534,6 +3534,31 @@
       }
     ]
   },
+  "the-professor": {
+    "artifactSha256": "ea7e69484eb241b1f546c0d469d469464a5b0c912dc9e1218b46022f9c9f5663",
+    "files": [
+      {
+        "path": "data/the-professor/all.json",
+        "bytes": 530453,
+        "sha256": "46972d9ff98c6327b012038b4c7c680dcc127a5d7ac4ceb467c7ba6bc99f2d7e"
+      },
+      {
+        "path": "data/the-professor/meta.json",
+        "bytes": 1724,
+        "sha256": "7b3270e4b1144d082d38aa7e7b78f937aac157e16fd1cf10e7cc94b3b3a0718b"
+      },
+      {
+        "path": "data/the-professor/the-professor.json",
+        "bytes": 528759,
+        "sha256": "737b1bcb2a8e521475b7f5f28df3c9f0512534514e075b77e06d3c5609fe717c"
+      },
+      {
+        "path": "assets/covers/the-professor.jpg",
+        "bytes": 9853,
+        "sha256": "5257d8b328cbe7afeeb5433479f4340b46ccf56106e9ccd7165d40f7c5b9fee2"
+      }
+    ]
+  },
   "the-prophet": {
     "artifactSha256": "a0e5bc390378add4ed5713f6adb384bdff500b67ac5ce4818536eb10429327e9",
     "files": [

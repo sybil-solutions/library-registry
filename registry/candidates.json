@@ -1325,6 +1325,29 @@
         "All true histories contain instruction",
         "Mr. Weston"
       ]
+    },
+    {
+      "id": "the-professor",
+      "pg": 1028,
+      "title": "The Professor",
+      "author": "Charlotte Brontë",
+      "pages": 320,
+      "written": "1857",
+      "group": "classics",
+      "rank": 56,
+      "translator": "",
+      "profile": "registry-v37-custom",
+      "description": "Charlotte Brontë’s first written novel, following William Crimsworth from England to a boys’ school and a girls’ school in Belgium, complete with the author’s preface and all twenty-five chapters.",
+      "reason": "Charlotte Brontë’s remaining novel absent from the Brontë shelf beside Jane Eyre, Shirley, Villette, Agnes Grey and The Tenant of Wildfell Hall.",
+      "status": "accepted",
+      "expect": [
+        26,
+        "Preface",
+        "Chapter I — Introductory",
+        "Chapter XXV",
+        "This little book was written before",
+        "Papa, come!"
+      ]
     }
   ],
   "accepted": [],
