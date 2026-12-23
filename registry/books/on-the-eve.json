@@ -1,0 +1,37 @@
+{
+  "id": "on-the-eve",
+  "book": "on-the-eve",
+  "title": "On the Eve",
+  "author": "Ivan Turgenev",
+  "translator": "Constance Garnett",
+  "written": "1860",
+  "pages": 272,
+  "parts": 35,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 41,
+  "cover": "assets/covers/on-the-eve.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/6902",
+  "license": "Public domain in the USA · Project Gutenberg #6902",
+  "description": "Ivan Turgenev’s novel of Elena, the artist Shubin, the student Bersenyev, and the Bulgarian revolutionary Insarov, complete in thirty-five chapters in Constance Garnett’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "c3a8eeb94f321890c9390626d8771bb6a86506d3d3ff4b844e2fbae798e5e9bf",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #6902. Constance Garnett’s English translation of On the Eve was first published in 1895 and is in the United States public domain pre-1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Ivan Turgenev’s novel of Elena, the artist Shubin, the student Bersenyev, and the Bulgarian revolutionary Insarov, complete in thirty-five chapters in Constance Garnett’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #6902",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #6902. Constance Garnett’s English translation of On the Eve was first published in 1895 and is in the United States public domain pre-1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/6902",
+  "artifactSha256": "b95251add258b485e7c151e76f12f1c137ff1e8b21c6a8848dd8f9d9c1121eb2",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6902",
+    "revision": "",
+    "sha256": "c3a8eeb94f321890c9390626d8771bb6a86506d3d3ff4b844e2fbae798e5e9bf"
+  }
+}

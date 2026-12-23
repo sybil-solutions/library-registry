@@ -910,6 +910,28 @@
         "In the midst of the steppes of the mountains",
         "the public shall judge for itself"
       ]
+    },
+    {
+      "id": "on-the-eve",
+      "pg": 6902,
+      "title": "On the Eve",
+      "author": "Ivan Turgenev",
+      "pages": 272,
+      "written": "1860",
+      "group": "classics",
+      "rank": 41,
+      "translator": "Constance Garnett",
+      "profile": "registry-v15-custom",
+      "description": "Ivan Turgenev’s novel of Elena, the artist Shubin, the student Bersenyev, and the Bulgarian revolutionary Insarov, complete in thirty-five chapters in Constance Garnett’s public-domain English translation.",
+      "reason": "Classic Russian novel in a clearly credited public-domain Constance Garnett translation beside Fathers and Sons and the Russian shelf.",
+      "status": "accepted",
+      "expect": [
+        35,
+        "Chapter I",
+        "Chapter XXXV",
+        "On one of the hottest days of the summer of 1853",
+        "fixed his enigmatical stare into the far distance"
+      ]
     }
   ],
   "accepted": [],

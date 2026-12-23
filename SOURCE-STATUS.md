@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **138 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **139 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -139,6 +139,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Copernicus of Antiquity (Aristarchus of Samos)** — Thomas Little Heath: Public domain in the USA · Project Gutenberg #58498; [Project Gutenberg #58498](https://www.gutenberg.org/ebooks/58498).
 - **The Moonstone** — Wilkie Collins: Public domain in the USA · Project Gutenberg #155; [Project Gutenberg #155](https://www.gutenberg.org/ebooks/155).
 - **The Count of Monte Cristo** — Alexandre Dumas: Public domain in the USA · Project Gutenberg #1184; [Project Gutenberg #1184](https://www.gutenberg.org/ebooks/1184).
+- **On the Eve** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #6902; [Project Gutenberg #6902](https://www.gutenberg.org/ebooks/6902).
 - **The House of the Dead** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #37536; [Project Gutenberg #37536](https://www.gutenberg.org/ebooks/37536).
 - **The Nicomachean Ethics of Aristotle** — Aristotle: Public domain in the USA · Project Gutenberg #8438; [Project Gutenberg #8438](https://www.gutenberg.org/ebooks/8438).
 - **The Mysteries of Udolpho** — Ann Radcliffe: Public domain in the USA · Project Gutenberg #3268; [Project Gutenberg #3268](https://www.gutenberg.org/ebooks/3268).

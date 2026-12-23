@@ -2559,6 +2559,31 @@
       }
     ]
   },
+  "on-the-eve": {
+    "artifactSha256": "b95251add258b485e7c151e76f12f1c137ff1e8b21c6a8848dd8f9d9c1121eb2",
+    "files": [
+      {
+        "path": "data/on-the-eve/all.json",
+        "bytes": 346053,
+        "sha256": "8827af48bc285687f98569b47d21caa6cc305087b3784ef75ec121f9be14aeb0"
+      },
+      {
+        "path": "data/on-the-eve/meta.json",
+        "bytes": 1861,
+        "sha256": "7ae9e711046b80751e1fb97150263c80e42afa4f9b38f3a451491f4d51057b98"
+      },
+      {
+        "path": "data/on-the-eve/on-the-eve.json",
+        "bytes": 344222,
+        "sha256": "77d0dde064f26c01a3a2b805c8a95ea543c75676ec7c18a845d626b7fac2a87f"
+      },
+      {
+        "path": "assets/covers/on-the-eve.jpg",
+        "bytes": 12075,
+        "sha256": "c16289b5ec8c36a90badddab7debafca56aaa0691595cf0204dcd8d360bd9e0b"
+      }
+    ]
+  },
   "owl-creek": {
     "artifactSha256": "19a1264ed831b947933b547e610e55046a9bfe38e735f0f40965e11830d511c4",
     "files": [
