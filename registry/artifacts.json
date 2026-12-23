@@ -2509,6 +2509,31 @@
       }
     ]
   },
+  "northanger-abbey": {
+    "artifactSha256": "dfe5d425807a0dabb3875d7f58e850ef12beacfde9896e9dac66d0a8f58d1858",
+    "files": [
+      {
+        "path": "data/northanger-abbey/all.json",
+        "bytes": 456087,
+        "sha256": "c070918eb33fef6583559f7892a13178fc2a18fa303f37983975492678057598"
+      },
+      {
+        "path": "data/northanger-abbey/meta.json",
+        "bytes": 1823,
+        "sha256": "562a873d47a7bc650b59e61901f39fc9fcee55b9e5cfadc3cb11ae8fad42f753"
+      },
+      {
+        "path": "data/northanger-abbey/northanger-abbey.json",
+        "bytes": 454294,
+        "sha256": "1698fe68c21ab8580f98d05799e9d5fd3152943c0bd89468545c3d28ce480d8e"
+      },
+      {
+        "path": "assets/covers/northanger-abbey.jpg",
+        "bytes": 31171,
+        "sha256": "3ac5ea0b80c519010ebc12152233405a68aef18d9c08a743334e7fa6e381ca48"
+      }
+    ]
+  },
   "notes-underground": {
     "artifactSha256": "948bb7420d457f2cebbdf368838b93905548c74bc411c446d7506c51f6ff8a80",
     "files": [

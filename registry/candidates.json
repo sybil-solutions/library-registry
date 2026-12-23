@@ -1348,6 +1348,29 @@
         "This little book was written before",
         "Papa, come!"
       ]
+    },
+    {
+      "id": "northanger-abbey",
+      "pg": 121,
+      "title": "Northanger Abbey",
+      "author": "Jane Austen",
+      "pages": 288,
+      "written": "1818",
+      "group": "classics",
+      "rank": 57,
+      "translator": "",
+      "profile": "registry-v38-custom",
+      "description": "Jane Austen’s playful Gothic novel following Catherine Morland from her ordinary English childhood to Bath, the Tilney family and Northanger Abbey, complete with the authoress’s advertisement and all thirty-one chapters.",
+      "reason": "Jane Austen’s Gothic novel absent beside Emma on the public-domain classics and Gothic shelves.",
+      "status": "accepted",
+      "expect": [
+        32,
+        "Advertisement by the Authoress",
+        "Chapter 1",
+        "Chapter 31",
+        "No one who had ever seen Catherine Morland",
+        "reward filial disobedience"
+      ]
     }
   ],
   "accepted": [],

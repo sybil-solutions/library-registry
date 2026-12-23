@@ -1,0 +1,37 @@
+{
+  "id": "northanger-abbey",
+  "book": "northanger-abbey",
+  "title": "Northanger Abbey",
+  "author": "Jane Austen",
+  "translator": "",
+  "written": "1818",
+  "pages": 288,
+  "parts": 32,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 57,
+  "cover": "assets/covers/northanger-abbey.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/121",
+  "license": "Public domain in the USA · Project Gutenberg #121",
+  "description": "Jane Austen’s playful Gothic novel following Catherine Morland from her ordinary English childhood to Bath, the Tilney family and Northanger Abbey, complete with the authoress’s advertisement and all thirty-one chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "59d6d2f34d129f8cd9e2dbfa1dff34fda798aa6914d684c6060f301b62d7848b",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #121. Jane Austen’s English novel Northanger Abbey was published posthumously in 1818 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Jane Austen’s playful Gothic novel following Catherine Morland from her ordinary English childhood to Bath, the Tilney family and Northanger Abbey, complete with the authoress’s advertisement and all thirty-one chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #121",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #121. Jane Austen’s English novel Northanger Abbey was published posthumously in 1818 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/121",
+  "artifactSha256": "dfe5d425807a0dabb3875d7f58e850ef12beacfde9896e9dac66d0a8f58d1858",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/121",
+    "revision": "",
+    "sha256": "59d6d2f34d129f8cd9e2dbfa1dff34fda798aa6914d684c6060f301b62d7848b"
+  }
+}
