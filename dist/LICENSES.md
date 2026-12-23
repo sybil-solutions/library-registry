@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **146 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **147 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1029,6 +1029,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #1197](https://www.gutenberg.org/ebooks/1197)
 - **Licence:** Public domain in the USA · Project Gutenberg #1197
 - **Coverage:** Complete Taras Bulba in all twelve chapters (12 reading parts); 46,424 words.
+
+### Ninety-Three — Victor Hugo
+
+- **Edition/translation:** Aline Delano (Boston: Little, Brown, and Company, 1889)
+- **Source:** [Project Gutenberg #49372](https://www.gutenberg.org/ebooks/49372)
+- **Licence:** Public domain in the USA · Project Gutenberg #49372
+- **Coverage:** All three parts, eighteen books and their chapters (77 reading parts); 122,711 words.
 
 ## Typefaces
 

@@ -1,0 +1,37 @@
+{
+  "id": "ninety-three",
+  "book": "ninety-three",
+  "title": "Ninety-Three",
+  "author": "Victor Hugo",
+  "translator": "Aline Delano",
+  "written": "1874",
+  "pages": 384,
+  "parts": 77,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 49,
+  "cover": "assets/covers/ninety-three.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/49372",
+  "license": "Public domain in the USA · Project Gutenberg #49372",
+  "description": "Victor Hugo’s final novel, set in the counter-revolutionary Vendée of 1793, tracing the conflict between Cimourdain, Gauvain and the royalist Lantenac across three parts and eighteen books in Aline Delano’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "8e1215a85e4fac714fbfa5c18233325a3452e60a24be961d5e28e7c66ac61cc8",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #49372. Aline Delano’s English translation of Ninety-Three was published by Little, Brown, and Company in 1889 and is in the United States public domain before 1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Victor Hugo’s final novel, set in the counter-revolutionary Vendée of 1793, tracing the conflict between Cimourdain, Gauvain and the royalist Lantenac across three parts and eighteen books in Aline Delano’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #49372",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #49372. Aline Delano’s English translation of Ninety-Three was published by Little, Brown, and Company in 1889 and is in the United States public domain before 1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/49372",
+  "artifactSha256": "c91ccae10a863228bf88fd10cbb26d0e9d48d65289dd687600a95ba031ca67a3",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/49372",
+    "revision": "",
+    "sha256": "8e1215a85e4fac714fbfa5c18233325a3452e60a24be961d5e28e7c66ac61cc8"
+  }
+}

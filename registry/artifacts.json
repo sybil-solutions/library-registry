@@ -2459,6 +2459,31 @@
       }
     ]
   },
+  "ninety-three": {
+    "artifactSha256": "c91ccae10a863228bf88fd10cbb26d0e9d48d65289dd687600a95ba031ca67a3",
+    "files": [
+      {
+        "path": "data/ninety-three/all.json",
+        "bytes": 781956,
+        "sha256": "8a78e2459d703a11a6a884dfa0eece6e2cab0a7aada7544dab2df82ba4c928b6"
+      },
+      {
+        "path": "data/ninety-three/meta.json",
+        "bytes": 7862,
+        "sha256": "1f2458aed34184d348f989d65a15c21412c9581be6a00302fc81b6af751a50f9"
+      },
+      {
+        "path": "data/ninety-three/ninety-three.json",
+        "bytes": 774124,
+        "sha256": "9aa67b729fd293de4ccb94d23fc35795a6d59237e51aa971e4d77c5a8e7b2d3b"
+      },
+      {
+        "path": "assets/covers/ninety-three.jpg",
+        "bytes": 10481,
+        "sha256": "e6b77fbf43d14d484fd864e94c05d498a666440dd6b45a9cc36063dcc1a850f7"
+      }
+    ]
+  },
   "notes-underground": {
     "artifactSha256": "948bb7420d457f2cebbdf368838b93905548c74bc411c446d7506c51f6ff8a80",
     "files": [

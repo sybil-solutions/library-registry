@@ -1088,6 +1088,28 @@
         "Turn round, my boy",
         "Blessed be the father of such a son"
       ]
+    },
+    {
+      "id": "ninety-three",
+      "pg": 49372,
+      "title": "Ninety-Three",
+      "author": "Victor Hugo",
+      "pages": 384,
+      "written": "1874",
+      "group": "classics",
+      "rank": 49,
+      "translator": "Aline Delano",
+      "profile": "registry-v23-custom",
+      "description": "Victor Hugo’s final novel, set in the counter-revolutionary Vendée of 1793, tracing the conflict between Cimourdain, Gauvain and the royalist Lantenac across three parts and eighteen books in Aline Delano’s public-domain English translation.",
+      "reason": "Victor Hugo’s final novel in a clearly credited 1889 public-domain translation beside Les Misérables and Notre-Dame de Paris.",
+      "status": "accepted",
+      "expect": [
+        77,
+        "Part I · Book I — The Forest of La Saudraie",
+        "Part III · Book VII — Feudality and Revolution · Chapter VI — Still the Sun Rises",
+        "During the last days of May, 1793",
+        "one blending with the radiance of the other"
+      ]
     }
   ],
   "accepted": [],
