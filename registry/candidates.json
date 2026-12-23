@@ -1110,6 +1110,28 @@
         "During the last days of May, 1793",
         "one blending with the radiance of the other"
       ]
+    },
+    {
+      "id": "toilers-of-the-sea",
+      "pg": 32338,
+      "title": "Toilers of the Sea",
+      "author": "Victor Hugo",
+      "pages": 480,
+      "written": "1866",
+      "group": "classics",
+      "rank": 50,
+      "translator": "W. Moy Thomas",
+      "profile": "registry-v24-custom",
+      "description": "Victor Hugo’s Channel Islands novel of the fisherman Gilliatt, the shipwrecked steamship Durande, the Guernsey coast and the sea itself, complete across three parts, fourteen books and ninety-six chapters in W. Moy Thomas’s public-domain English translation.",
+      "reason": "Complete Victor Hugo sea novel in a clearly credited public-domain translation beside Les Misérables, Notre-Dame de Paris and Ninety-Three.",
+      "status": "accepted",
+      "expect": [
+        96,
+        "Part I — Sieur Clubin · Book I — The History of a Bad Reputation · Chapter I — A Word Written on a White Page",
+        "Part III — Déruchette · Book III — The Departure of the Cashmere · Chapter V — The Great Tomb",
+        "Christmas Day in the year 182",
+        "Nothing was visible now but the sea"
+      ]
     }
   ],
   "accepted": [],

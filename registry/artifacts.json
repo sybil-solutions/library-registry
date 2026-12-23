@@ -3534,6 +3534,31 @@
       }
     ]
   },
+  "toilers-of-the-sea": {
+    "artifactSha256": "3075bb1392a09c8ab22804b1956642a65c120030c66cdbad4fddeb117b3d4681",
+    "files": [
+      {
+        "path": "data/toilers-of-the-sea/all.json",
+        "bytes": 886579,
+        "sha256": "01e82daea06ed22ee18ff039f376b2be45a0ad5887cf9284a8b22d80df66e387"
+      },
+      {
+        "path": "data/toilers-of-the-sea/meta.json",
+        "bytes": 12261,
+        "sha256": "c7f2115230b53360edc5edea58bdb1b238ab07fec7e6dfc95c9f19356d765315"
+      },
+      {
+        "path": "data/toilers-of-the-sea/toilers-of-the-sea.json",
+        "bytes": 874348,
+        "sha256": "7d59f5bef342b37316cb13aa3bfa671a9a5925632ce15889bbb5002647ddc25c"
+      },
+      {
+        "path": "assets/covers/toilers-of-the-sea.jpg",
+        "bytes": 10196,
+        "sha256": "f68a7346abd3047545d20e5b7e03d0903a942ed3f6855f954233fe77e11e52b6"
+      }
+    ]
+  },
   "too-dear": {
     "artifactSha256": "d295e4464e2d80269d9156763b1d491124495109da43aaa26db4a09ce8a3fe40",
     "files": [

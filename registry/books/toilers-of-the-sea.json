@@ -1,0 +1,37 @@
+{
+  "id": "toilers-of-the-sea",
+  "book": "toilers-of-the-sea",
+  "title": "Toilers of the Sea",
+  "author": "Victor Hugo",
+  "translator": "W. Moy Thomas",
+  "written": "1866",
+  "pages": 480,
+  "parts": 96,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 50,
+  "cover": "assets/covers/toilers-of-the-sea.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/32338",
+  "license": "Public domain in the USA · Project Gutenberg #32338",
+  "description": "Victor Hugo’s Channel Islands novel of the fisherman Gilliatt, the shipwrecked steamship Durande, the Guernsey coast and the sea itself, complete across three parts, fourteen books and ninety-six chapters in W. Moy Thomas’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "7aaa4337ce48e6eb5acad9895f76e1debcef52f5f1c32efe039875117dc919d8",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #32338. W. Moy Thomas’s English translation of Toilers of the Sea, first published in the nineteenth century, is in the United States public domain (published before 1929); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Victor Hugo’s Channel Islands novel of the fisherman Gilliatt, the shipwrecked steamship Durande, the Guernsey coast and the sea itself, complete across three parts, fourteen books and ninety-six chapters in W. Moy Thomas’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #32338",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #32338. W. Moy Thomas’s English translation of Toilers of the Sea, first published in the nineteenth century, is in the United States public domain (published before 1929); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/32338",
+  "artifactSha256": "3075bb1392a09c8ab22804b1956642a65c120030c66cdbad4fddeb117b3d4681",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/32338",
+    "revision": "",
+    "sha256": "7aaa4337ce48e6eb5acad9895f76e1debcef52f5f1c32efe039875117dc919d8"
+  }
+}
