@@ -1,0 +1,37 @@
+{
+  "id": "agnes-grey",
+  "book": "agnes-grey",
+  "title": "Agnes Grey",
+  "author": "Anne Brontë",
+  "translator": "",
+  "written": "1847",
+  "pages": 272,
+  "parts": 25,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 55,
+  "cover": "assets/covers/agnes-grey.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/767",
+  "license": "Public domain in the USA · Project Gutenberg #767",
+  "description": "Anne Brontë’s first novel, following Agnes Grey as a young governess in Victorian England and her experiences with the Bloomfield and Murray families, complete in all twenty-five chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "6d3d969bbfec871bb792a0b0bf7ccda7b5a83edd768d2e1110857ceda99c1fbc",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #767. Anne Brontë’s English novel Agnes Grey was first published in 1847 under the pen name Acton Bell and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anne Brontë’s first novel, following Agnes Grey as a young governess in Victorian England and her experiences with the Bloomfield and Murray families, complete in all twenty-five chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #767",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #767. Anne Brontë’s English novel Agnes Grey was first published in 1847 under the pen name Acton Bell and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/767",
+  "artifactSha256": "413639a6c55ee1086ad4db91aacdf0e0215a4ec5c5d95d6f5fa461ed21ba312d",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/767",
+    "revision": "",
+    "sha256": "6d3d969bbfec871bb792a0b0bf7ccda7b5a83edd768d2e1110857ceda99c1fbc"
+  }
+}

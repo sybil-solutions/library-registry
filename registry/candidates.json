@@ -1303,6 +1303,28 @@
         "Of late years an abundant shower of curates",
         "God speed him in the quest"
       ]
+    },
+    {
+      "id": "agnes-grey",
+      "pg": 767,
+      "title": "Agnes Grey",
+      "author": "Anne Brontë",
+      "pages": 272,
+      "written": "1847",
+      "group": "classics",
+      "rank": 55,
+      "translator": "",
+      "profile": "registry-v36-custom",
+      "description": "Anne Brontë’s first novel, following Agnes Grey as a young governess in Victorian England and her experiences with the Bloomfield and Murray families, complete in all twenty-five chapters.",
+      "reason": "Anne Brontë’s first novel absent beside The Tenant of Wildfell Hall and the other Brontë novels.",
+      "status": "accepted",
+      "expect": [
+        25,
+        "Chapter I — The Parsonage",
+        "Chapter XXV — Conclusion",
+        "All true histories contain instruction",
+        "Mr. Weston"
+      ]
     }
   ],
   "accepted": [],

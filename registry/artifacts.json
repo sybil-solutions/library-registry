@@ -99,6 +99,31 @@
       }
     ]
   },
+  "agnes-grey": {
+    "artifactSha256": "413639a6c55ee1086ad4db91aacdf0e0215a4ec5c5d95d6f5fa461ed21ba312d",
+    "files": [
+      {
+        "path": "data/agnes-grey/agnes-grey.json",
+        "bytes": 395307,
+        "sha256": "4e64b3d2f0bc7784808db8afe0873dceb3fddb68eabf29b06a814ac0033292c7"
+      },
+      {
+        "path": "data/agnes-grey/all.json",
+        "bytes": 397384,
+        "sha256": "b91af2e91e826d84cec556f85d1b3dad23f3f46436044cf88407a41678dfbff1"
+      },
+      {
+        "path": "data/agnes-grey/meta.json",
+        "bytes": 2107,
+        "sha256": "204744f910bb195f3ff0559b71df263284e789dfd987c240fcb3cebf1cbf9e8c"
+      },
+      {
+        "path": "assets/covers/agnes-grey.jpg",
+        "bytes": 10245,
+        "sha256": "56df408f1cbf8efa9c110e1045e08a42f12f76e160e6b9fd068a5ab8c05009ea"
+      }
+    ]
+  },
   "analects": {
     "artifactSha256": "2302df2219666070e8014cb3a914d3180f533240dbcc2304a9f53ea6c6b4d30f",
     "files": [
