@@ -1371,6 +1371,28 @@
         "No one who had ever seen Catherine Morland",
         "reward filial disobedience"
       ]
+    },
+    {
+      "id": "persuasion",
+      "pg": 105,
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "pages": 288,
+      "written": "1818",
+      "group": "classics",
+      "rank": 58,
+      "translator": "",
+      "profile": "registry-v39-custom",
+      "description": "Jane Austen’s final novel, following Anne Elliot, Captain Frederick Wentworth and the quiet pressures of family, memory and second chances in Regency England, complete in all twenty-four chapters.",
+      "reason": "Jane Austen’s final novel absent beside Emma and Northanger Abbey on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        24,
+        "Chapter I",
+        "Chapter XXIV",
+        "Sir Walter Elliot, of Kellynch Hall",
+        "Anne Elliot had been a very pretty girl"
+      ]
     }
   ],
   "accepted": [],

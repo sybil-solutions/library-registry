@@ -2834,6 +2834,31 @@
       }
     ]
   },
+  "persuasion": {
+    "artifactSha256": "6500349b94057b780c6b721887289affddd07d5386b59924907ee560ebaaf6e0",
+    "files": [
+      {
+        "path": "data/persuasion/all.json",
+        "bytes": 485497,
+        "sha256": "5aa31ea524a3b5d550b81c5da12c6fb59606516a8a9673e23c30f6e088ed8c82"
+      },
+      {
+        "path": "data/persuasion/meta.json",
+        "bytes": 1628,
+        "sha256": "203c2ff9c8e963b3723ee2d4195359a4e077a214f1f1a6bee2319c989c5c2f89"
+      },
+      {
+        "path": "data/persuasion/persuasion.json",
+        "bytes": 483899,
+        "sha256": "f3cb3ea37b63c07c4d704b9b04e58c177c8a47fc67bb077c156bcb529933236e"
+      },
+      {
+        "path": "assets/covers/persuasion.jpg",
+        "bytes": 23669,
+        "sha256": "6dab16a224d521eb98ccad09c43aabd90f26895da4dd3497b01f4a3bf919b989"
+      }
+    ]
+  },
   "petrarch-secret": {
     "artifactSha256": "9b91af45d0ecc487116bdd7a4dbb0acd979c119eff86f0b05b3c39827ac9dd19",
     "files": [

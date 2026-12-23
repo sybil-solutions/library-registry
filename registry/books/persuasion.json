@@ -1,0 +1,37 @@
+{
+  "id": "persuasion",
+  "book": "persuasion",
+  "title": "Persuasion",
+  "author": "Jane Austen",
+  "translator": "",
+  "written": "1818",
+  "pages": 288,
+  "parts": 24,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 58,
+  "cover": "assets/covers/persuasion.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/105",
+  "license": "Public domain in the USA · Project Gutenberg #105",
+  "description": "Jane Austen’s final novel, following Anne Elliot, Captain Frederick Wentworth and the quiet pressures of family, memory and second chances in Regency England, complete in all twenty-four chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "c8d0c3e1d47ef801288ed6ac171f873fa924a68e6c39ade38430d2f23b2cbb64",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #105. Jane Austen’s English novel Persuasion was published posthumously in 1818 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Jane Austen’s final novel, following Anne Elliot, Captain Frederick Wentworth and the quiet pressures of family, memory and second chances in Regency England, complete in all twenty-four chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #105",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #105. Jane Austen’s English novel Persuasion was published posthumously in 1818 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/105",
+  "artifactSha256": "6500349b94057b780c6b721887289affddd07d5386b59924907ee560ebaaf6e0",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/105",
+    "revision": "",
+    "sha256": "c8d0c3e1d47ef801288ed6ac171f873fa924a68e6c39ade38430d2f23b2cbb64"
+  }
+}
