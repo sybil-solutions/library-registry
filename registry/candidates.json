@@ -1213,6 +1213,29 @@
         "CHAPTER I. 1. The Master said",
         "not knowing the force of words"
       ]
+    },
+    {
+      "id": "the-art-of-war",
+      "pg": 132,
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "pages": 128,
+      "written": "c. 5th century BC",
+      "group": "ancient",
+      "rank": 92,
+      "translator": "Lionel Giles",
+      "profile": "registry-v32-custom",
+      "description": "Sun Tzu’s classic treatise on strategy, leadership and the conduct of war, complete in all thirteen chapters with Lionel Giles’s public-domain English translation and his critical notes.",
+      "reason": "Foundational ancient strategic text missing from the ancient classics shelf, in Lionel Giles’s clearly credited 1910 public-domain translation beside the Analects.",
+      "status": "accepted",
+      "expect": [
+        13,
+        "Chapter I — Laying Plans",
+        "Chapter VII — Manœuvering",
+        "Chapter XIII — The Use of Spies",
+        "Sun Tzŭ said: Raising a host of a hundred thousand men",
+        "Marshal Turenne"
+      ]
     }
   ],
   "accepted": [],

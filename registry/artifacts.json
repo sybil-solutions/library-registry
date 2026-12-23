@@ -3384,6 +3384,31 @@
       }
     ]
   },
+  "the-art-of-war": {
+    "artifactSha256": "15c14323d63923798207fa8ef4ced8b6ae360009cb8523fef83b0498c0b01803",
+    "files": [
+      {
+        "path": "data/the-art-of-war/all.json",
+        "bytes": 250740,
+        "sha256": "b970679eadbfa67452a71a2ff472fbd86cfe2bdee246f3b4ae34b7dcad5a3094"
+      },
+      {
+        "path": "data/the-art-of-war/meta.json",
+        "bytes": 1780,
+        "sha256": "25c70e536739fefffa446d9a8a14824749330845c9e457df94a76ad5d28d3e1c"
+      },
+      {
+        "path": "data/the-art-of-war/the-art-of-war.json",
+        "bytes": 248990,
+        "sha256": "a3c09bc2ef12c1a6e8b62b1c2c294082ae28acfcbaede03a9784516d612b3295"
+      },
+      {
+        "path": "assets/covers/the-art-of-war.jpg",
+        "bytes": 13277,
+        "sha256": "f195137b5988a438af15e235cc748636be5e3a8625afda8b2fc87b513dd8192f"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [
