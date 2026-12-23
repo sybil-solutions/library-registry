@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **149 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **149 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -154,6 +154,12 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Nicomachean Ethics of Aristotle** — Aristotle: Public domain in the USA · Project Gutenberg #8438; [Project Gutenberg #8438](https://www.gutenberg.org/ebooks/8438).
 - **The Mysteries of Udolpho** — Ann Radcliffe: Public domain in the USA · Project Gutenberg #3268; [Project Gutenberg #3268](https://www.gutenberg.org/ebooks/3268).
 - **Treasure Island** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #120; [https://www.gutenberg.org/ebooks/120](https://www.gutenberg.org/ebooks/120).
+
+### When Demons Surface (preview included, full book not imported)
+
+Steve Dabbs’s 2024 Baker Books title is in copyright. Its author-hosted promotional preview PDF (contents, chapter 1 and endnotes, pp. 11–25) carries Baker Books’ “Used by permission” notice and is included as a clearly labelled preview edition only. The complete 240-page book is not reproduced.
+
+[Authorised edition](https://www.amazon.com/When-Demons-Surface-Spiritual-Confronting/dp/1540904113/)
 
 ## Not imported: permission or translation rights unavailable
 

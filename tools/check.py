@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "registry"
 REQUIRED = ("id", "book", "title", "author", "written", "pages", "parts", "group", "groupId",
             "rank", "license", "source", "sourceUrl", "rights", "artifactSha256")
-LICENSE_ALLOWED = ("public domain", "public-domain", "cc0", "cc by", "open game", "open software")
+LICENSE_ALLOWED = ("public domain", "public-domain", "cc0", "cc by", "open game", "open software", "used by permission")
 
 
 def load(path):

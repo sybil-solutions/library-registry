@@ -3958,5 +3958,30 @@
         "sha256": "3eba4a5c89f8255387064b5130d15ef31424b20c8e9d180a400d1e7e41fd3e4d"
       }
     ]
+  },
+  "when-demons-surface-preview": {
+    "artifactSha256": "0b56913c67e931eeb7ab9cfdfe56349e8eeb3d484bb0f5ab2126a113609612da",
+    "files": [
+      {
+        "path": "data/when-demons-surface-preview/all.json",
+        "bytes": 27632,
+        "sha256": "7769d3f022551d382b3196ddbf69f25ff437b9b43864b1aca82cb622d401c8f8"
+      },
+      {
+        "path": "data/when-demons-surface-preview/meta.json",
+        "bytes": 1694,
+        "sha256": "2ca021ed59a74b6916b4b844bc74063defa89ef60bb8715530365db179b235ff"
+      },
+      {
+        "path": "data/when-demons-surface-preview/when-demons-surface-preview.json",
+        "bytes": 25927,
+        "sha256": "10b4922c4bb9d789c22df1d17d18dd201b7b94959bc481583172321f46b6ad24"
+      },
+      {
+        "path": "assets/covers/when-demons-surface-preview.jpg",
+        "bytes": 158193,
+        "sha256": "5758e21972b2e375cb3668451812103c52fbc2720d733246ed1b1e5471f6305c"
+      }
+    ]
   }
 }

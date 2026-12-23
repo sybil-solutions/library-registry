@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **149 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **149 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1050,6 +1050,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #12587](https://www.gutenberg.org/ebooks/12587)
 - **Licence:** Public domain in the USA · Project Gutenberg #12587
 - **Coverage:** Both preliminary chapters, both parts, all books and chapters through the conclusion (103 reading parts); 203,885 words.
+
+### When Demons Surface — Chapter One Preview — Steve Dabbs
+
+- **Edition/translation:** Baker Books author-hosted preview (2024)
+- **Source:** [https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf](https://www.stevedabbs.org/_files/ugd/f997fb_1ccc53973b7445f7b521ce8cf164143f.pdf)
+- **Licence:** Used by permission of Baker Books · © 2024 Steve Dabbs · promotional preview
+- **Coverage:** Chapter 1, “The Realm of Darkness Dispelled by the Light,” with contents and endnotes (pp. 11–25 of the 240-page book); 1 reading part, 4,001 words. This is a promotional preview, not the complete book.
 
 ## Typefaces
 
