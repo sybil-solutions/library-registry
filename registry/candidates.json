@@ -842,6 +842,27 @@
         "On the 24th of February, 1815",
         "Wait and hope"
       ]
+    },
+    {
+      "id": "mysteries-of-udolpho",
+      "pg": 3268,
+      "title": "The Mysteries of Udolpho",
+      "author": "Ann Radcliffe",
+      "pages": 800,
+      "written": "1794",
+      "group": "dark",
+      "rank": 44,
+      "translator": "",
+      "profile": "registry-v12-custom",
+      "description": "Ann Radcliffe’s complete Gothic romance of Emily St. Aubert, her imprisonment in the castle of Udolpho, and the mysteries surrounding her family, across all four volumes.",
+      "reason": "Foundational Gothic romance beside the library’s Radcliffe-influenced dark fiction shelf.",
+      "status": "accepted",
+      "expect": [
+        57,
+        "Volume 1 · Chapter I",
+        "On the pleasant banks of the Garonne",
+        "nor is the writer unrewarded"
+      ]
     }
   ],
   "accepted": [],

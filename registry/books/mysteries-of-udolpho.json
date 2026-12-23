@@ -1,0 +1,37 @@
+{
+  "id": "mysteries-of-udolpho",
+  "book": "mysteries-of-udolpho",
+  "title": "The Mysteries of Udolpho",
+  "author": "Ann Radcliffe",
+  "translator": "",
+  "written": "1794",
+  "pages": 800,
+  "parts": 57,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 44,
+  "cover": "assets/covers/mysteries-of-udolpho.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3268",
+  "license": "Public domain in the USA · Project Gutenberg #3268",
+  "description": "Ann Radcliffe’s complete Gothic romance of Emily St. Aubert, her imprisonment in the castle of Udolpho, and the mysteries surrounding her family, across all four volumes.",
+  "downloadUrl": "",
+  "sourceSha256": "490b9468513b458c180dc390cce7535987b4926a3816d71d837aecdd578c61bf",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3268. Ann Radcliffe’s novel was first published in 1794 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Ann Radcliffe’s complete Gothic romance of Emily St. Aubert, her imprisonment in the castle of Udolpho, and the mysteries surrounding her family, across all four volumes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3268",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3268. Ann Radcliffe’s novel was first published in 1794 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3268",
+  "artifactSha256": "eea3bed3883d8120ed5817ff5f92864d79e1af7c6bd13a40181d1f3835b61d0c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3268",
+    "revision": "",
+    "sha256": "490b9468513b458c180dc390cce7535987b4926a3816d71d837aecdd578c61bf"
+  }
+}

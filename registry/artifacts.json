@@ -2309,6 +2309,31 @@
       }
     ]
   },
+  "mysteries-of-udolpho": {
+    "artifactSha256": "eea3bed3883d8120ed5817ff5f92864d79e1af7c6bd13a40181d1f3835b61d0c",
+    "files": [
+      {
+        "path": "data/mysteries-of-udolpho/all.json",
+        "bytes": 1760801,
+        "sha256": "9afe6c1062dd201900bbd400028128e39ffde560288382270b0a6eaf8e2bb95c"
+      },
+      {
+        "path": "data/mysteries-of-udolpho/meta.json",
+        "bytes": 2750,
+        "sha256": "23eebe6d2019bce149a35dbd3c075ee5688af0625cea054cf0418f56d03bf103"
+      },
+      {
+        "path": "data/mysteries-of-udolpho/mysteries-of-udolpho.json",
+        "bytes": 1758082,
+        "sha256": "c718fdafa75dac0f5682ee87ddb2a5fb04f334b41786b11c52f32e868ce020db"
+      },
+      {
+        "path": "assets/covers/mysteries-of-udolpho.jpg",
+        "bytes": 21190,
+        "sha256": "bd0e8f3f3516720ecfb352ebc78234f211370198bb2048ae8bf5b1e328ef308b"
+      }
+    ]
+  },
   "mystical-theology": {
     "artifactSha256": "911c3d79ebd4a04ac01f0dab97a2317da43313c34bcbab2f586ccb8200b430d4",
     "files": [
