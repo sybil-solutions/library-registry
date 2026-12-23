@@ -3359,6 +3359,31 @@
       }
     ]
   },
+  "the-analects": {
+    "artifactSha256": "cff3c6e95b3677c7f505a4a35382624a5cc7b50d366f57b485882a6ebb8d4280",
+    "files": [
+      {
+        "path": "data/the-analects/all.json",
+        "bytes": 167075,
+        "sha256": "22ccb4de9c753af9d860a5cda7df3d93b9b974eeaec1b591f92e10062491a7df"
+      },
+      {
+        "path": "data/the-analects/meta.json",
+        "bytes": 2088,
+        "sha256": "1b41263479ebef43da1c0bf2ef6aec3e20913e54280a282cd36c404fa8b42699"
+      },
+      {
+        "path": "data/the-analects/the-analects.json",
+        "bytes": 165017,
+        "sha256": "1baa065c70b6e7a5c45d4ca62f81b7f34454b9204f8a78b1f142fa0bd24c4a58"
+      },
+      {
+        "path": "assets/covers/the-analects.jpg",
+        "bytes": 16803,
+        "sha256": "2b1b7115fe0680628bae07efc5590af07955fb062350fb189f4e9e8afd748501"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [

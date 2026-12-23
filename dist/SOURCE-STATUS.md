@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **150 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **151 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -150,6 +150,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **A House of Gentlefolk** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #5721; [Project Gutenberg #5721](https://www.gutenberg.org/ebooks/5721).
 - **Rudin** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #6900; [Project Gutenberg #6900](https://www.gutenberg.org/ebooks/6900).
 - **On the Eve** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #6902; [Project Gutenberg #6902](https://www.gutenberg.org/ebooks/6902).
+- **The Analects of Confucius (from the Chinese Classics)** — Confucius, translated by James Legge: Public domain in the USA · Project Gutenberg #3330; [Project Gutenberg #3330](https://www.gutenberg.org/ebooks/3330).
 - **Uncle’s Dream; and The Permanent Husband** — Fyodor Dostoevsky, translated by Frederick Whishaw: Public domain in the USA · Project Gutenberg #38241; [Project Gutenberg #38241](https://www.gutenberg.org/ebooks/38241).
 - **The House of the Dead** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #37536; [Project Gutenberg #37536](https://www.gutenberg.org/ebooks/37536).
 - **The Nicomachean Ethics of Aristotle** — Aristotle: Public domain in the USA · Project Gutenberg #8438; [Project Gutenberg #8438](https://www.gutenberg.org/ebooks/8438).

@@ -1191,6 +1191,28 @@
         "Maria Alexandrovna Moskaleva",
         "Short for Alexander and Nadejda"
       ]
+    },
+    {
+      "id": "the-analects",
+      "pg": 3330,
+      "title": "The Analects of Confucius (from the Chinese Classics)",
+      "author": "Confucius",
+      "pages": 160,
+      "written": "c. 5th–3rd century BC",
+      "group": "ancient",
+      "rank": 91,
+      "translator": "James Legge",
+      "profile": "registry-v31-custom",
+      "description": "Confucius’s Analects, the foundational collection of sayings and dialogues on learning, virtue, ritual and government, complete in all twenty books in James Legge’s classic public-domain English translation from The Chinese Classics.",
+      "reason": "Foundational ancient wisdom text absent from the ancient and religious shelf, in a clearly credited public-domain translation by James Legge.",
+      "status": "accepted",
+      "expect": [
+        20,
+        "Book I — Hsio R",
+        "Book XX — Yao Yueh",
+        "CHAPTER I. 1. The Master said",
+        "not knowing the force of words"
+      ]
     }
   ],
   "accepted": [],
