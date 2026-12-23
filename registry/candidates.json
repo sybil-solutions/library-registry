@@ -1167,6 +1167,30 @@
       "profile": "registry-v26-permission-preview",
       "description": "Author-hosted Baker Books preview PDF (pp. 11–25), included used by permission of Baker Books as a clearly labelled preview; full book remains protected.",
       "rights": "Used by permission of Baker Books · promotional preview PDF from stevedabbs.org"
+    },
+    {
+      "id": "uncles-dream-and-the-permanent-husband",
+      "pg": 38241,
+      "title": "Uncle's Dream; and The Permanent Husband",
+      "author": "Fyodor Dostoevsky",
+      "pages": 288,
+      "written": "1859; 1870",
+      "group": "dark",
+      "rank": 46,
+      "translator": "Frederick Whishaw",
+      "profile": "registry-v30-custom",
+      "description": "Two complete Dostoevsky novellas in Frederick Whishaw’s public-domain English translation: Uncle’s Dream, a comic intrigue of provincial society and a deluded prince, and The Permanent Husband, a dark drama of jealousy, marriage and confrontation.",
+      "reason": "Two missing Dostoevsky novellas in a clearly credited nineteenth-century public-domain English translation beside the library’s Dostoevsky shelf.",
+      "status": "accepted",
+      "expect": [
+        32,
+        "Uncle’s Dream · Chapter I",
+        "Uncle’s Dream · Chapter XV",
+        "The Permanent Husband · Chapter I",
+        "The Permanent Husband · Chapter XVII",
+        "Maria Alexandrovna Moskaleva",
+        "Short for Alexander and Nadejda"
+      ]
     }
   ],
   "accepted": [],

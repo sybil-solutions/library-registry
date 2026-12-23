@@ -1,0 +1,37 @@
+{
+  "id": "uncles-dream-and-the-permanent-husband",
+  "book": "uncles-dream-and-the-permanent-husband",
+  "title": "Uncle's Dream; and The Permanent Husband",
+  "author": "Fyodor Dostoevsky",
+  "translator": "Frederick Whishaw",
+  "written": "1859; 1870",
+  "pages": 288,
+  "parts": 32,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 46,
+  "cover": "assets/covers/uncles-dream-and-the-permanent-husband.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/38241",
+  "license": "Public domain in the USA · Project Gutenberg #38241",
+  "description": "Two complete Dostoevsky novellas in Frederick Whishaw’s public-domain English translation: Uncle’s Dream, a comic intrigue of provincial society and a deluded prince, and The Permanent Husband, a dark drama of jealousy, marriage and confrontation.",
+  "downloadUrl": "",
+  "sourceSha256": "498dbd5fc0522c0f9b5a6b51bb05d90a9355920abab9ad6a956db9f1436e117d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #38241. Frederick Whishaw’s nineteenth-century English translations of Uncle’s Dream and The Permanent Husband are in the United States public domain (published before 1929); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Two complete Dostoevsky novellas in Frederick Whishaw’s public-domain English translation: Uncle’s Dream, a comic intrigue of provincial society and a deluded prince, and The Permanent Husband, a dark drama of jealousy, marriage and confrontation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #38241",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #38241. Frederick Whishaw’s nineteenth-century English translations of Uncle’s Dream and The Permanent Husband are in the United States public domain (published before 1929); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/38241",
+  "artifactSha256": "f30f81eb860bbab2bc29b803093857e0908bca618e6e334db0886fb3f68cdd9a",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/38241",
+    "revision": "",
+    "sha256": "498dbd5fc0522c0f9b5a6b51bb05d90a9355920abab9ad6a956db9f1436e117d"
+  }
+}

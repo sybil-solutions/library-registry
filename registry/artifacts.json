@@ -3634,6 +3634,31 @@
       }
     ]
   },
+  "uncles-dream-and-the-permanent-husband": {
+    "artifactSha256": "f30f81eb860bbab2bc29b803093857e0908bca618e6e334db0886fb3f68cdd9a",
+    "files": [
+      {
+        "path": "data/uncles-dream-and-the-permanent-husband/all.json",
+        "bytes": 615850,
+        "sha256": "afcd697c4dcbd9f403ab3c15b510d9370bec24432a27482118e97f3cdd55ef4d"
+      },
+      {
+        "path": "data/uncles-dream-and-the-permanent-husband/meta.json",
+        "bytes": 2827,
+        "sha256": "9c31c0c32111f68d1d04fe9b4ea4d72597f197b4bc866764711bc0c14454c01d"
+      },
+      {
+        "path": "data/uncles-dream-and-the-permanent-husband/uncles-dream-and-the-permanent-husband.json",
+        "bytes": 613053,
+        "sha256": "bfb2c443d3012811176d52c84b513560a586a57d86022c1650f02a40982ebed2"
+      },
+      {
+        "path": "assets/covers/uncles-dream-and-the-permanent-husband.jpg",
+        "bytes": 15868,
+        "sha256": "aa6162e665ed22d3aa8b4c75331ef66f37b2aca222023ed687bac11f9946fbb4"
+      }
+    ]
+  },
   "virgin-soil": {
     "artifactSha256": "c9ffdd555d4b213158d5b0d77f454b7e050cd07e9d7f7c97c95e4c94d0008e10",
     "files": [
@@ -3731,6 +3756,31 @@
         "path": "assets/covers/war-worlds.jpg",
         "bytes": 20799,
         "sha256": "d052f1203a006b6e68d5cc51fd326f668698b91676091d3b4946fc6e9ce5bbbf"
+      }
+    ]
+  },
+  "when-demons-surface-preview": {
+    "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
+    "files": [
+      {
+        "path": "data/when-demons-surface-preview/all.json",
+        "bytes": 27655,
+        "sha256": "99742f7e11ed4bf3ea823d86c27e1b35b8cf20094dfe8c6cfddf265ed8c26dd5"
+      },
+      {
+        "path": "data/when-demons-surface-preview/meta.json",
+        "bytes": 1734,
+        "sha256": "671c11315b742aca460ee1c909c6be990e3a019918d7d50166cb9284b4de148b"
+      },
+      {
+        "path": "data/when-demons-surface-preview/when-demons-surface-preview.json",
+        "bytes": 25927,
+        "sha256": "10b4922c4bb9d789c22df1d17d18dd201b7b94959bc481583172321f46b6ad24"
+      },
+      {
+        "path": "assets/covers/when-demons-surface-preview.jpg",
+        "bytes": 158193,
+        "sha256": "5758e21972b2e375cb3668451812103c52fbc2720d733246ed1b1e5471f6305c"
       }
     ]
   },
@@ -3956,31 +4006,6 @@
         "path": "assets/covers/young-tsar.jpg",
         "bytes": 589139,
         "sha256": "3eba4a5c89f8255387064b5130d15ef31424b20c8e9d180a400d1e7e41fd3e4d"
-      }
-    ]
-  },
-  "when-demons-surface-preview": {
-    "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
-    "files": [
-      {
-        "path": "data/when-demons-surface-preview/all.json",
-        "bytes": 27655,
-        "sha256": "99742f7e11ed4bf3ea823d86c27e1b35b8cf20094dfe8c6cfddf265ed8c26dd5"
-      },
-      {
-        "path": "data/when-demons-surface-preview/meta.json",
-        "bytes": 1734,
-        "sha256": "671c11315b742aca460ee1c909c6be990e3a019918d7d50166cb9284b4de148b"
-      },
-      {
-        "path": "data/when-demons-surface-preview/when-demons-surface-preview.json",
-        "bytes": 25927,
-        "sha256": "10b4922c4bb9d789c22df1d17d18dd201b7b94959bc481583172321f46b6ad24"
-      },
-      {
-        "path": "assets/covers/when-demons-surface-preview.jpg",
-        "bytes": 158193,
-        "sha256": "5758e21972b2e375cb3668451812103c52fbc2720d733246ed1b1e5471f6305c"
       }
     ]
   }
