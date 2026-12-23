@@ -1281,6 +1281,28 @@
         "You must go back with me to the autumn of 1827",
         "Till then, farewell, GILBERT MARKHAM"
       ]
+    },
+    {
+      "id": "shirley",
+      "pg": 30486,
+      "title": "Shirley",
+      "author": "Charlotte Brontë",
+      "pages": 512,
+      "written": "1849",
+      "group": "classics",
+      "rank": 54,
+      "translator": "",
+      "profile": "registry-v35-custom",
+      "description": "Charlotte Brontë’s novel of Shirley Keeldar, Caroline Helstone, Robert Moore and the mill town of Briarfield during the industrial troubles of the Napoleonic era, complete in all thirty-seven chapters.",
+      "reason": "Major Charlotte Brontë novel absent beside Jane Eyre, Villette and the Anne and Emily Brontë novels.",
+      "status": "accepted",
+      "expect": [
+        37,
+        "Chapter I — Levitical",
+        "Chapter XXXVII — The Winding-Up",
+        "Of late years an abundant shower of curates",
+        "God speed him in the quest"
+      ]
     }
   ],
   "accepted": [],

@@ -1,0 +1,37 @@
+{
+  "id": "shirley",
+  "book": "shirley",
+  "title": "Shirley",
+  "author": "Charlotte Brontë",
+  "translator": "",
+  "written": "1849",
+  "pages": 512,
+  "parts": 37,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 54,
+  "cover": "assets/covers/shirley.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/30486",
+  "license": "Public domain in the USA · Project Gutenberg #30486",
+  "description": "Charlotte Brontë’s novel of Shirley Keeldar, Caroline Helstone, Robert Moore and the mill town of Briarfield during the industrial troubles of the Napoleonic era, complete in all thirty-seven chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "d4b7e5b026db369495baeb805aa3bd102a6d1146598f74808038b10f1a248584",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #30486. Charlotte Brontë’s English novel Shirley was first published in 1849 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charlotte Brontë’s novel of Shirley Keeldar, Caroline Helstone, Robert Moore and the mill town of Briarfield during the industrial troubles of the Napoleonic era, complete in all thirty-seven chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #30486",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #30486. Charlotte Brontë’s English novel Shirley was first published in 1849 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/30486",
+  "artifactSha256": "d0ad1792eb5eaa7ed3fa8f1eeee2f70e1b1a1c63033513f3210036100a796519",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/30486",
+    "revision": "",
+    "sha256": "d4b7e5b026db369495baeb805aa3bd102a6d1146598f74808038b10f1a248584"
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **154 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **155 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1085,6 +1085,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #969](https://www.gutenberg.org/ebooks/969)
 - **Licence:** Public domain in the USA · Project Gutenberg #969
 - **Coverage:** Preface and all fifty-three chapters (54 reading parts).
+
+### Shirley — Charlotte Brontë
+
+- **Edition/translation:** English original (1849)
+- **Source:** [Project Gutenberg #30486](https://www.gutenberg.org/ebooks/30486)
+- **Licence:** Public domain in the USA · Project Gutenberg #30486
+- **Coverage:** All thirty-seven chapters (37 reading parts).
 
 ## Typefaces
 

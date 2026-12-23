@@ -3159,6 +3159,31 @@
       }
     ]
   },
+  "shirley": {
+    "artifactSha256": "d0ad1792eb5eaa7ed3fa8f1eeee2f70e1b1a1c63033513f3210036100a796519",
+    "files": [
+      {
+        "path": "data/shirley/all.json",
+        "bytes": 1308931,
+        "sha256": "eceb72524e066e61382aed013cd4b9449135415049bfd7da15c1fe0a74d144f1"
+      },
+      {
+        "path": "data/shirley/meta.json",
+        "bytes": 2815,
+        "sha256": "35bcee9629047740d48220c80d3e8c77f075fc49316b5ae79d6ba77f9522a147"
+      },
+      {
+        "path": "data/shirley/shirley.json",
+        "bytes": 1306147,
+        "sha256": "39a17444f6c521bba6163fbdc78bf783837a4c83cadfc2221f340d06d4f14ac8"
+      },
+      {
+        "path": "assets/covers/shirley.jpg",
+        "bytes": 9232,
+        "sha256": "286aec2b3224cc55eca719efeebcf3430037a982cdbb313cdd0cf8fcc5f2665a"
+      }
+    ]
+  },
   "siddhartha": {
     "artifactSha256": "d9f116db36719fd2092b6d1122f17c64abd272a000b3184550fb21a20ab7bea3",
     "files": [
