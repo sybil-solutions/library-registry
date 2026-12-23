@@ -3109,6 +3109,31 @@
       }
     ]
   },
+  "smoke": {
+    "artifactSha256": "2c3d5cc54aa798641d2c2b6cac06f2b935772ae05b3c5a9f3fff92be12e969f8",
+    "files": [
+      {
+        "path": "data/smoke/all.json",
+        "bytes": 396156,
+        "sha256": "93750b4f46ce0f9ade79fc9aea6bd3337e8c4affc21f67dfa11c5bd102e74b2a"
+      },
+      {
+        "path": "data/smoke/meta.json",
+        "bytes": 1814,
+        "sha256": "5b2648cdd8dbbb6af61388b04acb4e07f61b6cab4aa6be5d2655d62d53690a9c"
+      },
+      {
+        "path": "data/smoke/smoke.json",
+        "bytes": 394372,
+        "sha256": "0354c54d80cec08aebaaf9688ed0d05ec1b52c2e8da87c0919fdc6f226db4f09"
+      },
+      {
+        "path": "assets/covers/smoke.jpg",
+        "bytes": 16039,
+        "sha256": "4ba29d91517a5955933a7cd80e1195748f356b39eaaf9440f8205ff24b05c0e4"
+      }
+    ]
+  },
   "sorrows-young-werther": {
     "artifactSha256": "a9913de0c581e12a8c8a4ccd41ba60d0b9f76150e6a65d9703f864244a2ce525",
     "files": [

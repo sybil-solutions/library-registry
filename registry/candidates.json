@@ -976,6 +976,28 @@
         "A bright spring day was fading into evening",
         "One can but point to them"
       ]
+    },
+    {
+      "id": "smoke",
+      "pg": 40813,
+      "title": "Smoke",
+      "author": "Ivan Turgenev",
+      "pages": 304,
+      "written": "1867",
+      "group": "classics",
+      "rank": 44,
+      "translator": "Constance Garnett",
+      "profile": "registry-v18-custom",
+      "description": "Ivan Turgenev’s novel of Grigory Litvinov and Irina in Baden-Baden, setting personal love against the illusions and false enthusiasms of Russian society abroad, complete in twenty-eight chapters in Constance Garnett’s public-domain English translation.",
+      "reason": "Complete Turgenev novel in a clearly credited public-domain Constance Garnett translation beside the growing Russian shelf.",
+      "status": "accepted",
+      "expect": [
+        28,
+        "Chapter I",
+        "Chapter XXVIII",
+        "On the 10th of August 1862",
+        "thirteen Russian students entered for the summer"
+      ]
     }
   ],
   "accepted": [],
