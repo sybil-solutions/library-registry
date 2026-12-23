@@ -2359,6 +2359,31 @@
       }
     ]
   },
+  "nicomachean-ethics": {
+    "artifactSha256": "0530462998ae12ffbbe65cdaed5d2ac7f477e20d371163cc254128f29efb2a20",
+    "files": [
+      {
+        "path": "data/nicomachean-ethics/all.json",
+        "bytes": 667368,
+        "sha256": "887f402e7600a0d8e22b3701fa903e4602b786cd3b45ae703b1e093823dc0770"
+      },
+      {
+        "path": "data/nicomachean-ethics/meta.json",
+        "bytes": 4258,
+        "sha256": "5feb3213369f26086ab05a8d4d9e48aae20c35fd439c11251c8341171325c669"
+      },
+      {
+        "path": "data/nicomachean-ethics/nicomachean-ethics.json",
+        "bytes": 663141,
+        "sha256": "860e88191041d03e04031f33b0f6b43ba1291e3ac0184780d02ab67e5b6d7b44"
+      },
+      {
+        "path": "assets/covers/nicomachean-ethics.jpg",
+        "bytes": 14542,
+        "sha256": "e7f6b99f1a3e6bce378b89c88333242c966a8411b555388ab61b314a3bf62ac0"
+      }
+    ]
+  },
   "notes-underground": {
     "artifactSha256": "948bb7420d457f2cebbdf368838b93905548c74bc411c446d7506c51f6ff8a80",
     "files": [

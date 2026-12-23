@@ -863,6 +863,30 @@
         "On the pleasant banks of the Garonne",
         "nor is the writer unrewarded"
       ]
+    },
+    {
+      "id": "nicomachean-ethics",
+      "pg": 8438,
+      "title": "The Nicomachean Ethics of Aristotle",
+      "author": "Aristotle",
+      "pages": 400,
+      "written": "c. 340 BC",
+      "group": "ancient",
+      "rank": 29,
+      "translator": "",
+      "profile": "registry-v13-custom",
+      "description": "Aristotle’s complete ethics in a public-domain English translation, with J. A. Smith’s introduction, all ten books and their chapters, appendices, and full notes.",
+      "reason": "Core ancient philosophy text alongside Plato and the Stoics on the ancient shelf.",
+      "status": "accepted",
+      "expect": [
+        121,
+        "Introduction",
+        "BOOK I · Chapter I",
+        "BOOK X · Chapter VIII",
+        "Notes",
+        "Every art, and every science reduced to a teachable form",
+        "See note, page 146"
+      ]
     }
   ],
   "accepted": [],

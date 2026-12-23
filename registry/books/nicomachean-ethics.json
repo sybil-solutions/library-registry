@@ -1,0 +1,37 @@
+{
+  "id": "nicomachean-ethics",
+  "book": "nicomachean-ethics",
+  "title": "The Nicomachean Ethics of Aristotle",
+  "author": "Aristotle",
+  "translator": "",
+  "written": "c. 340 BC",
+  "pages": 400,
+  "parts": 121,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 29,
+  "cover": "assets/covers/nicomachean-ethics.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/8438",
+  "license": "Public domain in the USA · Project Gutenberg #8438",
+  "description": "Aristotle’s complete ethics in a public-domain English translation, with J. A. Smith’s introduction, all ten books and their chapters, appendices, and full notes.",
+  "downloadUrl": "",
+  "sourceSha256": "dc8e0f69da6493b1dca805dd17ed8bd2af8864f6b1c52a04f401816ab0895ae5",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #8438. This public-domain English edition of Aristotle’s Ethics, with J. A. Smith’s introduction, is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Aristotle’s complete ethics in a public-domain English translation, with J. A. Smith’s introduction, all ten books and their chapters, appendices, and full notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #8438",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #8438. This public-domain English edition of Aristotle’s Ethics, with J. A. Smith’s introduction, is declared public domain in the USA by Project Gutenberg. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/8438",
+  "artifactSha256": "0530462998ae12ffbbe65cdaed5d2ac7f477e20d371163cc254128f29efb2a20",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/8438",
+    "revision": "",
+    "sha256": "dc8e0f69da6493b1dca805dd17ed8bd2af8864f6b1c52a04f401816ab0895ae5"
+  }
+}
