@@ -1,0 +1,37 @@
+{
+  "id": "rudin",
+  "book": "rudin",
+  "title": "Rudin",
+  "author": "Ivan Turgenev",
+  "translator": "Constance Garnett",
+  "written": "1856",
+  "pages": 288,
+  "parts": 13,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 42,
+  "cover": "assets/covers/rudin.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/6900",
+  "license": "Public domain in the USA · Project Gutenberg #6900",
+  "description": "Ivan Turgenev’s novel of Dmitri Rudin, an eloquent idealist whose brilliance and weakness are tested among the provincial gentry, complete in twelve chapters and an epilogue in Constance Garnett’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "ae60673ce15da4bc35049bdf4b7e49a9b7973618a1daab44634850bdf6757048",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #6900. Constance Garnett’s English translation of Rudin was first published in 1894 and is in the United States public domain pre-1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Ivan Turgenev’s novel of Dmitri Rudin, an eloquent idealist whose brilliance and weakness are tested among the provincial gentry, complete in twelve chapters and an epilogue in Constance Garnett’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #6900",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #6900. Constance Garnett’s English translation of Rudin was first published in 1894 and is in the United States public domain pre-1929; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/6900",
+  "artifactSha256": "106d274a516a3f56255d43e76d79cbbc2c973f133d9bf46718334fe94dcbf134",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6900",
+    "revision": "",
+    "sha256": "ae60673ce15da4bc35049bdf4b7e49a9b7973618a1daab44634850bdf6757048"
+  }
+}

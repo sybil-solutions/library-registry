@@ -932,6 +932,28 @@
         "On one of the hottest days of the summer of 1853",
         "fixed his enigmatical stare into the far distance"
       ]
+    },
+    {
+      "id": "rudin",
+      "pg": 6900,
+      "title": "Rudin",
+      "author": "Ivan Turgenev",
+      "pages": 288,
+      "written": "1856",
+      "group": "classics",
+      "rank": 42,
+      "translator": "Constance Garnett",
+      "profile": "registry-v16-custom",
+      "description": "Ivan Turgenev’s novel of Dmitri Rudin, an eloquent idealist whose brilliance and weakness are tested among the provincial gentry, complete in twelve chapters and an epilogue in Constance Garnett’s public-domain English translation.",
+      "reason": "Classic Russian novel in a clearly credited public-domain Constance Garnett translation beside Fathers and Sons and On the Eve.",
+      "status": "accepted",
+      "expect": [
+        13,
+        "Chapter I",
+        "Epilogue",
+        "IT was a quiet summer morning",
+        "Dmitri Nikolaitch Rudin"
+      ]
     }
   ],
   "accepted": [],

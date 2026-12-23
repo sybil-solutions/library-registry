@@ -2934,6 +2934,31 @@
       }
     ]
   },
+  "rudin": {
+    "artifactSha256": "106d274a516a3f56255d43e76d79cbbc2c973f133d9bf46718334fe94dcbf134",
+    "files": [
+      {
+        "path": "data/rudin/all.json",
+        "bytes": 284634,
+        "sha256": "acc0e12c3d0e53faa36aa4c684cc6031f6c6fd98bee15cecd5837c34ef5826f3"
+      },
+      {
+        "path": "data/rudin/meta.json",
+        "bytes": 1540,
+        "sha256": "ec3b3bbac423fb95982982a4a3a1f57ac864aecb45c77e22df6af31cfc0a55ba"
+      },
+      {
+        "path": "data/rudin/rudin.json",
+        "bytes": 283124,
+        "sha256": "1111de63052d8bd8699205b8006297610f0b9485c3dc1023985a07865fcf38ad"
+      },
+      {
+        "path": "assets/covers/rudin.jpg",
+        "bytes": 11871,
+        "sha256": "4144a6136c00468fbbb5b8551a02c36f353f6192b004e00054982dd76fa9a8ed"
+      }
+    ]
+  },
   "sandman": {
     "artifactSha256": "0f9de26995bc3f8949de59ce97b144fd138ab00c04590f6ed0aaad2e9be3cf33",
     "files": [

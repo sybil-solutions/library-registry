@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **139 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **140 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -980,6 +980,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #6902](https://www.gutenberg.org/ebooks/6902)
 - **Licence:** Public domain in the USA · Project Gutenberg #6902
 - **Coverage:** All thirty-five chapters (35 reading parts); 56,210 words.
+
+### Rudin — Ivan Turgenev
+
+- **Edition/translation:** Constance Garnett (London: William Heinemann, 1894)
+- **Source:** [Project Gutenberg #6900](https://www.gutenberg.org/ebooks/6900)
+- **Licence:** Public domain in the USA · Project Gutenberg #6900
+- **Coverage:** All twelve chapters and the epilogue (13 reading parts); 45,362 words.
 
 ## Typefaces
 
