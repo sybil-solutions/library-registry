@@ -1,0 +1,37 @@
+{
+  "id": "notre-dame-de-paris",
+  "book": "notre-dame-de-paris",
+  "title": "Notre-Dame de Paris",
+  "author": "Victor Hugo",
+  "translator": "Isabel Florence Hapgood",
+  "written": "1831",
+  "pages": 608,
+  "parts": 60,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 47,
+  "cover": "assets/covers/notre-dame-de-paris.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2610",
+  "license": "Public domain in the USA · Project Gutenberg #2610",
+  "description": "Victor Hugo’s Notre-Dame de Paris—also known as The Hunchback of Notre-Dame—complete in both volumes, all eleven books and fifty-nine chapters, with the author’s note added to the definitive edition, in Isabel Florence Hapgood’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "ec8e6b5cb3f9c5086fe7c5d01b29b46e146208d3cfad17a44703bf122879c0d3",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2610. Isabel Florence Hapgood’s nineteenth-century English translation of Notre-Dame de Paris was published before 1929 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Victor Hugo’s Notre-Dame de Paris—also known as The Hunchback of Notre-Dame—complete in both volumes, all eleven books and fifty-nine chapters, with the author’s note added to the definitive edition, in Isabel Florence Hapgood’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2610",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2610. Isabel Florence Hapgood’s nineteenth-century English translation of Notre-Dame de Paris was published before 1929 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2610",
+  "artifactSha256": "bf5a2d787ad150cbea6b1c5db3de3c3457e6dc512bd44d8d1a0036dcb5d90265",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2610",
+    "revision": "",
+    "sha256": "ec8e6b5cb3f9c5086fe7c5d01b29b46e146208d3cfad17a44703bf122879c0d3"
+  }
+}

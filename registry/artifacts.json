@@ -2484,6 +2484,31 @@
       }
     ]
   },
+  "notre-dame-de-paris": {
+    "artifactSha256": "bf5a2d787ad150cbea6b1c5db3de3c3457e6dc512bd44d8d1a0036dcb5d90265",
+    "files": [
+      {
+        "path": "data/notre-dame-de-paris/all.json",
+        "bytes": 1140418,
+        "sha256": "ab6bf8aa4def004fa1cfefd1eef47e73c6517c69b70cf405e2311c959bf3ae35"
+      },
+      {
+        "path": "data/notre-dame-de-paris/meta.json",
+        "bytes": 5890,
+        "sha256": "2bcce8287bcfbda25299dd60611299037c56132b532b912640c716471d8c32c4"
+      },
+      {
+        "path": "data/notre-dame-de-paris/notre-dame-de-paris.json",
+        "bytes": 1134559,
+        "sha256": "ebebe284b094ccf69743f0796ed48dcf95cf2da77c4b2a7adca2a30c1247611c"
+      },
+      {
+        "path": "assets/covers/notre-dame-de-paris.jpg",
+        "bytes": 17463,
+        "sha256": "7fa4d418c42bb938d67d8e3645bb3df8681740e3b326411c04afdb3dad26b2c5"
+      }
+    ]
+  },
   "odyssey": {
     "artifactSha256": "18d36cb10f90b117f442fe64a23335ec12e43aa11efc51ec5d38befea948cd80",
     "files": [

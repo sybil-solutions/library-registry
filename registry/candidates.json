@@ -1043,6 +1043,29 @@
         "In 1815, M. Charles-François-Bienvenu Myriel was Bishop",
         "as the night comes when day is gone"
       ]
+    },
+    {
+      "id": "notre-dame-de-paris",
+      "pg": 2610,
+      "title": "Notre-Dame de Paris",
+      "author": "Victor Hugo",
+      "pages": 608,
+      "written": "1831",
+      "group": "classics",
+      "rank": 47,
+      "translator": "Isabel Florence Hapgood",
+      "profile": "registry-v21-custom",
+      "description": "Victor Hugo’s Notre-Dame de Paris—also known as The Hunchback of Notre-Dame—complete in both volumes, all eleven books and fifty-nine chapters, with the author’s note added to the definitive edition, in Isabel Florence Hapgood’s public-domain English translation.",
+      "reason": "Major Hugo Gothic novel missing from the Gothic and public-domain classics shelves, in the complete public-domain Hapgood translation beside Les Misérables.",
+      "status": "accepted",
+      "expect": [
+        60,
+        "Volume I · Book First · Chapter I — The Grand Hall",
+        "Volume II · Book Eleventh · Chapter IV — The Marriage of Quasimodo",
+        "Note Added to the Definitive Edition",
+        "Three hundred and forty-eight years, six months, and nineteen days ago",
+        "he fell to dust"
+      ]
     }
   ],
   "accepted": [],
