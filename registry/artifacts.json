@@ -3484,6 +3484,31 @@
       }
     ]
   },
+  "virgin-soil": {
+    "artifactSha256": "c9ffdd555d4b213158d5b0d77f454b7e050cd07e9d7f7c97c95e4c94d0008e10",
+    "files": [
+      {
+        "path": "data/virgin-soil/all.json",
+        "bytes": 595472,
+        "sha256": "c90c8ac9717d92d7a24c06bc587fb9ef429bdccfe7cd240ffc7ce6bf0ce327be"
+      },
+      {
+        "path": "data/virgin-soil/meta.json",
+        "bytes": 2038,
+        "sha256": "2d39c897adf047317b30e8071614d5997be77e84aba1b7321b91f00dc2b5aa87"
+      },
+      {
+        "path": "data/virgin-soil/virgin-soil.json",
+        "bytes": 593464,
+        "sha256": "34f2d26bb6af88d9d3d9298f3c0b4fcc607d9fde50235bbfdeec6317af3e5476"
+      },
+      {
+        "path": "assets/covers/virgin-soil.jpg",
+        "bytes": 14179,
+        "sha256": "cb6e06ae0eeacb5083b9757ea2915d06f18b968f7cf5255113765d0ef08a7936"
+      }
+    ]
+  },
   "walden": {
     "artifactSha256": "9a75113fcf8f6419c952c9beddbaea3c34e7256cbf1bbfa5bee8bc2068ae0289",
     "files": [

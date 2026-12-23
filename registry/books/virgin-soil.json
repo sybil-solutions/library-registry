@@ -1,0 +1,37 @@
+{
+  "id": "virgin-soil",
+  "book": "virgin-soil",
+  "title": "Virgin Soil",
+  "author": "Ivan Turgenev",
+  "translator": "R. S. Townsend",
+  "written": "1877",
+  "pages": 384,
+  "parts": 38,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 45,
+  "cover": "assets/covers/virgin-soil.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2466",
+  "license": "Public domain in the USA · Project Gutenberg #2466",
+  "description": "Ivan Turgenev’s final novel, following the young idealist Nejdanov and the ‘going to the people’ movement among reformers, peasants and revolutionaries in provincial Russia, complete in thirty-eight chapters in R. S. Townsend’s public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "a9a5e7dbd66cf34b3765559ccff8e997a3f8c5a3186c2b416db8079274db4ae5",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2466. R. S. Townsend’s nineteenth-century English translation of Virgin Soil is in the United States public domain (published before 1929); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Ivan Turgenev’s final novel, following the young idealist Nejdanov and the ‘going to the people’ movement among reformers, peasants and revolutionaries in provincial Russia, complete in thirty-eight chapters in R. S. Townsend’s public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2466",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2466. R. S. Townsend’s nineteenth-century English translation of Virgin Soil is in the United States public domain (published before 1929); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2466",
+  "artifactSha256": "c9ffdd555d4b213158d5b0d77f454b7e050cd07e9d7f7c97c95e4c94d0008e10",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2466",
+    "revision": "",
+    "sha256": "a9a5e7dbd66cf34b3765559ccff8e997a3f8c5a3186c2b416db8079274db4ae5"
+  }
+}

@@ -998,6 +998,28 @@
         "On the 10th of August 1862",
         "thirteen Russian students entered for the summer"
       ]
+    },
+    {
+      "id": "virgin-soil",
+      "pg": 2466,
+      "title": "Virgin Soil",
+      "author": "Ivan Turgenev",
+      "pages": 384,
+      "written": "1877",
+      "group": "classics",
+      "rank": 45,
+      "translator": "R. S. Townsend",
+      "profile": "registry-v19-custom",
+      "description": "Ivan Turgenev’s final novel, following the young idealist Nejdanov and the ‘going to the people’ movement among reformers, peasants and revolutionaries in provincial Russia, complete in thirty-eight chapters in R. S. Townsend’s public-domain English translation.",
+      "reason": "Complete late Turgenev novel in a clearly credited public-domain English translation beside Fathers and Sons, Rudin, On the Eve, Smoke and A House of Gentlefolk.",
+      "status": "accepted",
+      "expect": [
+        38,
+        "Chapter I",
+        "Chapter XXXVIII",
+        "At one o’clock in the afternoon of a spring day in the year 1868",
+        "Anonymous Russia!"
+      ]
     }
   ],
   "accepted": [],
