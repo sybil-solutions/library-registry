@@ -3709,6 +3709,31 @@
       }
     ]
   },
+  "villette": {
+    "artifactSha256": "af0e0957568046ca9fe4371b99b2f2c66e98c0cb6f56dcf80ae98a55b21f655b",
+    "files": [
+      {
+        "path": "data/villette/all.json",
+        "bytes": 1170798,
+        "sha256": "c4bcc1b4fbc58ba420e8f2dc9677becd68413062af03e065b69586c8f82d73ef"
+      },
+      {
+        "path": "data/villette/meta.json",
+        "bytes": 2597,
+        "sha256": "36ab8c677a05e0f3499907b335e2f50eb5fce97a36cff3446a60f44d60e03ea3"
+      },
+      {
+        "path": "data/villette/villette.json",
+        "bytes": 1168232,
+        "sha256": "05aa16503399556150443c1f1689408bc4e3e6598828780683e951330cb63ac7"
+      },
+      {
+        "path": "assets/covers/villette.jpg",
+        "bytes": 10542,
+        "sha256": "e9e8c0ac3cb996f5ad35337ac87efa3f0a6b01a8dfb1a93bb1a56e5eebeb77b4"
+      }
+    ]
+  },
   "virgin-soil": {
     "artifactSha256": "c9ffdd555d4b213158d5b0d77f454b7e050cd07e9d7f7c97c95e4c94d0008e10",
     "files": [

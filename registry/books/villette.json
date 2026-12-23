@@ -1,0 +1,37 @@
+{
+  "id": "villette",
+  "book": "villette",
+  "title": "Villette",
+  "author": "Charlotte Brontë",
+  "translator": "",
+  "written": "1853",
+  "pages": 480,
+  "parts": 42,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 52,
+  "cover": "assets/covers/villette.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/9182",
+  "license": "Public domain in the USA · Project Gutenberg #9182",
+  "description": "Charlotte Brontë’s final novel, following Lucy Snowe from England to the fictional continental city of Villette and Madame Beck’s school, complete in all forty-two chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "4876c201d979dee4ed291f531f9f122484efdd49ae06d3439253ef6aae474a28",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #9182. Charlotte Brontë’s English novel Villette was first published in 1853 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charlotte Brontë’s final novel, following Lucy Snowe from England to the fictional continental city of Villette and Madame Beck’s school, complete in all forty-two chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #9182",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #9182. Charlotte Brontë’s English novel Villette was first published in 1853 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/9182",
+  "artifactSha256": "af0e0957568046ca9fe4371b99b2f2c66e98c0cb6f56dcf80ae98a55b21f655b",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9182",
+    "revision": "",
+    "sha256": "4876c201d979dee4ed291f531f9f122484efdd49ae06d3439253ef6aae474a28"
+  }
+}

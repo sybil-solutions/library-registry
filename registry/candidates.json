@@ -1236,6 +1236,28 @@
         "Sun Tzŭ said: Raising a host of a hundred thousand men",
         "Marshal Turenne"
       ]
+    },
+    {
+      "id": "villette",
+      "pg": 9182,
+      "title": "Villette",
+      "author": "Charlotte Brontë",
+      "pages": 480,
+      "written": "1853",
+      "group": "classics",
+      "rank": 52,
+      "translator": "",
+      "profile": "registry-v33-custom",
+      "description": "Charlotte Brontë’s final novel, following Lucy Snowe from England to the fictional continental city of Villette and Madame Beck’s school, complete in all forty-two chapters.",
+      "reason": "Major Brontë novel absent beside Jane Eyre and Wuthering Heights on the public-domain classics and Gothic shelves.",
+      "status": "accepted",
+      "expect": [
+        42,
+        "Chapter I — Bretton",
+        "Chapter XLII — Finis",
+        "My godmother lived in a handsome house",
+        "Farewell"
+      ]
     }
   ],
   "accepted": [],
