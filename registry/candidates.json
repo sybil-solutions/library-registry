@@ -1066,6 +1066,28 @@
         "Three hundred and forty-eight years, six months, and nineteen days ago",
         "he fell to dust"
       ]
+    },
+    {
+      "id": "taras-bulba",
+      "pg": 1197,
+      "title": "Taras Bulba",
+      "author": "Nikolai Gogol",
+      "pages": 240,
+      "written": "1842",
+      "group": "classics",
+      "rank": 48,
+      "translator": "",
+      "profile": "registry-v22-custom",
+      "description": "Nikolai Gogol’s heroic historical novella of the old Cossack Taras Bulba, his sons Ostap and Andrii, the Zaporozhian Sich and the Ukrainian steppe, complete in twelve chapters in a public-domain English translation.",
+      "reason": "Major Gogol novella missing from the Russian classics shelf beside Dead Souls and The Mantle, and foundational for Ukrainian/Cossack literary tradition.",
+      "status": "accepted",
+      "expect": [
+        12,
+        "Taras Bulba · Chapter I",
+        "Taras Bulba · Chapter XII",
+        "Turn round, my boy",
+        "Blessed be the father of such a son"
+      ]
     }
   ],
   "accepted": [],

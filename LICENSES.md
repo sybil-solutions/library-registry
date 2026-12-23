@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **145 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **146 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1022,6 +1022,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #2610](https://www.gutenberg.org/ebooks/2610)
 - **Licence:** Public domain in the USA · Project Gutenberg #2610
 - **Coverage:** All eleven books and fifty-nine chapters across both volumes, plus the note added to the definitive edition (60 reading parts); 183,392 words.
+
+### Taras Bulba — Nikolai Gogol
+
+- **Edition/translation:** Public-domain English translation
+- **Source:** [Project Gutenberg #1197](https://www.gutenberg.org/ebooks/1197)
+- **Licence:** Public domain in the USA · Project Gutenberg #1197
+- **Coverage:** Complete Taras Bulba in all twelve chapters (12 reading parts); 46,424 words.
 
 ## Typefaces
 

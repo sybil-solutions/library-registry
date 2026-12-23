@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **145 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library now holds **146 complete English editions** after adding verified Project Gutenberg public-domain classics. The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -139,6 +139,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Copernicus of Antiquity (Aristarchus of Samos)** — Thomas Little Heath: Public domain in the USA · Project Gutenberg #58498; [Project Gutenberg #58498](https://www.gutenberg.org/ebooks/58498).
 - **The Moonstone** — Wilkie Collins: Public domain in the USA · Project Gutenberg #155; [Project Gutenberg #155](https://www.gutenberg.org/ebooks/155).
 - **The Count of Monte Cristo** — Alexandre Dumas: Public domain in the USA · Project Gutenberg #1184; [Project Gutenberg #1184](https://www.gutenberg.org/ebooks/1184).
+- **Taras Bulba** — Nikolai Gogol: Public domain in the USA · Project Gutenberg #1197; [Project Gutenberg #1197](https://www.gutenberg.org/ebooks/1197).
 - **Notre-Dame de Paris** — Victor Hugo, translated by Isabel Florence Hapgood: Public domain in the USA · Project Gutenberg #2610; [Project Gutenberg #2610](https://www.gutenberg.org/ebooks/2610).
 - **Les Misérables** — Victor Hugo, translated by Isabel Florence Hapgood: Public domain in the USA · Project Gutenberg #135; [Project Gutenberg #135](https://www.gutenberg.org/ebooks/135).
 - **Virgin Soil** — Ivan Turgenev, translated by R. S. Townsend: Public domain in the USA · Project Gutenberg #2466; [Project Gutenberg #2466](https://www.gutenberg.org/ebooks/2466).

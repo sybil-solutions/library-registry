@@ -3309,6 +3309,31 @@
       }
     ]
   },
+  "taras-bulba": {
+    "artifactSha256": "c71501df0f304ed6cba1df4842db6153c2df95ddb71a86a5c96bf8849592a376",
+    "files": [
+      {
+        "path": "data/taras-bulba/all.json",
+        "bytes": 274567,
+        "sha256": "a694d6ba7df38777431a3e11f7f6cf7db2b0bf9d6c43a04b991abe6f1cc35cd7"
+      },
+      {
+        "path": "data/taras-bulba/meta.json",
+        "bytes": 1767,
+        "sha256": "82aea934a893c7e4732b46b7d9248864fb48ccf72ee0efd54c62098044eff5b2"
+      },
+      {
+        "path": "data/taras-bulba/taras-bulba.json",
+        "bytes": 272830,
+        "sha256": "dfa8c1fe9af4d21079313463cacb2e565a0b2bb7a1369dc39515c64e66677bf8"
+      },
+      {
+        "path": "assets/covers/taras-bulba.jpg",
+        "bytes": 16627,
+        "sha256": "6804e7958c1ffdfe17c0c703efbd4db7e3ac28950fa83554eb3c303cef034e75"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [

@@ -1,0 +1,37 @@
+{
+  "id": "taras-bulba",
+  "book": "taras-bulba",
+  "title": "Taras Bulba",
+  "author": "Nikolai Gogol",
+  "translator": "",
+  "written": "1842",
+  "pages": 240,
+  "parts": 12,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 48,
+  "cover": "assets/covers/taras-bulba.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1197",
+  "license": "Public domain in the USA · Project Gutenberg #1197",
+  "description": "Nikolai Gogol’s heroic historical novella of the old Cossack Taras Bulba, his sons Ostap and Andrii, the Zaporozhian Sich and the Ukrainian steppe, complete in twelve chapters in a public-domain English translation.",
+  "downloadUrl": "",
+  "sourceSha256": "a37a9837f533ef2184f9d130becb855ce5803be2e1ff73d83307b1e5ced2095c",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1197. This public-domain English translation of Gogol’s complete Taras Bulba, comprising all twelve chapters from Project Gutenberg #1197, is declared public domain in the USA by Project Gutenberg; other tales bundled in that source file are not part of this edition. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Nikolai Gogol’s heroic historical novella of the old Cossack Taras Bulba, his sons Ostap and Andrii, the Zaporozhian Sich and the Ukrainian steppe, complete in twelve chapters in a public-domain English translation.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1197",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1197. This public-domain English translation of Gogol’s complete Taras Bulba, comprising all twelve chapters from Project Gutenberg #1197, is declared public domain in the USA by Project Gutenberg; other tales bundled in that source file are not part of this edition. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1197",
+  "artifactSha256": "c71501df0f304ed6cba1df4842db6153c2df95ddb71a86a5c96bf8849592a376",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1197",
+    "revision": "",
+    "sha256": "a37a9837f533ef2184f9d130becb855ce5803be2e1ff73d83307b1e5ced2095c"
+  }
+}
