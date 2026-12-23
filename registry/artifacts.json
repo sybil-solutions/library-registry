@@ -49,6 +49,31 @@
       }
     ]
   },
+  "a-house-of-gentlefolk": {
+    "artifactSha256": "75cf485d497a708360433de2917d09185a793112f877702f0f6de773e72c6bd8",
+    "files": [
+      {
+        "path": "data/a-house-of-gentlefolk/a-house-of-gentlefolk.json",
+        "bytes": 371040,
+        "sha256": "35365ace94fb50914b3d6b933afbfaa8a03f63da4d17b7a241d9ada943dc63b4"
+      },
+      {
+        "path": "data/a-house-of-gentlefolk/all.json",
+        "bytes": 373246,
+        "sha256": "4d14fd7604e8bc217c1f61ad1000f4c1d4cd0616ee8429c1e56de13ddc1e33b5"
+      },
+      {
+        "path": "data/a-house-of-gentlefolk/meta.json",
+        "bytes": 2236,
+        "sha256": "945bc379f002219c3a6132a184bbf2a63fed6ce3354895aeeb70e3a15df4676d"
+      },
+      {
+        "path": "assets/covers/a-house-of-gentlefolk.jpg",
+        "bytes": 10668,
+        "sha256": "c84b6903f2db3bc193704eb8d69cea16d480b7792f07fa5b2aa597ce99d292b5"
+      }
+    ]
+  },
   "aeneid": {
     "artifactSha256": "5b59ab4580aff3c49421764e4792c0dc9da5882bc08c6e7b52c77bf945f0223d",
     "files": [

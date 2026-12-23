@@ -954,6 +954,28 @@
         "IT was a quiet summer morning",
         "Dmitri Nikolaitch Rudin"
       ]
+    },
+    {
+      "id": "a-house-of-gentlefolk",
+      "pg": 5721,
+      "title": "A House of Gentlefolk",
+      "author": "Ivan Turgenev",
+      "pages": 320,
+      "written": "1859",
+      "group": "classics",
+      "rank": 43,
+      "translator": "Constance Garnett",
+      "profile": "registry-v17-custom",
+      "description": "Ivan Turgenev’s novel of Fedor Lavretsky and Lisa Kalitin, returning home to the Russian countryside and confronting love, duty and the passing of generations, complete in forty-five chapters and an epilogue in Constance Garnett’s public-domain English translation.",
+      "reason": "Classic Russian novel in a clearly credited public-domain Constance Garnett translation beside Fathers and Sons, On the Eve and Rudin.",
+      "status": "accepted",
+      "expect": [
+        46,
+        "Chapter I",
+        "Epilogue",
+        "A bright spring day was fading into evening",
+        "One can but point to them"
+      ]
     }
   ],
   "accepted": [],
