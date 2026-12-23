@@ -3960,17 +3960,17 @@
     ]
   },
   "when-demons-surface-preview": {
-    "artifactSha256": "0b56913c67e931eeb7ab9cfdfe56349e8eeb3d484bb0f5ab2126a113609612da",
+    "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
     "files": [
       {
         "path": "data/when-demons-surface-preview/all.json",
-        "bytes": 27632,
-        "sha256": "7769d3f022551d382b3196ddbf69f25ff437b9b43864b1aca82cb622d401c8f8"
+        "bytes": 27655,
+        "sha256": "99742f7e11ed4bf3ea823d86c27e1b35b8cf20094dfe8c6cfddf265ed8c26dd5"
       },
       {
         "path": "data/when-demons-surface-preview/meta.json",
-        "bytes": 1694,
-        "sha256": "2ca021ed59a74b6916b4b844bc74063defa89ef60bb8715530365db179b235ff"
+        "bytes": 1734,
+        "sha256": "671c11315b742aca460ee1c909c6be990e3a019918d7d50166cb9284b4de148b"
       },
       {
         "path": "data/when-demons-surface-preview/when-demons-surface-preview.json",
