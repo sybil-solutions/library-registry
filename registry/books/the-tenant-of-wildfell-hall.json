@@ -1,0 +1,37 @@
+{
+  "id": "the-tenant-of-wildfell-hall",
+  "book": "the-tenant-of-wildfell-hall",
+  "title": "The Tenant of Wildfell Hall",
+  "author": "Anne Brontë",
+  "translator": "",
+  "written": "1848",
+  "pages": 528,
+  "parts": 54,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 53,
+  "cover": "assets/covers/the-tenant-of-wildfell-hall.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/969",
+  "license": "Public domain in the USA · Project Gutenberg #969",
+  "description": "Anne Brontë’s bold novel of Helen Graham, Gilbert Markham and the secrets of Wildfell Hall, told through letters and diaries, complete with the author’s preface to the second edition and all fifty-three chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "1716f2955dc18f30785c1b366c3208a3a4e0ec4cb705089075f89f46da4b2b8f",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #969. Anne Brontë’s English novel The Tenant of Wildfell Hall was first published in 1848 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anne Brontë’s bold novel of Helen Graham, Gilbert Markham and the secrets of Wildfell Hall, told through letters and diaries, complete with the author’s preface to the second edition and all fifty-three chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #969",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #969. Anne Brontë’s English novel The Tenant of Wildfell Hall was first published in 1848 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-23"
+  },
+  "source": "https://www.gutenberg.org/ebooks/969",
+  "artifactSha256": "45ff1b61899cb09a98c9bbc6ba4f81e0e11b57fa3878e160fcc012e7230a4b00",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/969",
+    "revision": "",
+    "sha256": "1716f2955dc18f30785c1b366c3208a3a4e0ec4cb705089075f89f46da4b2b8f"
+  }
+}

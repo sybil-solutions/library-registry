@@ -3509,6 +3509,31 @@
       }
     ]
   },
+  "the-tenant-of-wildfell-hall": {
+    "artifactSha256": "45ff1b61899cb09a98c9bbc6ba4f81e0e11b57fa3878e160fcc012e7230a4b00",
+    "files": [
+      {
+        "path": "data/the-tenant-of-wildfell-hall/all.json",
+        "bytes": 991221,
+        "sha256": "aca476c67cb73f0419c66ae5620221211a5984b0ebf2d1dd99a6a215222215f7"
+      },
+      {
+        "path": "data/the-tenant-of-wildfell-hall/meta.json",
+        "bytes": 2281,
+        "sha256": "c02b526f9be7e8bc5d7ed0fc7971d83483a56b31c176b21054f4874c3270ee74"
+      },
+      {
+        "path": "data/the-tenant-of-wildfell-hall/the-tenant-of-wildfell-hall.json",
+        "bytes": 988970,
+        "sha256": "71a37f34fdb775579fc2f4af1b67babba92ce5b9e0658d7868f3f57f097bb90f"
+      },
+      {
+        "path": "assets/covers/the-tenant-of-wildfell-hall.jpg",
+        "bytes": 12947,
+        "sha256": "f5aa2ac7309065e40e11b175a4e070506c6e6ff5c2f3e65e74d6f67ff8a22c4a"
+      }
+    ]
+  },
   "the-turn-of-the-screw": {
     "artifactSha256": "9a9b522b162edd98bc90855cb5de239931ec44dd85e0a7d000ef0a01af3ab9fa",
     "files": [

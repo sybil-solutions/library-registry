@@ -1258,6 +1258,29 @@
         "My godmother lived in a handsome house",
         "Farewell"
       ]
+    },
+    {
+      "id": "the-tenant-of-wildfell-hall",
+      "pg": 969,
+      "title": "The Tenant of Wildfell Hall",
+      "author": "Anne Brontë",
+      "pages": 528,
+      "written": "1848",
+      "group": "classics",
+      "rank": 53,
+      "translator": "",
+      "profile": "registry-v34-custom",
+      "description": "Anne Brontë’s bold novel of Helen Graham, Gilbert Markham and the secrets of Wildfell Hall, told through letters and diaries, complete with the author’s preface to the second edition and all fifty-three chapters.",
+      "reason": "Anne Brontë’s major Gothic and public-domain novel absent from the Brontë shelf beside Jane Eyre, Wuthering Heights and Villette.",
+      "status": "accepted",
+      "expect": [
+        54,
+        "Author’s Preface to the Second Edition",
+        "Chapter I",
+        "Chapter LIII",
+        "You must go back with me to the autumn of 1827",
+        "Till then, farewell, GILBERT MARKHAM"
+      ]
     }
   ],
   "accepted": [],
