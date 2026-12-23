@@ -1579,6 +1579,31 @@
       }
     ]
   },
+  "house-of-the-dead": {
+    "artifactSha256": "33165e1dfbeb6716b0967bba89904dbd0f7758dbb8bb0b4dd3ba1fe78ca95c3a",
+    "files": [
+      {
+        "path": "data/house-of-the-dead/all.json",
+        "bytes": 712915,
+        "sha256": "79867ee2f30597b85b8eec4a6beef1218de11e7e24757ca5cc4468eef43c2072"
+      },
+      {
+        "path": "data/house-of-the-dead/house-of-the-dead.json",
+        "bytes": 710597,
+        "sha256": "67b4723ff2153afa537ce94aaa56204b30ed95d0ee7ffe913feb94137f19850c"
+      },
+      {
+        "path": "data/house-of-the-dead/meta.json",
+        "bytes": 2348,
+        "sha256": "789fce3d00a9a98269c71db482e431272d41ae0aca2c9b5cd5f1c460f40995eb"
+      },
+      {
+        "path": "assets/covers/house-of-the-dead.jpg",
+        "bytes": 26289,
+        "sha256": "e9b2f13a4600d5fa8faaebd045c3714ea49234c0056312ea3f0b872ed1d0b8b7"
+      }
+    ]
+  },
   "house-on-the-borderland": {
     "artifactSha256": "b409b50a1b9cf332ac549127c415b09c3d32dab1edb7b7a2410d54fbdbc277a2",
     "files": [

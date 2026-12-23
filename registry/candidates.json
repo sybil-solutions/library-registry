@@ -887,6 +887,29 @@
         "Every art, and every science reduced to a teachable form",
         "See note, page 146"
       ]
+    },
+    {
+      "id": "house-of-the-dead",
+      "pg": 37536,
+      "title": "The House of the Dead",
+      "author": "Fyodor Dostoevsky",
+      "pages": 352,
+      "written": "1862",
+      "group": "dark",
+      "rank": 45,
+      "translator": "",
+      "profile": "registry-v14-custom",
+      "description": "Fyodor Dostoevsky’s semi-autobiographical novel of prison life in Siberia, complete in both parts and all twenty-two chapters, in a public-domain English translation.",
+      "reason": "Major Dostoevsky novel missing from the library’s extensive Dostoevsky shelf.",
+      "status": "accepted",
+      "expect": [
+        22,
+        "Part I · Chapter I · Ten Years a Convict",
+        "Part II · Chapter I · The Hospital",
+        "Part II · Chapter X · Freedom!",
+        "In the midst of the steppes of the mountains",
+        "the public shall judge for itself"
+      ]
     }
   ],
   "accepted": [],

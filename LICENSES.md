@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **137 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
+The Library contains **138 complete English reading editions**, following the Bible reader's navigation and reading UI. Every book is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, excerpts, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -966,6 +966,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #8438](https://www.gutenberg.org/ebooks/8438)
 - **Licence:** Public domain in the USA · Project Gutenberg #8438
 - **Coverage:** 121 reading parts (introduction, all ten books, appendices, notes); 113,070 words.
+
+### The House of the Dead — Fyodor Dostoevsky
+
+- **Edition/translation:** Public-domain English translation (Everyman’s Library, 1914)
+- **Source:** [Project Gutenberg #37536](https://www.gutenberg.org/ebooks/37536)
+- **Licence:** Public domain in the USA · Project Gutenberg #37536
+- **Coverage:** Both parts and all twenty-two chapters (22 reading parts); 121,791 words.
 
 ## Typefaces
 
