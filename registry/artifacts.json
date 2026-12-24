@@ -3359,6 +3359,31 @@
       }
     ]
   },
+  "silas-marner": {
+    "artifactSha256": "69d933ea649f66cad36dd03cea3ea8323b7bca655d331d89fe60774a6eeb44b6",
+    "files": [
+      {
+        "path": "data/silas-marner/all.json",
+        "bytes": 416266,
+        "sha256": "9ebeef3ab055854ef25f461a95a07182f14681a72b0811210729520e76e6c59c"
+      },
+      {
+        "path": "data/silas-marner/meta.json",
+        "bytes": 1837,
+        "sha256": "84f00568269ec7fdd376e3db163eee105c72a08cf20873d9366cf492f45aa9b0"
+      },
+      {
+        "path": "data/silas-marner/silas-marner.json",
+        "bytes": 414459,
+        "sha256": "c70e2b036e837459d010b6502943f3a4e436031bf404323d48c486d4a88fd2a6"
+      },
+      {
+        "path": "assets/covers/silas-marner.jpg",
+        "bytes": 28511,
+        "sha256": "1e5df6458fb948218b73e42fa74e3e2d864de5a3b1890e06bc310264bc88407a"
+      }
+    ]
+  },
   "smoke": {
     "artifactSha256": "2c3d5cc54aa798641d2c2b6cac06f2b935772ae05b3c5a9f3fff92be12e969f8",
     "files": [

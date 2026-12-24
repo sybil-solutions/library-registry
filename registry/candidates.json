@@ -1483,6 +1483,29 @@
         "A wide plain, where the broadening Floss",
         "In their death they were not divided"
       ]
+    },
+    {
+      "id": "silas-marner",
+      "pg": 550,
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "pages": 288,
+      "written": "1861",
+      "group": "classics",
+      "rank": 63,
+      "translator": "",
+      "profile": "registry-v44-custom",
+      "description": "George Eliot’s novel of Silas Marner, the weaver of Raveloe, his stolen gold and the child Eppie who transforms his solitary life, complete in both parts, all twenty-one chapters and the Conclusion.",
+      "reason": "George Eliot’s classic short novel absent beside Middlemarch and The Mill on the Floss on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        22,
+        "Part I · Chapter I",
+        "Part II · Chapter XVI",
+        "Part II · Conclusion",
+        "In the days when the spinning-wheels hummed",
+        "In their death they were not divided"
+      ]
     }
   ],
   "accepted": [],

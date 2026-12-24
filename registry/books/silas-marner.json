@@ -1,0 +1,37 @@
+{
+  "id": "silas-marner",
+  "book": "silas-marner",
+  "title": "Silas Marner",
+  "author": "George Eliot",
+  "translator": "",
+  "written": "1861",
+  "pages": 288,
+  "parts": 22,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 63,
+  "cover": "assets/covers/silas-marner.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/550",
+  "license": "Public domain in the USA · Project Gutenberg #550",
+  "description": "George Eliot’s novel of Silas Marner, the weaver of Raveloe, his stolen gold and the child Eppie who transforms his solitary life, complete in both parts, all twenty-one chapters and the Conclusion.",
+  "downloadUrl": "",
+  "sourceSha256": "8b024cf8e2ab36cf70f4b4a34b79c8912ef3f9508449d2b93fc718f9fd424a97",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #550. George Eliot’s English novel Silas Marner was first published in 1861 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "George Eliot’s novel of Silas Marner, the weaver of Raveloe, his stolen gold and the child Eppie who transforms his solitary life, complete in both parts, all twenty-one chapters and the Conclusion.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #550",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #550. George Eliot’s English novel Silas Marner was first published in 1861 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/550",
+  "artifactSha256": "69d933ea649f66cad36dd03cea3ea8323b7bca655d331d89fe60774a6eeb44b6",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/550",
+    "revision": "",
+    "sha256": "8b024cf8e2ab36cf70f4b4a34b79c8912ef3f9508449d2b93fc718f9fd424a97"
+  }
+}
