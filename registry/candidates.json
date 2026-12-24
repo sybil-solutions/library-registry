@@ -1437,6 +1437,30 @@
         "About thirty years ago Miss Maria Ward",
         "Fanny Price was at this time just ten years old"
       ]
+    },
+    {
+      "id": "middlemarch",
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "pages": 800,
+      "written": "1871",
+      "group": "classics",
+      "rank": 61,
+      "translator": "",
+      "pg": 145,
+      "profile": "registry-v42-custom",
+      "description": "George Eliot’s panoramic novel of provincial English life and interconnected destinies in Middlemarch, centred on Dorothea Brooke, Tertius Lydgate and Rosamond Vincy, complete with the Prelude, all eight books and eighty-six chapters, and the Finale.",
+      "reason": "Landmark public-domain English novel absent from the classics shelf beside George Eliot’s shorter works and the nineteenth-century novel collection.",
+      "status": "accepted",
+      "expect": [
+        88,
+        "Prelude",
+        "Book I — Miss Brooke · Chapter I",
+        "Book VIII — Sunset and Sunrise · Chapter LXXXVI",
+        "Finale",
+        "Who that cares much to know the history of man",
+        "rest in unvisited tombs"
+      ]
     }
   ],
   "accepted": [],

@@ -2359,6 +2359,31 @@
       }
     ]
   },
+  "middlemarch": {
+    "artifactSha256": "262506e90cc994e74793ee4454ebf33a6ee49cc5bb6071732b73264930475ec5",
+    "files": [
+      {
+        "path": "data/middlemarch/all.json",
+        "bytes": 1888948,
+        "sha256": "573c3b5dc1a60aee701d2e34a75a2c5e255f9dbcaa0cc7cd66dfb9ff85a80a1b"
+      },
+      {
+        "path": "data/middlemarch/meta.json",
+        "bytes": 5482,
+        "sha256": "460ede8261427a700b90e364356ebb6b07a43668f7cd83ac0193f17e938f55ea"
+      },
+      {
+        "path": "data/middlemarch/middlemarch.json",
+        "bytes": 1883497,
+        "sha256": "1eea1f86c9d8a0c2a87f46cf6e744cc4e96aea42da75739b163a6da4f4b971c6"
+      },
+      {
+        "path": "assets/covers/middlemarch.jpg",
+        "bytes": 27502,
+        "sha256": "3c56aed7989d9874a4995f0dfb100d089397d38b5d315f81c81e0209b35f57da"
+      }
+    ]
+  },
   "moby-dick": {
     "artifactSha256": "f54d5f3ba911e2cc45bcef17bafda7ebe19c24116d0acdd6a9ae94e1993f4fe2",
     "files": [

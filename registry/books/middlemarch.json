@@ -1,0 +1,37 @@
+{
+  "id": "middlemarch",
+  "book": "middlemarch",
+  "title": "Middlemarch",
+  "author": "George Eliot",
+  "translator": "",
+  "written": "1871",
+  "pages": 800,
+  "parts": 88,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 61,
+  "cover": "assets/covers/middlemarch.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/145",
+  "license": "Public domain in the USA · Project Gutenberg #145",
+  "description": "George Eliot’s panoramic novel of provincial English life and interconnected destinies in Middlemarch, centred on Dorothea Brooke, Tertius Lydgate and Rosamond Vincy, complete with the Prelude, all eight books and eighty-six chapters, and the Finale.",
+  "downloadUrl": "",
+  "sourceSha256": "1147a2687e4f27a08e44cee2a9b7f9f3dee33a05fc4ad5c26e51988ce61c2cf4",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #145. George Eliot’s English novel Middlemarch was published in 1871–1872 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "George Eliot’s panoramic novel of provincial English life and interconnected destinies in Middlemarch, centred on Dorothea Brooke, Tertius Lydgate and Rosamond Vincy, complete with the Prelude, all eight books and eighty-six chapters, and the Finale.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #145",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #145. George Eliot’s English novel Middlemarch was published in 1871–1872 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/145",
+  "artifactSha256": "262506e90cc994e74793ee4454ebf33a6ee49cc5bb6071732b73264930475ec5",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/145",
+    "revision": "",
+    "sha256": "1147a2687e4f27a08e44cee2a9b7f9f3dee33a05fc4ad5c26e51988ce61c2cf4"
+  }
+}
