@@ -1,35 +1,35 @@
 {
   "schemaVersion": 1,
-  "version": "registry-v49",
+  "version": "registry-v50",
   "repository": "sybil-solutions/library-registry",
   "assets": {
     "library-content.tar.gz": {
-      "bytes": 141872678,
-      "sha256": "920796e8d0b9200856d19d496b44a7785ecbc660210e3a8af197de4591fd171a"
+      "bytes": 143249221,
+      "sha256": "b8c86c11ef7272ca3a3020008033a18baae81016c39cc29673bb8f68cacd51e4"
     },
     "manifest.json": {
-      "bytes": 217222,
-      "sha256": "9424de4143d0efc8bc517f3e1999c3ecf7ddaa3cbc06f84357a46ed4a116e26d"
+      "bytes": 218413,
+      "sha256": "25d831aa854ebd4bc2770dfc53965b21afb802b13e8d0a0a4a91f43a2bef4345"
     },
     "library.json": {
-      "bytes": 909842,
-      "sha256": "b5ef5a345f7e91a9764a9c83d30449a292d523445528fdda98316b5ca9b7ce5e"
+      "bytes": 919032,
+      "sha256": "5b1377ad4c4ff838197f77b45ea1790278787c3ddb5f349da7bca1cff8910bb9"
     },
     "model-tail.js": {
-      "bytes": 302315,
-      "sha256": "a7af38addea93a01e37dc90c23d077d9e99eaedd7f75fa63ef6942a26e21d53f"
+      "bytes": 305989,
+      "sha256": "030fef9502012c68fddd6ed9e98dae752342ed1f801fb5ddb064a39d63a1a56b"
     },
     "catalog.json": {
       "bytes": 341,
       "sha256": "59cbd64df341ad1239e9ca40a053fb24218dfe1fe46d338762ddcfd09d541f1b"
     },
     "LICENSES.md": {
-      "bytes": 57015,
-      "sha256": "cf43d2c32a06819cf4eb016e104681adaea9b22f5043dfa61290c9147072716c"
+      "bytes": 57338,
+      "sha256": "eb3c1bf5b6cdd6d55f2971f50ad5e60eee525ea8dd5b349932d5c9421d812f00"
     },
     "SOURCE-STATUS.md": {
-      "bytes": 35631,
-      "sha256": "972d44525c71eebf153942ff88b2c992d81d7765f654f957148b17e0aa65b184"
+      "bytes": 35789,
+      "sha256": "514e5eff16c5f538dc944e4b849a6230597a3bf6f1a38af1be69fc7a19deb85a"
     }
   }
 }
