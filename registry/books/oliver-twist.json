@@ -1,0 +1,37 @@
+{
+  "id": "oliver-twist",
+  "book": "oliver-twist",
+  "title": "Oliver Twist",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1838",
+  "pages": 480,
+  "parts": 53,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 67,
+  "cover": "assets/covers/oliver-twist.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/730",
+  "license": "Public domain in the USA · Project Gutenberg #730",
+  "description": "Charles Dickens’s Oliver Twist; or, The Parish Boy’s Progress, following the orphan Oliver through the workhouse, London’s criminal underworld and the machinations of Fagin, Sikes and Monks, complete in all fifty-three chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "04821a2ef9f35f85c67c9a2afc6b779ecf388798afb037da92bcd5d0b3c36af6",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #730. Charles Dickens’s English novel Oliver Twist was first published in 1837–1838 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s Oliver Twist; or, The Parish Boy’s Progress, following the orphan Oliver through the workhouse, London’s criminal underworld and the machinations of Fagin, Sikes and Monks, complete in all fifty-three chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #730",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #730. Charles Dickens’s English novel Oliver Twist was first published in 1837–1838 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/730",
+  "artifactSha256": "2bca0501d70074e856d3753b2c1e154bb4a47e2c24324e256a10cbc59ec5d2b3",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/730",
+    "revision": "",
+    "sha256": "04821a2ef9f35f85c67c9a2afc6b779ecf388798afb037da92bcd5d0b3c36af6"
+  }
+}

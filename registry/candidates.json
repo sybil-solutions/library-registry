@@ -1576,6 +1576,28 @@
         "Whether I shall turn out to be the hero of my own life",
         "pointing upward"
       ]
+    },
+    {
+      "id": "oliver-twist",
+      "title": "Oliver Twist",
+      "author": "Charles Dickens",
+      "pages": 480,
+      "written": "1838",
+      "group": "classics",
+      "rank": 67,
+      "translator": "",
+      "pg": 730,
+      "profile": "registry-v48-custom",
+      "description": "Charles Dickens’s Oliver Twist; or, The Parish Boy’s Progress, following the orphan Oliver through the workhouse, London’s criminal underworld and the machinations of Fagin, Sikes and Monks, complete in all fifty-three chapters.",
+      "reason": "Charles Dickens’s early Gothic-inflected social novel absent beside Bleak House, David Copperfield, Great Expectations and A Christmas Carol.",
+      "status": "accepted",
+      "expect": [
+        53,
+        "Chapter I — Treats of the Place Where Oliver Twist Was Born and of the Circumstances Attending His Birth",
+        "Chapter LIII — And Last",
+        "Among other public buildings",
+        "she was weak and erring"
+      ]
     }
   ],
   "accepted": [],

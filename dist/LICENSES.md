@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **167 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **168 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1176,6 +1176,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #766](https://www.gutenberg.org/ebooks/766)
 - **Licence:** Public domain in the USA · Project Gutenberg #766
 - **Coverage:** Both prefaces and all sixty-four chapters (66 reading parts); 354,082 words.
+
+### Oliver Twist — Charles Dickens
+
+- **Edition/translation:** English original (1838)
+- **Source:** [Project Gutenberg #730](https://www.gutenberg.org/ebooks/730)
+- **Licence:** Public domain in the USA · Project Gutenberg #730
+- **Coverage:** All fifty-three chapters (53 reading parts); 156,339 words.
 
 ## Typefaces
 

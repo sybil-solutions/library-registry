@@ -2759,6 +2759,31 @@
       }
     ]
   },
+  "oliver-twist": {
+    "artifactSha256": "2bca0501d70074e856d3753b2c1e154bb4a47e2c24324e256a10cbc59ec5d2b3",
+    "files": [
+      {
+        "path": "data/oliver-twist/all.json",
+        "bytes": 970994,
+        "sha256": "d890933ea1b9f74f66c1f1251cf227edf6057336a619df1a95bde46387cee639"
+      },
+      {
+        "path": "data/oliver-twist/meta.json",
+        "bytes": 6824,
+        "sha256": "ef9edfdc17e5efcd54fa3adc198cbe76875882137d5d58037a4d860a3871c0cb"
+      },
+      {
+        "path": "data/oliver-twist/oliver-twist.json",
+        "bytes": 964200,
+        "sha256": "f2ead938b429f5b8305c5417e81ad151125fa190218796d6e3a18d869823e70f"
+      },
+      {
+        "path": "assets/covers/oliver-twist.jpg",
+        "bytes": 35139,
+        "sha256": "460517c78ae303193d52b1bb86c31792a054a3589408beb5411308f8dd0fe8be"
+      }
+    ]
+  },
   "on-beauty": {
     "artifactSha256": "a94e73c01f2d09ff4c54b318b32ecc9581a0cda5aff78a03d59a462c2b2cacf1",
     "files": [
