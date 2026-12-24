@@ -1552,6 +1552,30 @@
         "London. Michaelmas term lately over",
         "do without much beauty in me"
       ]
+    },
+    {
+      "id": "david-copperfield",
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "pages": 880,
+      "written": "1850",
+      "group": "classics",
+      "rank": 66,
+      "translator": "",
+      "pg": 766,
+      "profile": "registry-v47-custom",
+      "description": "Charles Dickens’s novel of David Copperfield’s life from childhood through authorship, friendship, love and loss in Victorian England, complete with both author prefaces and all sixty-four chapters.",
+      "reason": "Charles Dickens’s major autobiographical novel absent beside Bleak House, Great Expectations and A Christmas Carol on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        66,
+        "Preface to 1850 Edition",
+        "Preface to the Charles Dickens Edition",
+        "Chapter 1 — I Am Born",
+        "Chapter 64 — A Last Retrospect",
+        "Whether I shall turn out to be the hero of my own life",
+        "pointing upward"
+      ]
     }
   ],
   "accepted": [],

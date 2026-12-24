@@ -1,0 +1,37 @@
+{
+  "id": "david-copperfield",
+  "book": "david-copperfield",
+  "title": "David Copperfield",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1850",
+  "pages": 880,
+  "parts": 66,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 66,
+  "cover": "assets/covers/david-copperfield.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/766",
+  "license": "Public domain in the USA · Project Gutenberg #766",
+  "description": "Charles Dickens’s novel of David Copperfield’s life from childhood through authorship, friendship, love and loss in Victorian England, complete with both author prefaces and all sixty-four chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "8bd19275ea8bd5b9b6a60d4f50d3dc18f1f783f1ef1dfd12864a0f9533cde0a5",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #766. Charles Dickens’s English novel David Copperfield was published in 1849–1850 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s novel of David Copperfield’s life from childhood through authorship, friendship, love and loss in Victorian England, complete with both author prefaces and all sixty-four chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #766",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #766. Charles Dickens’s English novel David Copperfield was published in 1849–1850 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/766",
+  "artifactSha256": "51a8d04ee9c671bf8ee51c26d97bd563632661c8ca63d8061bc1bcd6411e5443",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/766",
+    "revision": "",
+    "sha256": "8bd19275ea8bd5b9b6a60d4f50d3dc18f1f783f1ef1dfd12864a0f9533cde0a5"
+  }
+}

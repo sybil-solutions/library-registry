@@ -879,6 +879,31 @@
       }
     ]
   },
+  "david-copperfield": {
+    "artifactSha256": "51a8d04ee9c671bf8ee51c26d97bd563632661c8ca63d8061bc1bcd6411e5443",
+    "files": [
+      {
+        "path": "data/david-copperfield/all.json",
+        "bytes": 2084424,
+        "sha256": "8129d3cd0eb5e784f4de74c998890077582a26e67624a58ca6bbc801e45628df"
+      },
+      {
+        "path": "data/david-copperfield/david-copperfield.json",
+        "bytes": 2080465,
+        "sha256": "2f14ecde5734af1163e15c4555d44d6638708af4bb36b1e5899a6fb942b21dd1"
+      },
+      {
+        "path": "data/david-copperfield/meta.json",
+        "bytes": 3990,
+        "sha256": "1063cf07c8bf669645fb598b43e67860c411591e95e1f2c0b7aad41ad8e171aa"
+      },
+      {
+        "path": "assets/covers/david-copperfield.jpg",
+        "bytes": 11521,
+        "sha256": "c22e05d316b6c6a496e3040ddf20e0ce60914cebe7529ecbe294332e8138bc43"
+      }
+    ]
+  },
   "dead-souls": {
     "artifactSha256": "9b077106bd6c8a27d58e9fa53e6a04c6a1ed07867b2058a72952f9b4a1e5d9f1",
     "files": [
