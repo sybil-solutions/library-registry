@@ -3834,6 +3834,31 @@
       }
     ]
   },
+  "the-cossacks": {
+    "artifactSha256": "064347e9ac9ca6d3aeebebd129312cf7b1540565132a67db7ca603f769e58fd9",
+    "files": [
+      {
+        "path": "data/the-cossacks/all.json",
+        "bytes": 379962,
+        "sha256": "3ea3f61cf0f69c51b443355480e3cb5673090318e8125b5000557598b26e7bac"
+      },
+      {
+        "path": "data/the-cossacks/meta.json",
+        "bytes": 1998,
+        "sha256": "2bc3e17a2fade24b186c908544e716d9240b1f468f93d8135cef5a5d0ee87e9b"
+      },
+      {
+        "path": "data/the-cossacks/the-cossacks.json",
+        "bytes": 377994,
+        "sha256": "34869e05efad9b513d8ad66b106d4315bb9fec4f3986b1818b74b21b1f48005d"
+      },
+      {
+        "path": "assets/covers/the-cossacks.jpg",
+        "bytes": 13943,
+        "sha256": "18cdd978604793338068cc5e22323e78849f229b53a06622cacf050f0deb042d"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [

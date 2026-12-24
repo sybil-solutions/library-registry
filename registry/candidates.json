@@ -1745,6 +1745,26 @@
         "The Cherry Orchard · Act Four",
         "DUNYASHA. It will soon be two."
       ]
+    },
+    {
+      "id": "the-cossacks",
+      "title": "The Cossacks",
+      "author": "Leo Tolstoy",
+      "pages": 320,
+      "written": "1852",
+      "group": "classics",
+      "rank": 75,
+      "translator": "Louise and Aylmer Maude",
+      "profile": "registry-v56-custom",
+      "description": "Leo Tolstoy’s Caucasus novel of the young Muscovite Olénin, who leaves city society for a Cossack village and is caught between the mountain girl Maryanka and the old hunter Daddy Eroshka, complete in all forty-two chapters.",
+      "reason": "Tolstoy’s Caucasus novel absent beside War and Peace, Anna Karenina and Resurrection on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        42,
+        "Chapter I",
+        "Chapter XLII",
+        "All is quiet in Moscow"
+      ]
     }
   ],
   "accepted": [],

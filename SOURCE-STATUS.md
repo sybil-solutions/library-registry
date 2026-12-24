@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **175 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **176 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -117,6 +117,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Time Machine** — H. G. Wells: Public domain in the USA · Project Gutenberg #35; [Project Gutenberg #35](https://www.gutenberg.org/ebooks/35).
 - **Too Dear!** — Leo Tolstoy: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators).
 - **Walden** — Henry David Thoreau: Public domain in the USA · CC0 edition contributions; [Public Domain Library](https://publicdomainlibrary.org/en/ebooks/walden).
+- **The Cossacks** — Leo Tolstoy, trans. Louise and Aylmer Maude: Public domain in the USA · Project Gutenberg #4761; [Project Gutenberg #4761](https://www.gutenberg.org/ebooks/4761).
 - **War and Peace** — Leo Tolstoy: Public domain in the USA · Project Gutenberg #2600; [Project Gutenberg #2600](https://www.gutenberg.org/ebooks/2600).
 - **The War of the Worlds** — H. G. Wells: Public domain in the USA · Project Gutenberg #36; [Project Gutenberg #36](https://www.gutenberg.org/ebooks/36).
 - **Where Love Is, God Is** — Leo Tolstoy: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators).

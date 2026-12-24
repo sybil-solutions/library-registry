@@ -1,0 +1,37 @@
+{
+  "id": "the-cossacks",
+  "book": "the-cossacks",
+  "title": "The Cossacks",
+  "author": "Leo Tolstoy",
+  "translator": "Louise and Aylmer Maude",
+  "written": "1852",
+  "pages": 320,
+  "parts": 42,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 75,
+  "cover": "assets/covers/the-cossacks.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/4761",
+  "license": "Public domain in the USA · Project Gutenberg #4761",
+  "description": "Leo Tolstoy’s Caucasus novel of the young Muscovite Olénin, who leaves city society for a Cossack village and is caught between the mountain girl Maryanka and the old hunter Daddy Eroshka, complete in all forty-two chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "e2c8444a7520f18291c1f2f28d05a09627e74b321d63e61e2a07462d05c4f7e4",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #4761. Tolstoy (d. 1910) and his translators Louise Maude (d. 1939) and Aylmer Maude (d. 1925) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Leo Tolstoy’s Caucasus novel of the young Muscovite Olénin, who leaves city society for a Cossack village and is caught between the mountain girl Maryanka and the old hunter Daddy Eroshka, complete in all forty-two chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #4761",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #4761. Tolstoy (d. 1910) and his translators Louise Maude (d. 1939) and Aylmer Maude (d. 1925) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/4761",
+  "artifactSha256": "064347e9ac9ca6d3aeebebd129312cf7b1540565132a67db7ca603f769e58fd9",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/4761",
+    "revision": "",
+    "sha256": "e2c8444a7520f18291c1f2f28d05a09627e74b321d63e61e2a07462d05c4f7e4"
+  }
+}
