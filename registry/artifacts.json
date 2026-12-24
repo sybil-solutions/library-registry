@@ -1629,6 +1629,31 @@
       }
     ]
   },
+  "great-astronomers": {
+    "artifactSha256": "05d6fa8675009417cb00ee2be2d1e29ce4789725ba775c007edd33334247a7db",
+    "files": [
+      {
+        "path": "data/great-astronomers/all.json",
+        "bytes": 543518,
+        "sha256": "91441a3bb8a9f1007fb63b3ed996c17a6a0c069958cf7f8572f4c8fbe95bc260"
+      },
+      {
+        "path": "data/great-astronomers/great-astronomers.json",
+        "bytes": 541911,
+        "sha256": "babb443b8d9ce1da6ada04863212fe2c2b650a67fd41afcc7f4895c4bc1783ed"
+      },
+      {
+        "path": "data/great-astronomers/meta.json",
+        "bytes": 1637,
+        "sha256": "523a79068eccb098c323f5340bca07019f1fd9985a1a5f41304d0331ebf8f08d"
+      },
+      {
+        "path": "assets/covers/great-astronomers.jpg",
+        "bytes": 13776,
+        "sha256": "bc943ccbb5f8ac3f3d8e78a6d8876283f0561ffb7869d3a71636cb45a0fc04b9"
+      }
+    ]
+  },
   "great-expectations": {
     "artifactSha256": "20840353d5d2afbf6e48a2e0b868a431a92dd5016a09fec10ca4967731b16dff",
     "files": [

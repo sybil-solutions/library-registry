@@ -1,0 +1,37 @@
+{
+  "id": "great-astronomers",
+  "book": "great-astronomers",
+  "title": "Great Astronomers",
+  "author": "Robert S. Ball",
+  "translator": "",
+  "written": "1895",
+  "pages": 320,
+  "parts": 20,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 72,
+  "cover": "assets/covers/great-astronomers.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2298",
+  "license": "Public domain in the USA · Project Gutenberg #2298",
+  "description": "Sir Robert Stawell Ball’s 1895 popular history of astronomy, with a full chapter on Copernicus and further chapters on Ptolemy, Tycho Brahe, Galileo, Kepler, Newton, Halley, the Herschels, Laplace, Le Verrier and Adams.",
+  "downloadUrl": "",
+  "sourceSha256": "377793d2fc7c2997651282e1f071a8c77607bdef9e24d46c3fd125b5a87779f5",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2298. Robert S. Ball’s English book Great Astronomers was published in 1895 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Sir Robert Stawell Ball’s 1895 popular history of astronomy, with a full chapter on Copernicus and further chapters on Ptolemy, Tycho Brahe, Galileo, Kepler, Newton, Halley, the Herschels, Laplace, Le Verrier and Adams.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2298",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2298. Robert S. Ball’s English book Great Astronomers was published in 1895 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2298",
+  "artifactSha256": "05d6fa8675009417cb00ee2be2d1e29ce4789725ba775c007edd33334247a7db",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2298",
+    "revision": "",
+    "sha256": "377793d2fc7c2997651282e1f071a8c77607bdef9e24d46c3fd125b5a87779f5"
+  }
+}

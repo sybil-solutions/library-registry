@@ -1682,6 +1682,27 @@
         "XXXVI · Robert Koch (1843-1910)",
         "I can well believe, most holy father"
       ]
+    },
+    {
+      "id": "great-astronomers",
+      "title": "Great Astronomers",
+      "author": "Robert S. Ball",
+      "pages": 320,
+      "written": "1895",
+      "group": "classics",
+      "rank": 72,
+      "translator": "",
+      "profile": "registry-v53-custom",
+      "description": "Sir Robert Stawell Ball’s 1895 popular history of astronomy, with a full chapter on Copernicus and further chapters on Ptolemy, Tycho Brahe, Galileo, Kepler, Newton, Halley, the Herschels, Laplace, Le Verrier and Adams.",
+      "reason": "Public-domain English Copernicus chapter adjacent to the existing Copernicus studies and the Knickerbocker anthology.",
+      "status": "accepted",
+      "expect": [
+        20,
+        "Preface",
+        "Copernicus",
+        "Adams",
+        "The quaint town of Thorn"
+      ]
     }
   ],
   "accepted": [],
