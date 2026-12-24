@@ -684,6 +684,31 @@
       }
     ]
   },
+  "classics-of-modern-science": {
+    "artifactSha256": "be9b5af71c641cec45f8c427e79471b7883e13aa4abf82ee77aa72b4e1b039cb",
+    "files": [
+      {
+        "path": "data/classics-of-modern-science/all.json",
+        "bytes": 909311,
+        "sha256": "e2a1f2a511e020038aa13935d7ba0ab3fe0df832a84e9753e576d2d3c0bb5982"
+      },
+      {
+        "path": "data/classics-of-modern-science/classics-of-modern-science.json",
+        "bytes": 906245,
+        "sha256": "460f132adcf9f9b9dd96c78b2efc29f973001e1d1341f11fe836375883fd13be"
+      },
+      {
+        "path": "data/classics-of-modern-science/meta.json",
+        "bytes": 3096,
+        "sha256": "170acba3773c16844a4496c9579dd9e1fdc777932bb1899f57fed962be2993b1"
+      },
+      {
+        "path": "assets/covers/classics-of-modern-science.jpg",
+        "bytes": 8457,
+        "sha256": "168c0c28a052e3e1209c772e8432e8658557c26707734e3e4581be2aaeddba43"
+      }
+    ]
+  },
   "cloud-unknowing": {
     "artifactSha256": "a6099a6a3a213ce8968b550de7c0bb3a9dc3538000fa6a05ff8f48508eccac93",
     "files": [

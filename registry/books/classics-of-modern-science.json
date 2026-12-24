@@ -1,0 +1,37 @@
+{
+  "id": "classics-of-modern-science",
+  "book": "classics-of-modern-science",
+  "title": "Classics of Modern Science (Copernicus to Pasteur)",
+  "author": "William S. Knickerbocker",
+  "translator": "",
+  "written": "1927",
+  "pages": 400,
+  "parts": 37,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 71,
+  "cover": "assets/covers/classics-of-modern-science.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/77076",
+  "license": "Public domain in the USA · Project Gutenberg #77076",
+  "description": "William S. Knickerbocker’s 1927 anthology of founding scientific writings from Copernicus to Pasteur, including an English translation of Copernicus’s own dedicatory letter and Book I argument for a moving earth, alongside Kepler, Galileo, Harvey, Newton, Darwin and others.",
+  "downloadUrl": "",
+  "sourceSha256": "1cce70d042948b21619854562dca56479c1bfdf350a6196447f768f5caef8abc",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #77076. Knickerbocker’s anthology was published in New York in 1927 and is in the United States public domain, as are the 1927 English translations it contains; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "William S. Knickerbocker’s 1927 anthology of founding scientific writings from Copernicus to Pasteur, including an English translation of Copernicus’s own dedicatory letter and Book I argument for a moving earth, alongside Kepler, Galileo, Harvey, Newton, Darwin and others.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #77076",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #77076. Knickerbocker’s anthology was published in New York in 1927 and is in the United States public domain, as are the 1927 English translations it contains; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/77076",
+  "artifactSha256": "be9b5af71c641cec45f8c427e79471b7883e13aa4abf82ee77aa72b4e1b039cb",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/77076",
+    "revision": "",
+    "sha256": "1cce70d042948b21619854562dca56479c1bfdf350a6196447f768f5caef8abc"
+  }
+}

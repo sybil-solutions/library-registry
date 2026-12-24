@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **171 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **172 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1204,6 +1204,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #599](https://www.gutenberg.org/ebooks/599)
 - **Licence:** Public domain in the USA · Project Gutenberg #599
 - **Coverage:** All sixty-seven chapters (67 reading parts); 300,783 words.
+
+### Classics of Modern Science (Copernicus to Pasteur) — William S. Knickerbocker
+
+- **Edition/translation:** English original anthology (New York, 1927), including 1927 English translations of Copernicus, Kepler and Galileo
+- **Source:** [Project Gutenberg #77076](https://www.gutenberg.org/ebooks/77076)
+- **Licence:** Public domain in the USA · Project Gutenberg #77076
+- **Coverage:** Preface and all thirty-six selections from Copernicus to Koch (37 reading parts); 150,380 words.
 
 ## Typefaces
 

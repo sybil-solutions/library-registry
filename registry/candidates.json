@@ -1661,6 +1661,27 @@
         "While the present century was in its teens",
         "for our play is played out"
       ]
+    },
+    {
+      "id": "classics-of-modern-science",
+      "title": "Classics of Modern Science (Copernicus to Pasteur)",
+      "author": "William S. Knickerbocker",
+      "pages": 400,
+      "written": "1927",
+      "group": "classics",
+      "rank": 71,
+      "translator": "",
+      "profile": "registry-v52-custom",
+      "description": "William S. Knickerbocker’s 1927 anthology of founding scientific writings from Copernicus to Pasteur, including an English translation of Copernicus’s own dedicatory letter and Book I argument for a moving earth, alongside Kepler, Galileo, Harvey, Newton, Darwin and others.",
+      "reason": "Contains Copernicus’s own words in a public-domain 1927 English translation, which the still-protected Wallis (1939) and Rosen (1978) translations cannot supply; sits beside the existing Copernicus studies.",
+      "status": "accepted",
+      "expect": [
+        37,
+        "Preface",
+        "II · Nicolaus Copernicus (1473-1543)",
+        "XXXVI · Robert Koch (1843-1910)",
+        "I can well believe, most holy father"
+      ]
     }
   ],
   "accepted": [],
