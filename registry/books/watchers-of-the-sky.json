@@ -1,0 +1,37 @@
+{
+  "id": "watchers-of-the-sky",
+  "book": "watchers-of-the-sky",
+  "title": "Watchers of the Sky",
+  "author": "Alfred Noyes",
+  "translator": "",
+  "written": "1922",
+  "pages": 280,
+  "parts": 29,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 73,
+  "cover": "assets/covers/watchers-of-the-sky.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/6574",
+  "license": "Public domain in the USA · Project Gutenberg #6574",
+  "description": "Alfred Noyes’s 1922 poem sequence The Torch-Bearers, Volume I, tracing the astronomers from Copernicus through Tycho Brahe, Kepler, Galileo, Newton and the Herschels, with a prologue and epilogue set in a modern observatory.",
+  "downloadUrl": "",
+  "sourceSha256": "e30bb8ef28d15509f8441fd96108207301e0742124c3f1811335787e8751596f",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #6574. Alfred Noyes’s English poem Watchers of the Sky was published in 1922 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Alfred Noyes’s 1922 poem sequence The Torch-Bearers, Volume I, tracing the astronomers from Copernicus through Tycho Brahe, Kepler, Galileo, Newton and the Herschels, with a prologue and epilogue set in a modern observatory.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #6574",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #6574. Alfred Noyes’s English poem Watchers of the Sky was published in 1922 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/6574",
+  "artifactSha256": "672460d614b047067a746536bf1902b01465e5b36252da514bfb6e91564f25c9",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6574",
+    "revision": "",
+    "sha256": "e30bb8ef28d15509f8441fd96108207301e0742124c3f1811335787e8751596f"
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **173 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **174 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1218,6 +1218,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #2298](https://www.gutenberg.org/ebooks/2298)
 - **Licence:** Public domain in the USA · Project Gutenberg #2298
 - **Coverage:** Preface, introduction and eighteen astronomer chapters including Copernicus (20 reading parts); 90,621 words.
+
+### Watchers of the Sky — Alfred Noyes
+
+- **Edition/translation:** English original verse (1922), The Torch-Bearers, Volume I
+- **Source:** [Project Gutenberg #6574](https://www.gutenberg.org/ebooks/6574)
+- **Licence:** Public domain in the USA · Project Gutenberg #6574
+- **Coverage:** Prefatory note, prologue, seven books (Copernicus to Sir John Herschel) and epilogue (29 reading parts); 31,935 words.
 
 ## Typefaces
 

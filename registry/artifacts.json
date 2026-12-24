@@ -4334,6 +4334,31 @@
       }
     ]
   },
+  "watchers-of-the-sky": {
+    "artifactSha256": "672460d614b047067a746536bf1902b01465e5b36252da514bfb6e91564f25c9",
+    "files": [
+      {
+        "path": "data/watchers-of-the-sky/all.json",
+        "bytes": 228073,
+        "sha256": "601ebd63d8a39dfc847a95ecf21adbde162193c132cc05c6c1c8c978a903d929"
+      },
+      {
+        "path": "data/watchers-of-the-sky/meta.json",
+        "bytes": 2224,
+        "sha256": "180cbd746cc5e49df36abd532208207d36fb99a011baa2058db0ecb8531b7ba8"
+      },
+      {
+        "path": "data/watchers-of-the-sky/watchers-of-the-sky.json",
+        "bytes": 225879,
+        "sha256": "20cd9708f027015830fba64bd29531965873f490c113e0d23c1ccd7efbe1e5c0"
+      },
+      {
+        "path": "assets/covers/watchers-of-the-sky.jpg",
+        "bytes": 13093,
+        "sha256": "c4466f0f95e3a1aaf70a048fd4967b5828b04f1b0892cd3e365b8260dd79b46c"
+      }
+    ]
+  },
   "when-demons-surface-preview": {
     "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
     "files": [

@@ -1703,6 +1703,27 @@
         "Adams",
         "The quaint town of Thorn"
       ]
+    },
+    {
+      "id": "watchers-of-the-sky",
+      "title": "Watchers of the Sky",
+      "author": "Alfred Noyes",
+      "pages": 280,
+      "written": "1922",
+      "group": "classics",
+      "rank": 73,
+      "translator": "",
+      "profile": "registry-v54-custom",
+      "description": "Alfred Noyes’s 1922 poem sequence The Torch-Bearers, Volume I, tracing the astronomers from Copernicus through Tycho Brahe, Kepler, Galileo, Newton and the Herschels, with a prologue and epilogue set in a modern observatory.",
+      "reason": "Public-domain English Copernicus book in verse, adjacent to the existing Copernicus studies, the Knickerbocker anthology and Ball’s Great Astronomers.",
+      "status": "accepted",
+      "expect": [
+        29,
+        "Prefatory Note",
+        "Book I — Copernicus",
+        "Epilogue",
+        "The neighbours gossiped idly at the door"
+      ]
     }
   ],
   "accepted": [],
