@@ -3960,22 +3960,22 @@
     ]
   },
   "the-monk": {
-    "artifactSha256": "f5771a27be2dab1d48e48f74d32186afffe89a50e80562866d93d959c70cfde7",
+    "artifactSha256": "e6debdcc3ae3d59086bc2c387bd8930b6e47159a333ac25958afbd5b3e253229",
     "files": [
       {
         "path": "data/the-monk/all.json",
-        "bytes": 830900,
-        "sha256": "e5649868e76b93643a4b35ddc67c53112099a1ece9fadbfec440e47a942c6f5b"
+        "bytes": 830641,
+        "sha256": "24ab2292245009b9f982601872691543763f4883b7b178fb4b16af8e6acbac8e"
       },
       {
         "path": "data/the-monk/meta.json",
-        "bytes": 1439,
-        "sha256": "021fc9f724bd3d8d5daf8279d228f7d231bb7eaa36484dbaa2a38813d49d8589"
+        "bytes": 1171,
+        "sha256": "7b5bc42538c04183aa51aa82da2a33f9eadaf7d1ca3e902a4ccaa952634490d8"
       },
       {
         "path": "data/the-monk/the-monk.json",
-        "bytes": 829491,
-        "sha256": "da3dc7f68b32260cd1188698a567e0b7e70e6a1c6634d959302f41a5da203623"
+        "bytes": 829500,
+        "sha256": "7b68ac05b1665434433baa1ac03ba8934cb5b58418259befe6bf3060daefb35b"
       },
       {
         "path": "assets/covers/the-monk.jpg",
