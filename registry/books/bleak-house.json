@@ -1,0 +1,37 @@
+{
+  "id": "bleak-house",
+  "book": "bleak-house",
+  "title": "Bleak House",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1853",
+  "pages": 880,
+  "parts": 68,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 65,
+  "cover": "assets/covers/bleak-house.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1023",
+  "license": "Public domain in the USA · Project Gutenberg #1023",
+  "description": "Charles Dickens’s novel of Jarndyce and Jarndyce, Esther Summerson, Lady Dedlock, Inspector Bucket and the fog-bound world of Chancery and Bleak House, complete with the author’s preface and all sixty-seven chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "1e30dbb54369d73a5b72b55b26aacb020b574a6d565c91528edb8b445dbbb647",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1023. Charles Dickens’s English novel Bleak House was first published in 1852–1853 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s novel of Jarndyce and Jarndyce, Esther Summerson, Lady Dedlock, Inspector Bucket and the fog-bound world of Chancery and Bleak House, complete with the author’s preface and all sixty-seven chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1023",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1023. Charles Dickens’s English novel Bleak House was first published in 1852–1853 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1023",
+  "artifactSha256": "ca275f923861cfcb7e3b0d19c38cd15c48e7d0f9dc3c235f868d9314e7597612",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1023",
+    "revision": "",
+    "sha256": "1e30dbb54369d73a5b72b55b26aacb020b574a6d565c91528edb8b445dbbb647"
+  }
+}

@@ -299,6 +299,31 @@
       }
     ]
   },
+  "bleak-house": {
+    "artifactSha256": "ca275f923861cfcb7e3b0d19c38cd15c48e7d0f9dc3c235f868d9314e7597612",
+    "files": [
+      {
+        "path": "data/bleak-house/all.json",
+        "bytes": 2093528,
+        "sha256": "78546fe072f3de5ca1c28834985a8cf9231d7aa727e759033a065726419aa73d"
+      },
+      {
+        "path": "data/bleak-house/bleak-house.json",
+        "bytes": 2089794,
+        "sha256": "7d9c5303ef636d7e75d2093bdc4f9b8a45c7df03462da47c1d23409518ab6899"
+      },
+      {
+        "path": "data/bleak-house/meta.json",
+        "bytes": 3765,
+        "sha256": "9c672e28c15e029993a95a806103f1685d3cd2f1c31c5e4a234c8980da3217ee"
+      },
+      {
+        "path": "assets/covers/bleak-house.jpg",
+        "bytes": 15313,
+        "sha256": "ab4ec17cb5ec54fa606814467e53a2dcdcd70f2487ce8b7369f9fc66a94e7d1b"
+      }
+    ]
+  },
   "bobok": {
     "artifactSha256": "f01eea661115311a348a149a6827c734c9ccd62b7586f8511f00eb1064a73bc2",
     "files": [

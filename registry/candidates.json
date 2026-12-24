@@ -1529,6 +1529,29 @@
         "With a single drop of ink for a mirror",
         "it has been a hard day for thee"
       ]
+    },
+    {
+      "id": "bleak-house",
+      "title": "Bleak House",
+      "author": "Charles Dickens",
+      "pages": 880,
+      "written": "1853",
+      "group": "classics",
+      "rank": 65,
+      "translator": "",
+      "pg": 1023,
+      "profile": "registry-v46-custom",
+      "description": "Charles Dickens’s novel of Jarndyce and Jarndyce, Esther Summerson, Lady Dedlock, Inspector Bucket and the fog-bound world of Chancery and Bleak House, complete with the author’s preface and all sixty-seven chapters.",
+      "reason": "Charless Dickens’s major Gothic-inflected novel absent beside Great Expectations and A Christmas Carol on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        68,
+        "Preface",
+        "Chapter I — In Chancery",
+        "Chapter LXVII — The Close of Esther’s Narrative",
+        "London. Michaelmas term lately over",
+        "do without much beauty in me"
+      ]
     }
   ],
   "accepted": [],

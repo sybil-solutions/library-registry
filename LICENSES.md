@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **165 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **166 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1162,6 +1162,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #507](https://www.gutenberg.org/ebooks/507)
 - **Licence:** Public domain in the USA · Project Gutenberg #507
 - **Coverage:** All six books, fifty-five chapters and the Epilogue (56 reading parts); 213,427 words.
+
+### Bleak House — Charles Dickens
+
+- **Edition/translation:** English original (1852–1853), with the author’s preface
+- **Source:** [Project Gutenberg #1023](https://www.gutenberg.org/ebooks/1023)
+- **Licence:** Public domain in the USA · Project Gutenberg #1023
+- **Coverage:** Preface and all sixty-seven chapters (68 reading parts); 352,915 words.
 
 ## Typefaces
 
