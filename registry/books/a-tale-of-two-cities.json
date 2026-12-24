@@ -1,0 +1,37 @@
+{
+  "id": "a-tale-of-two-cities",
+  "book": "a-tale-of-two-cities",
+  "title": "A Tale of Two Cities",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1859",
+  "pages": 480,
+  "parts": 45,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 68,
+  "cover": "assets/covers/a-tale-of-two-cities.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/98",
+  "license": "Public domain in the USA · Project Gutenberg #98",
+  "description": "Charles Dickens’s novel of London and Paris during the French Revolution, following Charles Darnay, Sydney Carton, Lucie Manette and Madame Defarge through sacrifice and terror, complete in all three books and forty-five chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "528bf6810d2d0eed6df26dcfe4b30d419202143fc0e37366b59c89bb3441584c",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #98. Charles Dickens’s English novel A Tale of Two Cities was published in 1859 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s novel of London and Paris during the French Revolution, following Charles Darnay, Sydney Carton, Lucie Manette and Madame Defarge through sacrifice and terror, complete in all three books and forty-five chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #98",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #98. Charles Dickens’s English novel A Tale of Two Cities was published in 1859 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/98",
+  "artifactSha256": "3d5013a8d0080fa1fa0e30a5743eab27118994edd5b864d001fc45967c0e10ff",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/98",
+    "revision": "",
+    "sha256": "528bf6810d2d0eed6df26dcfe4b30d419202143fc0e37366b59c89bb3441584c"
+  }
+}

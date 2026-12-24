@@ -1598,6 +1598,27 @@
         "Among other public buildings",
         "she was weak and erring"
       ]
+    },
+    {
+      "id": "a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "pages": 480,
+      "written": "1859",
+      "group": "classics",
+      "rank": 68,
+      "translator": "",
+      "profile": "registry-v49-custom",
+      "description": "Charles Dickens’s novel of London and Paris during the French Revolution, following Charles Darnay, Sydney Carton, Lucie Manette and Madame Defarge through sacrifice and terror, complete in all three books and forty-five chapters.",
+      "reason": "Charles Dickens’s major historical novel absent beside Bleak House, David Copperfield, Oliver Twist and Great Expectations on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        45,
+        "Book the First — Recalled to Life · Chapter I — The Period",
+        "Book the Third — The Track of a Storm · Chapter XV — The Footsteps Die Out for Ever",
+        "It was the best of times",
+        "it is a far, far better rest that I go to"
+      ]
     }
   ],
   "accepted": [],

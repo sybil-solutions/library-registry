@@ -74,6 +74,31 @@
       }
     ]
   },
+  "a-tale-of-two-cities": {
+    "artifactSha256": "3d5013a8d0080fa1fa0e30a5743eab27118994edd5b864d001fc45967c0e10ff",
+    "files": [
+      {
+        "path": "data/a-tale-of-two-cities/a-tale-of-two-cities.json",
+        "bytes": 817961,
+        "sha256": "0f90762148d62501fcc997ce65a58c17ab036b05ad46341b0230b4f10b6b3f63"
+      },
+      {
+        "path": "data/a-tale-of-two-cities/all.json",
+        "bytes": 822720,
+        "sha256": "1fde04bd70b4052b55ef8bdb1b79ded196ff8ac198dea71a59d030a564a422db"
+      },
+      {
+        "path": "data/a-tale-of-two-cities/meta.json",
+        "bytes": 4789,
+        "sha256": "4a8c7e15e690075ee46c8efffccc9e06186797473153d5550b0853502d9f17c1"
+      },
+      {
+        "path": "assets/covers/a-tale-of-two-cities.jpg",
+        "bytes": 15323,
+        "sha256": "21bd9416d9cb96567f71c6c27a6b01030701918646f382d6aac5dd72eea231e3"
+      }
+    ]
+  },
   "adam-bede": {
     "artifactSha256": "8aab297a3362ee7afe1a3767db7bf849bc2fda65602d21a250793d3390886242",
     "files": [

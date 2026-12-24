@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **168 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **169 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -152,6 +152,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **On the Eve** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #6902; [Project Gutenberg #6902](https://www.gutenberg.org/ebooks/6902).
 - **Agnes Grey** — Anne Brontë: Public domain in the USA · Project Gutenberg #767; [Project Gutenberg #767](https://www.gutenberg.org/ebooks/767).
 - **The Tenant of Wildfell Hall** — Anne Brontë: Public domain in the USA · Project Gutenberg #969; [Project Gutenberg #969](https://www.gutenberg.org/ebooks/969).
+- **A Tale of Two Cities** — Charles Dickens: Public domain in the USA · Project Gutenberg #98; [Project Gutenberg #98](https://www.gutenberg.org/ebooks/98).
 - **Oliver Twist** — Charles Dickens: Public domain in the USA · Project Gutenberg #730; [Project Gutenberg #730](https://www.gutenberg.org/ebooks/730).
 - **David Copperfield** — Charles Dickens: Public domain in the USA · Project Gutenberg #766; [Project Gutenberg #766](https://www.gutenberg.org/ebooks/766).
 - **Bleak House** — Charles Dickens: Public domain in the USA · Project Gutenberg #1023; [Project Gutenberg #1023](https://www.gutenberg.org/ebooks/1023).
