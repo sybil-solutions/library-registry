@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **169 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **170 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -159,6 +159,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Adam Bede** — George Eliot: Public domain in the USA · Project Gutenberg #507; [Project Gutenberg #507](https://www.gutenberg.org/ebooks/507).
 - **Silas Marner** — George Eliot: Public domain in the USA · Project Gutenberg #550; [Project Gutenberg #550](https://www.gutenberg.org/ebooks/550).
 - **The Mill on the Floss** — George Eliot: Public domain in the USA · Project Gutenberg #6688; [Project Gutenberg #6688](https://www.gutenberg.org/ebooks/6688).
+- **Daniel Deronda** — George Eliot: Public domain in the USA · Project Gutenberg #7469; [Project Gutenberg #7469](https://www.gutenberg.org/ebooks/7469).
 - **Middlemarch** — George Eliot: Public domain in the USA · Project Gutenberg #145; [Project Gutenberg #145](https://www.gutenberg.org/ebooks/145).
 - **Mansfield Park** — Jane Austen: Public domain in the USA · Project Gutenberg #141; [Project Gutenberg #141](https://www.gutenberg.org/ebooks/141).
 - **Sense and Sensibility** — Jane Austen: Public domain in the USA · Project Gutenberg #161; [Project Gutenberg #161](https://www.gutenberg.org/ebooks/161).

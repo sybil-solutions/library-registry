@@ -1,0 +1,37 @@
+{
+  "id": "daniel-deronda",
+  "book": "daniel-deronda",
+  "title": "Daniel Deronda",
+  "author": "George Eliot",
+  "translator": "",
+  "written": "1876",
+  "pages": 768,
+  "parts": 70,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 69,
+  "cover": "assets/covers/daniel-deronda.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/7469",
+  "license": "Public domain in the USA · Project Gutenberg #7469",
+  "description": "George Eliot’s final novel, interweaving Gwendolen Harleth’s marriage and reckoning with Daniel Deronda’s discovery of his origins and commitment to Mordecai and Mirah, complete in all eight books and seventy chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "e7bb142cf0e9f88c720d190714ad5a1368ddabf60269f07cb4bfe35306249e47",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #7469. George Eliot’s English novel Daniel Deronda was published in 1876 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "George Eliot’s final novel, interweaving Gwendolen Harleth’s marriage and reckoning with Daniel Deronda’s discovery of his origins and commitment to Mordecai and Mirah, complete in all eight books and seventy chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #7469",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #7469. George Eliot’s English novel Daniel Deronda was published in 1876 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/7469",
+  "artifactSha256": "5c2d41a192ef5ab1adc3cd6bf289dca5b6dd900b2ed57dd90527f1cd8434ed16",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7469",
+    "revision": "",
+    "sha256": "e7bb142cf0e9f88c720d190714ad5a1368ddabf60269f07cb4bfe35306249e47"
+  }
+}

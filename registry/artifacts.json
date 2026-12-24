@@ -879,6 +879,31 @@
       }
     ]
   },
+  "daniel-deronda": {
+    "artifactSha256": "5c2d41a192ef5ab1adc3cd6bf289dca5b6dd900b2ed57dd90527f1cd8434ed16",
+    "files": [
+      {
+        "path": "data/daniel-deronda/all.json",
+        "bytes": 1837905,
+        "sha256": "8f97fddf5e15d49f56a573eca64f090c84503a98d60c694ea4926bd35e92fd54"
+      },
+      {
+        "path": "data/daniel-deronda/daniel-deronda.json",
+        "bytes": 1833277,
+        "sha256": "2888b7450065030cd5b0e67cb8a14a5cb218889c4a40b1c16969f57fc3deaa85"
+      },
+      {
+        "path": "data/daniel-deronda/meta.json",
+        "bytes": 4659,
+        "sha256": "56ba3c23147409ae9fffe7d2b55852fa27762ce8d6a8e4dfe040823a1777761d"
+      },
+      {
+        "path": "assets/covers/daniel-deronda.jpg",
+        "bytes": 15970,
+        "sha256": "5dab9c490c25f2672664df40fca5ae2496638304dca1e4e82342449745896062"
+      }
+    ]
+  },
   "dark-night-soul": {
     "artifactSha256": "c66892c04e49612c26d1b15849a20448c36d6904de8855c5c6902578e7eb0e8e",
     "files": [

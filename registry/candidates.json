@@ -1619,6 +1619,27 @@
         "It was the best of times",
         "it is a far, far better rest that I go to"
       ]
+    },
+    {
+      "id": "daniel-deronda",
+      "title": "Daniel Deronda",
+      "author": "George Eliot",
+      "pages": 768,
+      "written": "1876",
+      "group": "classics",
+      "rank": 69,
+      "translator": "",
+      "profile": "registry-v50-custom",
+      "description": "George Eliot’s final novel, interweaving Gwendolen Harleth’s marriage and reckoning with Daniel Deronda’s discovery of his origins and commitment to Mordecai and Mirah, complete in all eight books and seventy chapters.",
+      "reason": "George Eliot’s final novel absent alongside Middlemarch, The Mill on the Floss, Silas Marner and Adam Bede on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        70,
+        "Book I — The Spoiled Child · Chapter I",
+        "Book VIII — Fruit and Seed · Chapter LXX",
+        "Men can do nothing without the make-believe of a beginning",
+        "And what may quiet us in a death so noble"
+      ]
     }
   ],
   "accepted": [],
