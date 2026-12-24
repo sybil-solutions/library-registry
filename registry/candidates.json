@@ -1828,6 +1828,27 @@
         "Vathek",
         "Notes"
       ]
+    },
+    {
+      "id": "the-house-of-the-seven-gables",
+      "title": "The House of the Seven Gables",
+      "author": "Nathaniel Hawthorne",
+      "pages": 320,
+      "written": "1851",
+      "group": "dark",
+      "rank": 50,
+      "translator": "",
+      "profile": "registry-v62-custom",
+      "description": "Nathaniel Hawthorne’s 1851 New England Gothic romance of the Pyncheon family, whose ancestral house is cursed by the wronged Matthew Maule, complete with George Parsons Lathrop’s introductory note, Hawthorne’s preface and all twenty-one chapters.",
+      "reason": "New England Gothic romance absent beside The Castle of Otranto, The Monk, Uncle Silas and Vathek on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        23,
+        "Introductory Note",
+        "Preface",
+        "Chapter I — The Old Pyncheon Family",
+        "Chapter XXI — The Departure"
+      ]
     }
   ],
   "accepted": [],

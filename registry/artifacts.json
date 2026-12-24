@@ -3884,6 +3884,31 @@
       }
     ]
   },
+  "the-house-of-the-seven-gables": {
+    "artifactSha256": "05d06faec59974498ed43205a38033dbc192fd8eefd5055b563dc574412c4e9d",
+    "files": [
+      {
+        "path": "data/the-house-of-the-seven-gables/all.json",
+        "bytes": 634159,
+        "sha256": "d2780106418ca1711a6ff94fcadd183c0e468b04804f49ea05850dc675f5d77d"
+      },
+      {
+        "path": "data/the-house-of-the-seven-gables/meta.json",
+        "bytes": 2360,
+        "sha256": "6365f934384175933eb27eb6a0bf59212225d4051e58d90a2429b32abf6ae745"
+      },
+      {
+        "path": "data/the-house-of-the-seven-gables/the-house-of-the-seven-gables.json",
+        "bytes": 631829,
+        "sha256": "9b0ff82e6f440c20a573ffc72ee47ac032def3ea65e80c8d7052e745b23bd774"
+      },
+      {
+        "path": "assets/covers/the-house-of-the-seven-gables.jpg",
+        "bytes": 13037,
+        "sha256": "9641cf73bcf3c9d420f408a3f5ecdb628693b23b3b4d1e1ce88f1df5eb03798b"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [
