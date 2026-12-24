@@ -1765,6 +1765,27 @@
         "Chapter XLII",
         "All is quiet in Moscow"
       ]
+    },
+    {
+      "id": "the-castle-of-otranto",
+      "title": "The Castle of Otranto",
+      "author": "Horace Walpole",
+      "pages": 200,
+      "written": "1764",
+      "group": "dark",
+      "rank": 47,
+      "translator": "",
+      "profile": "registry-v57-custom",
+      "description": "Horace Walpole’s 1764 founding Gothic novel, in which the giant helmet that falls from the sky onto Prince Manfred’s son sets off a struggle over the lordship of Otranto, complete with the 1901 Cassell introduction, Walpole’s preface and dedication sonnet.",
+      "reason": "The founding Gothic novel absent beside The Mysteries of Udolpho, Carmilla and Dracula on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        8,
+        "Introduction",
+        "Chapter I",
+        "Chapter V",
+        "Manfred, Prince of Otranto"
+      ]
     }
   ],
   "accepted": [],

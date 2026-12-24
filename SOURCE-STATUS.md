@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **176 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **177 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 

@@ -1,0 +1,37 @@
+{
+  "id": "the-castle-of-otranto",
+  "book": "the-castle-of-otranto",
+  "title": "The Castle of Otranto",
+  "author": "Horace Walpole",
+  "translator": "",
+  "written": "1764",
+  "pages": 200,
+  "parts": 8,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 47,
+  "cover": "assets/covers/the-castle-of-otranto.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/696",
+  "license": "Public domain in the USA · Project Gutenberg #696",
+  "description": "Horace Walpole’s 1764 founding Gothic novel, in which the giant helmet that falls from the sky onto Prince Manfred’s son sets off a struggle over the lordship of Otranto, complete with the 1901 Cassell introduction, Walpole’s preface and dedication sonnet.",
+  "downloadUrl": "",
+  "sourceSha256": "1d7958dda47e472431d6758e93ad0b03f3c0f3441c0f17c066cbff08b90324e6",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #696. Horace Walpole (1717–1797) published The Castle of Otranto in 1764; this Project Gutenberg text follows the 1901 Cassell’s National Library edition and is public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Horace Walpole’s 1764 founding Gothic novel, in which the giant helmet that falls from the sky onto Prince Manfred’s son sets off a struggle over the lordship of Otranto, complete with the 1901 Cassell introduction, Walpole’s preface and dedication sonnet.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #696",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #696. Horace Walpole (1717–1797) published The Castle of Otranto in 1764; this Project Gutenberg text follows the 1901 Cassell’s National Library edition and is public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/696",
+  "artifactSha256": "bd1f4843c3de69d6bffdac94f5bfba890b3dfa33d454669ff80920e1762a95e3",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/696",
+    "revision": "",
+    "sha256": "1d7958dda47e472431d6758e93ad0b03f3c0f3441c0f17c066cbff08b90324e6"
+  }
+}

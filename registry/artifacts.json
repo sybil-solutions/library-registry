@@ -3834,6 +3834,31 @@
       }
     ]
   },
+  "the-castle-of-otranto": {
+    "artifactSha256": "bd1f4843c3de69d6bffdac94f5bfba890b3dfa33d454669ff80920e1762a95e3",
+    "files": [
+      {
+        "path": "data/the-castle-of-otranto/all.json",
+        "bytes": 228873,
+        "sha256": "d04a3b195afb45eff926a2ce9ac96782d5d6a4efe20dd4d8ed80df37dc63f9a4"
+      },
+      {
+        "path": "data/the-castle-of-otranto/meta.json",
+        "bytes": 1655,
+        "sha256": "4f1b0c42db41c34ec795c372ab1860f9c9ac00f8d6ecc0d03e2c994d38705714"
+      },
+      {
+        "path": "data/the-castle-of-otranto/the-castle-of-otranto.json",
+        "bytes": 227247,
+        "sha256": "2756b9b0fc424de6dd709ca5731dad65f76cb144778d47e045d4f2dcc8178fee"
+      },
+      {
+        "path": "assets/covers/the-castle-of-otranto.jpg",
+        "bytes": 31338,
+        "sha256": "9841ec2d4b82a45aeed6eb0efcec6ca7efc472af906fb6692df66ba2c1555dd0"
+      }
+    ]
+  },
   "the-cossacks": {
     "artifactSha256": "064347e9ac9ca6d3aeebebd129312cf7b1540565132a67db7ca603f769e58fd9",
     "files": [
