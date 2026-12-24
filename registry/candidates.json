@@ -1393,6 +1393,28 @@
         "Sir Walter Elliot, of Kellynch Hall",
         "Anne Elliot had been a very pretty girl"
       ]
+    },
+    {
+      "id": "sense-and-sensibility",
+      "pg": 161,
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "pages": 352,
+      "written": "1811",
+      "group": "classics",
+      "rank": 59,
+      "translator": "",
+      "profile": "registry-v40-custom",
+      "description": "Jane Austen’s first published novel, contrasting the sense of Elinor Dashwood with the sensibility of her sister Marianne amid inheritance, love and family fortune, complete in all fifty chapters.",
+      "reason": "Jane Austen’s first published novel absent beside Emma, Northanger Abbey and Persuasion on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        50,
+        "Chapter I",
+        "Chapter L",
+        "The family of Dashwood had long been settled in Sussex",
+        "Marianne’s abilities were, in many respects"
+      ]
     }
   ],
   "accepted": [],

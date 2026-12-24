@@ -1,0 +1,37 @@
+{
+  "id": "sense-and-sensibility",
+  "book": "sense-and-sensibility",
+  "title": "Sense and Sensibility",
+  "author": "Jane Austen",
+  "translator": "",
+  "written": "1811",
+  "pages": 352,
+  "parts": 50,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 59,
+  "cover": "assets/covers/sense-and-sensibility.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/161",
+  "license": "Public domain in the USA · Project Gutenberg #161",
+  "description": "Jane Austen’s first published novel, contrasting the sense of Elinor Dashwood with the sensibility of her sister Marianne amid inheritance, love and family fortune, complete in all fifty chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "fb908110bd43ddb6f09729dc33ecb098a08f852ad744e08700fd591287fa41a9",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #161. Jane Austen’s English novel Sense and Sensibility was first published in 1811 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Jane Austen’s first published novel, contrasting the sense of Elinor Dashwood with the sensibility of her sister Marianne amid inheritance, love and family fortune, complete in all fifty chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #161",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #161. Jane Austen’s English novel Sense and Sensibility was first published in 1811 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/161",
+  "artifactSha256": "a770e8ca137439644f4b53f65d35f51093998699ba0be7449ffdb53729089271",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/161",
+    "revision": "",
+    "sha256": "fb908110bd43ddb6f09729dc33ecb098a08f852ad744e08700fd591287fa41a9"
+  }
+}

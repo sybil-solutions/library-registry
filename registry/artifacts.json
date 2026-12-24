@@ -3184,6 +3184,31 @@
       }
     ]
   },
+  "sense-and-sensibility": {
+    "artifactSha256": "a770e8ca137439644f4b53f65d35f51093998699ba0be7449ffdb53729089271",
+    "files": [
+      {
+        "path": "data/sense-and-sensibility/all.json",
+        "bytes": 710489,
+        "sha256": "e4054123e318fcb6ad72bb291d4193fd77e2b79eb7faf25e6057e44b688dcd08"
+      },
+      {
+        "path": "data/sense-and-sensibility/meta.json",
+        "bytes": 2108,
+        "sha256": "1617c09ffc397288188f0e4a356e17b6a888eaf3da6c17d7353bbebe2d6ac8b3"
+      },
+      {
+        "path": "data/sense-and-sensibility/sense-and-sensibility.json",
+        "bytes": 708411,
+        "sha256": "5d8333769d9c0f9c7220ffeac2949fb1a20a87482dd5045c0008e88692a5a4f1"
+      },
+      {
+        "path": "assets/covers/sense-and-sensibility.jpg",
+        "bytes": 40822,
+        "sha256": "e3cf6e21d73133bfa86710e3606725131a9f1a2789c7c7c9c6b3616fa3da83fc"
+      }
+    ]
+  },
   "shadow-over-innsmouth": {
     "artifactSha256": "3437da91fc770f21415d3d2b8b3690b09afc526e60d23a6d23bc516c72fa7407",
     "files": [
