@@ -1724,6 +1724,27 @@
         "Epilogue",
         "The neighbours gossiped idly at the door"
       ]
+    },
+    {
+      "id": "plays-by-chekhov-second-series",
+      "title": "Plays by Anton Chekhov, Second Series",
+      "author": "Anton Chekhov",
+      "pages": 300,
+      "written": "1880–1904",
+      "group": "classics",
+      "rank": 74,
+      "translator": "Julius West",
+      "profile": "registry-v55-custom",
+      "description": "Julius West’s English translation of eight Chekhov plays — On the High Road, The Proposal, The Wedding, The Bear, A Tragedian in Spite of Himself, The Anniversary, The Three Sisters and The Cherry Orchard — with West’s introduction, complete in all acts.",
+      "reason": "Chekhov’s major plays in a public-domain English translation absent beside The Duel, The Black Monk and The Witch and Other Stories.",
+      "status": "accepted",
+      "expect": [
+        17,
+        "Introduction",
+        "The Three Sisters",
+        "The Cherry Orchard · Act Four",
+        "DUNYASHA. It will soon be two."
+      ]
     }
   ],
   "accepted": [],

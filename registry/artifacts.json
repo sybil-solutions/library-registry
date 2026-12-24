@@ -3159,6 +3159,31 @@
       }
     ]
   },
+  "plays-by-chekhov-second-series": {
+    "artifactSha256": "595bd7b9312c39a697d0a1f612306342fc59c1846d50801ec2e5a8a168d9c86c",
+    "files": [
+      {
+        "path": "data/plays-by-chekhov-second-series/all.json",
+        "bytes": 431688,
+        "sha256": "c1dd2386bdcee7748105cbda70362b25bb53a90ab518c02426a840c26f368a4c"
+      },
+      {
+        "path": "data/plays-by-chekhov-second-series/meta.json",
+        "bytes": 2062,
+        "sha256": "1e25b138a9a02db56938bb735a5536838d6815ba98b30610ba5413b245321bfb"
+      },
+      {
+        "path": "data/plays-by-chekhov-second-series/plays-by-chekhov-second-series.json",
+        "bytes": 429656,
+        "sha256": "2363d401f65fe6ede6039764cde2778d654df17e84e5fad795a4df1d8e63d516"
+      },
+      {
+        "path": "assets/covers/plays-by-chekhov-second-series.jpg",
+        "bytes": 16163,
+        "sha256": "5feb059221b86ec4418c84498bdf015c6931911e5570622d9c03b0ade3a6ffb0"
+      }
+    ]
+  },
   "poor-folk": {
     "artifactSha256": "5bfcc2c52a985cf3f51c1f491a0fa3ae479ab43c18af622ba5f697bb5f169e69",
     "files": [

@@ -1,0 +1,37 @@
+{
+  "id": "plays-by-chekhov-second-series",
+  "book": "plays-by-chekhov-second-series",
+  "title": "Plays by Anton Chekhov, Second Series",
+  "author": "Anton Chekhov",
+  "translator": "Julius West",
+  "written": "1880–1904",
+  "pages": 300,
+  "parts": 17,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 74,
+  "cover": "assets/covers/plays-by-chekhov-second-series.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/7986",
+  "license": "Public domain in the USA · Project Gutenberg #7986",
+  "description": "Julius West’s English translation of eight Chekhov plays — On the High Road, The Proposal, The Wedding, The Bear, A Tragedian in Spite of Himself, The Anniversary, The Three Sisters and The Cherry Orchard — with West’s introduction, complete in all acts.",
+  "downloadUrl": "",
+  "sourceSha256": "ba5a97342a09a75d2069bc33f97e55f3ace46b56b32dc90157549ad159beeb51",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #7986. Julius West (1891–1918) published this English translation in London in 1915; both Chekhov (d. 1904) and West (d. 1918) are long out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Julius West’s English translation of eight Chekhov plays — On the High Road, The Proposal, The Wedding, The Bear, A Tragedian in Spite of Himself, The Anniversary, The Three Sisters and The Cherry Orchard — with West’s introduction, complete in all acts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #7986",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #7986. Julius West (1891–1918) published this English translation in London in 1915; both Chekhov (d. 1904) and West (d. 1918) are long out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/7986",
+  "artifactSha256": "595bd7b9312c39a697d0a1f612306342fc59c1846d50801ec2e5a8a168d9c86c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7986",
+    "revision": "",
+    "sha256": "ba5a97342a09a75d2069bc33f97e55f3ace46b56b32dc90157549ad159beeb51"
+  }
+}

@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **174 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **175 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -42,6 +42,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Dracula** — Bram Stoker: Public domain in the USA · Project Gutenberg #345; [Project Gutenberg #345](https://www.gutenberg.org/ebooks/345).
 - **The Dream of a Ridiculous Man** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #40745; [https://www.gutenberg.org/ebooks/40745](https://www.gutenberg.org/ebooks/40745).
 - **Dubliners** — James Joyce: Public domain in the USA · CC0 edition contributions; [Public Domain Library](https://publicdomainlibrary.org/en/ebooks/dubliners).
+- **Plays by Anton Chekhov, Second Series** — Anton Chekhov, trans. Julius West: Public domain in the USA · Project Gutenberg #7986; [Project Gutenberg #7986](https://www.gutenberg.org/ebooks/7986).
 - **The Duel** — Anton Chekhov: Public domain in the USA · Project Gutenberg #13505; [Project Gutenberg #13505](https://www.gutenberg.org/ebooks/13505).
 - **The Dunwich Horror** — H. P. Lovecraft: Public domain in the USA · Project Gutenberg #50133; [Project Gutenberg #50133](https://www.gutenberg.org/ebooks/50133).
 - **The Enchiridion** — Epictetus: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/epictetus/short-works/george-long).
