@@ -4134,6 +4134,31 @@
       }
     ]
   },
+  "vanity-fair": {
+    "artifactSha256": "12ca0e99e2b4ad47584535f2e9363f6202bc0194cbf10f16e230395ee8027e33",
+    "files": [
+      {
+        "path": "data/vanity-fair/all.json",
+        "bytes": 1763015,
+        "sha256": "880132194e639239ff30e0495da1969307c563b6d82403144939201ac1956c41"
+      },
+      {
+        "path": "data/vanity-fair/meta.json",
+        "bytes": 4808,
+        "sha256": "136abe8b728ed1d23f85f4061042e94c4160eea8a86524ecc738446ac9a90a08"
+      },
+      {
+        "path": "data/vanity-fair/vanity-fair.json",
+        "bytes": 1758238,
+        "sha256": "6f169b87f9b143e73b6fc5fb46197f24d9840fc609a63e8817476c0691072957"
+      },
+      {
+        "path": "assets/covers/vanity-fair.jpg",
+        "bytes": 6990,
+        "sha256": "abd8b39682d3c7e66a67a4c492c4cb61ee8d4f3c4ba975d8ddaa4d05ebd379a9"
+      }
+    ]
+  },
   "villette": {
     "artifactSha256": "af0e0957568046ca9fe4371b99b2f2c66e98c0cb6f56dcf80ae98a55b21f655b",
     "files": [

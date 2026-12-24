@@ -1640,6 +1640,27 @@
         "Men can do nothing without the make-believe of a beginning",
         "And what may quiet us in a death so noble"
       ]
+    },
+    {
+      "id": "vanity-fair",
+      "title": "Vanity Fair",
+      "author": "William Makepeace Thackeray",
+      "pages": 672,
+      "written": "1848",
+      "group": "classics",
+      "rank": 70,
+      "translator": "",
+      "profile": "registry-v51-custom",
+      "description": "William Makepeace Thackeray’s satirical novel A Novel without a Hero, following Becky Sharp and Amelia Sedley through Regency society, marriage, ambition and the Napoleonic Wars, complete in all sixty-seven chapters.",
+      "reason": "William Makepeace Thackeray’s central Victorian satirical novel absent beside Dickens, Eliot and the Brontës on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        67,
+        "Chapter I — Chiswick Mall",
+        "Chapter LXVII — Which Contains Births, Marriages, and Deaths",
+        "While the present century was in its teens",
+        "for our play is played out"
+      ]
     }
   ],
   "accepted": [],
