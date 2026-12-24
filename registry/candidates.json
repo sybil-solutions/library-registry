@@ -1506,6 +1506,29 @@
         "In the days when the spinning-wheels hummed",
         "In their death they were not divided"
       ]
+    },
+    {
+      "id": "adam-bede",
+      "pg": 507,
+      "title": "Adam Bede",
+      "author": "George Eliot",
+      "pages": 560,
+      "written": "1859",
+      "group": "classics",
+      "rank": 64,
+      "translator": "",
+      "profile": "registry-v45-custom",
+      "description": "George Eliot’s first published novel, tracing Adam Bede, Hetty Sorrel, Dinah Morris and Arthur Donnithorne through love, work and moral crisis in the rural Midlands, complete across all six books, fifty-five chapters and the Epilogue.",
+      "reason": "George Eliot’s debut novel absent beside Middlemarch, The Mill on the Floss and Silas Marner on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        56,
+        "Book First · Chapter I — The Workshop",
+        "Book Sixth · Chapter LV — Marriage Bells",
+        "Epilogue",
+        "With a single drop of ink for a mirror",
+        "it has been a hard day for thee"
+      ]
     }
   ],
   "accepted": [],

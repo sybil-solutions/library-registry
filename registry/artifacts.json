@@ -74,6 +74,31 @@
       }
     ]
   },
+  "adam-bede": {
+    "artifactSha256": "8aab297a3362ee7afe1a3767db7bf849bc2fda65602d21a250793d3390886242",
+    "files": [
+      {
+        "path": "data/adam-bede/adam-bede.json",
+        "bytes": 1221656,
+        "sha256": "76c0a9b486cd34a1176b768d097217f89ae35ebf314b0d75d2d29986a96ad02f"
+      },
+      {
+        "path": "data/adam-bede/all.json",
+        "bytes": 1225778,
+        "sha256": "c35db0b196a0c99a8753e77ba1f17fd0dca235db8b1c6b14ac2abe8fbda17095"
+      },
+      {
+        "path": "data/adam-bede/meta.json",
+        "bytes": 4153,
+        "sha256": "63015e94cbfc605dcb06ffc3804ea49043a71dbc8e876ba281468e4d837bb4d3"
+      },
+      {
+        "path": "assets/covers/adam-bede.jpg",
+        "bytes": 9934,
+        "sha256": "2e56e469a44b6f777755b1898983b78e676ba8115d1e86bc38491ec2f81e6326"
+      }
+    ]
+  },
   "aeneid": {
     "artifactSha256": "5b59ab4580aff3c49421764e4792c0dc9da5882bc08c6e7b52c77bf945f0223d",
     "files": [
