@@ -2074,6 +2074,31 @@
       }
     ]
   },
+  "mansfield-park": {
+    "artifactSha256": "6e7bcd8f9d6546fa8be9d3b8f12bdc4d7cd18109d857431541dfaa9aea48746a",
+    "files": [
+      {
+        "path": "data/mansfield-park/all.json",
+        "bytes": 926268,
+        "sha256": "f0b0fce160d1038420ca3c62f589b6de395be08837ca08d2d512bca4f1f5d792"
+      },
+      {
+        "path": "data/mansfield-park/mansfield-park.json",
+        "bytes": 924263,
+        "sha256": "b6874d33d005fb7074dba8b61fb5df560335899fcd4009a936b02b9b225dc70a"
+      },
+      {
+        "path": "data/mansfield-park/meta.json",
+        "bytes": 2035,
+        "sha256": "d55178638a80a92afaf7baa001f92a918329a84f63ee27390518013e9221735d"
+      },
+      {
+        "path": "assets/covers/mansfield-park.jpg",
+        "bytes": 12210,
+        "sha256": "56a7647af77f9f496e065c199ba538d985a6cbb792dcad09e274ce54b4042362"
+      }
+    ]
+  },
   "mantle-and-other-stories": {
     "artifactSha256": "16c372465fbb81ef05bc0dfaf3db08b22ad1987ad82d273e5c0d311123f17170",
     "files": [

@@ -1415,6 +1415,28 @@
         "The family of Dashwood had long been settled in Sussex",
         "Marianne’s abilities were, in many respects"
       ]
+    },
+    {
+      "id": "mansfield-park",
+      "pg": 141,
+      "title": "Mansfield Park",
+      "author": "Jane Austen",
+      "pages": 480,
+      "written": "1814",
+      "group": "classics",
+      "rank": 60,
+      "translator": "",
+      "profile": "registry-v41-custom",
+      "description": "Jane Austen’s novel of Fanny Price, her upbringing at Mansfield Park with the Bertram family, and the moral and romantic conflicts of her cousins and their circle, complete in all forty-eight chapters.",
+      "reason": "Jane Austen’s Mansfield Park absent; completes the six published Austen novels beside Emma, Sense and Sensibility, Northanger Abbey and Persuasion.",
+      "status": "accepted",
+      "expect": [
+        48,
+        "Chapter I",
+        "Chapter XLVIII",
+        "About thirty years ago Miss Maria Ward",
+        "Fanny Price was at this time just ten years old"
+      ]
     }
   ],
   "accepted": [],
