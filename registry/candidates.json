@@ -1461,6 +1461,28 @@
         "Who that cares much to know the history of man",
         "rest in unvisited tombs"
       ]
+    },
+    {
+      "id": "the-mill-on-the-floss",
+      "pg": 6688,
+      "title": "The Mill on the Floss",
+      "author": "George Eliot",
+      "pages": 560,
+      "written": "1860",
+      "group": "classics",
+      "rank": 62,
+      "translator": "",
+      "profile": "registry-v43-custom",
+      "description": "George Eliot’s novel of Maggie and Tom Tulliver, Dorlcote Mill, the Floss and the conflicts of family, desire and provincial judgement, complete across all seven books and their chapters through the Conclusion.",
+      "reason": "George Eliot’s major early novel absent beside Middlemarch on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        59,
+        "Book First — Boy and Girl · Chapter I — Outside Dorlcote Mill",
+        "Book Seventh — The Final Rescue · Conclusion",
+        "A wide plain, where the broadening Floss",
+        "In their death they were not divided"
+      ]
     }
   ],
   "accepted": [],

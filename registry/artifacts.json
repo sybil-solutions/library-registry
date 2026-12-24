@@ -3634,6 +3634,31 @@
       }
     ]
   },
+  "the-mill-on-the-floss": {
+    "artifactSha256": "864469ab5714d0ae5a843d91490963937748638889e6d6fab3dc583940e77cee",
+    "files": [
+      {
+        "path": "data/the-mill-on-the-floss/all.json",
+        "bytes": 1221093,
+        "sha256": "cc87d9e7a1be2b5404a293775b3bbe441535c12ca4c930bee4b2fae6502de449"
+      },
+      {
+        "path": "data/the-mill-on-the-floss/meta.json",
+        "bytes": 6065,
+        "sha256": "00aaad6832738938ca561fb69e86a9ce1767e98e9817d97db1c722927f2a6ff1"
+      },
+      {
+        "path": "data/the-mill-on-the-floss/the-mill-on-the-floss.json",
+        "bytes": 1215059,
+        "sha256": "657120693c2631b57f8bd2b5ceb94cd6104cf5cfe0481d04c2c926b425a0f80d"
+      },
+      {
+        "path": "assets/covers/the-mill-on-the-floss.jpg",
+        "bytes": 10661,
+        "sha256": "3cedc168585a0ff4aea7cb64fb5149c38abd738db4701293321347431451a835"
+      }
+    ]
+  },
   "the-monk": {
     "artifactSha256": "e6debdcc3ae3d59086bc2c387bd8930b6e47159a333ac25958afbd5b3e253229",
     "files": [

@@ -1,0 +1,37 @@
+{
+  "id": "the-mill-on-the-floss",
+  "book": "the-mill-on-the-floss",
+  "title": "The Mill on the Floss",
+  "author": "George Eliot",
+  "translator": "",
+  "written": "1860",
+  "pages": 560,
+  "parts": 59,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 62,
+  "cover": "assets/covers/the-mill-on-the-floss.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/6688",
+  "license": "Public domain in the USA · Project Gutenberg #6688",
+  "description": "George Eliot’s novel of Maggie and Tom Tulliver, Dorlcote Mill, the Floss and the conflicts of family, desire and provincial judgement, complete across all seven books and their chapters through the Conclusion.",
+  "downloadUrl": "",
+  "sourceSha256": "bf5e8b7845b4f1c23c6d5b0bd57cd23d2d000f529142558fe911b91092a0e39a",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #6688. George Eliot’s English novel The Mill on the Floss was first published in 1860 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "George Eliot’s novel of Maggie and Tom Tulliver, Dorlcote Mill, the Floss and the conflicts of family, desire and provincial judgement, complete across all seven books and their chapters through the Conclusion.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #6688",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #6688. George Eliot’s English novel The Mill on the Floss was first published in 1860 and is in the United States public domain; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/6688",
+  "artifactSha256": "864469ab5714d0ae5a843d91490963937748638889e6d6fab3dc583940e77cee",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6688",
+    "revision": "",
+    "sha256": "bf5e8b7845b4f1c23c6d5b0bd57cd23d2d000f529142558fe911b91092a0e39a"
+  }
+}
