@@ -1786,6 +1786,27 @@
         "Chapter V",
         "Manfred, Prince of Otranto"
       ]
+    },
+    {
+      "id": "uncle-silas",
+      "title": "Uncle Silas: A Tale of Bartram-Haugh",
+      "author": "J. Sheridan Le Fanu",
+      "pages": 480,
+      "written": "1864",
+      "group": "dark",
+      "rank": 48,
+      "translator": "",
+      "profile": "registry-v58-custom",
+      "description": "J. Sheridan Le Fanu’s 1864 Gothic novel of Maud Ruthyn, sent to the remote Derbyshire estate of her sinister Uncle Silas, complete with the author’s preliminary word, all sixty-five chapters and the conclusion.",
+      "reason": "Le Fanu’s major Gothic novel absent beside Carmilla, The Mysteries of Udolpho and The Castle of Otranto on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        67,
+        "A Preliminary Word",
+        "Chapter I — Austin Ruthyn, of Knowl, and His Daughter",
+        "Conclusion",
+        "It was winter"
+      ]
     }
   ],
   "accepted": [],

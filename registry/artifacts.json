@@ -4234,6 +4234,31 @@
       }
     ]
   },
+  "uncle-silas": {
+    "artifactSha256": "b116ae1dee6ed188c889fa72efd3e28725f053308a08aecb09241e03e22e7c15",
+    "files": [
+      {
+        "path": "data/uncle-silas/all.json",
+        "bytes": 979348,
+        "sha256": "394848e4270e19cd0f773ee1fefb7b720414190833bc1a4e93de1e4e887238ab"
+      },
+      {
+        "path": "data/uncle-silas/meta.json",
+        "bytes": 3968,
+        "sha256": "655be4b317c1d08788fe28c07e3cb09dd669d02fecbb2a7d3132ce73a560cbf4"
+      },
+      {
+        "path": "data/uncle-silas/uncle-silas.json",
+        "bytes": 975410,
+        "sha256": "0e9dba45bbc5ee4d13074295aaaab6076268c4b622241c0d4f4a50b99b26d576"
+      },
+      {
+        "path": "assets/covers/uncle-silas.jpg",
+        "bytes": 16432,
+        "sha256": "2af2113ca793970d062b45441218c18c1ed33936bcab87028ace7c9636eed962"
+      }
+    ]
+  },
   "uncles-dream-and-the-permanent-husband": {
     "artifactSha256": "f30f81eb860bbab2bc29b803093857e0908bca618e6e334db0886fb3f68cdd9a",
     "files": [
