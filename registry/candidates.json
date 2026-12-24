@@ -1807,6 +1807,27 @@
         "Conclusion",
         "It was winter"
       ]
+    },
+    {
+      "id": "vathek",
+      "title": "Vathek; An Arabian Tale",
+      "author": "William Beckford",
+      "pages": 200,
+      "written": "1786",
+      "group": "dark",
+      "rank": 49,
+      "translator": "",
+      "profile": "registry-v61-custom",
+      "description": "William Beckford’s Gothic-Oriental tale of the Caliph Vathek, who builds a tower of fifteen thousand steps to reach the palace of Eblis, in the 1849 George Slater edition with William North’s memoir, the 1786 preface, the complete tale and critical notes.",
+      "reason": "Beckford’s Gothic-Oriental classic absent beside The Castle of Otranto, The Monk and Uncle Silas on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        4,
+        "Memoir by William North",
+        "Preface",
+        "Vathek",
+        "Notes"
+      ]
     }
   ],
   "accepted": [],

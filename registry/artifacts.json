@@ -4309,6 +4309,31 @@
       }
     ]
   },
+  "vathek": {
+    "artifactSha256": "da301bf0001b43479d7f04191633b0c3e00f17873541deb243bf104237b116b6",
+    "files": [
+      {
+        "path": "data/vathek/all.json",
+        "bytes": 246416,
+        "sha256": "123784a9f43f0c8dafc6301699d9ad3fd3e59fc899aca6024effcbe98ac2201b"
+      },
+      {
+        "path": "data/vathek/meta.json",
+        "bytes": 1532,
+        "sha256": "97a398c158368a10cf8d98253a4d46b50c055fc52db3a22f59c06490b07d15fd"
+      },
+      {
+        "path": "data/vathek/vathek.json",
+        "bytes": 244913,
+        "sha256": "e812fd2fd687200c9dec61c4a0ef27ac1dbde4ef587016334b522f1a67899ca8"
+      },
+      {
+        "path": "assets/covers/vathek.jpg",
+        "bytes": 15554,
+        "sha256": "e9ec29d51869bf4830225c29f92c741f92f10a16602c9947b52262ecf073abef"
+      }
+    ]
+  },
   "villette": {
     "artifactSha256": "af0e0957568046ca9fe4371b99b2f2c66e98c0cb6f56dcf80ae98a55b21f655b",
     "files": [

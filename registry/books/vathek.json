@@ -1,0 +1,37 @@
+{
+  "id": "vathek",
+  "book": "vathek",
+  "title": "Vathek; An Arabian Tale",
+  "author": "William Beckford",
+  "translator": "",
+  "written": "1786",
+  "pages": 200,
+  "parts": 4,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 49,
+  "cover": "assets/covers/vathek.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/42401",
+  "license": "Public domain in the USA · Project Gutenberg #42401",
+  "description": "William Beckford’s Gothic-Oriental tale of the Caliph Vathek, who builds a tower of fifteen thousand steps to reach the palace of Eblis, in the 1849 George Slater edition with William North’s memoir, the 1786 preface, the complete tale and critical notes.",
+  "downloadUrl": "",
+  "sourceSha256": "5bdd7fb47f0627d8dd7cdff7ea44130edb9a1ab8f588551112cf34dcbadf1346",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #42401. Beckford (1760–1844) wrote Vathek in French and it appeared in English in 1786 in an anonymous translation he approved; this Project Gutenberg text follows the 1849 London edition and is public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "William Beckford’s Gothic-Oriental tale of the Caliph Vathek, who builds a tower of fifteen thousand steps to reach the palace of Eblis, in the 1849 George Slater edition with William North’s memoir, the 1786 preface, the complete tale and critical notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #42401",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #42401. Beckford (1760–1844) wrote Vathek in French and it appeared in English in 1786 in an anonymous translation he approved; this Project Gutenberg text follows the 1849 London edition and is public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-24"
+  },
+  "source": "https://www.gutenberg.org/ebooks/42401",
+  "artifactSha256": "da301bf0001b43479d7f04191633b0c3e00f17873541deb243bf104237b116b6",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/42401",
+    "revision": "",
+    "sha256": "5bdd7fb47f0627d8dd7cdff7ea44130edb9a1ab8f588551112cf34dcbadf1346"
+  }
+}

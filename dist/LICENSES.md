@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **178 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **179 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1246,6 +1246,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #14851](https://www.gutenberg.org/ebooks/14851)
 - **Licence:** Public domain in the USA · Project Gutenberg #14851
 - **Coverage:** Preliminary word, all sixty-five chapters and the conclusion (67 reading parts); 162,501 words.
+
+### Vathek; An Arabian Tale — William Beckford
+
+- **Edition/translation:** English translation first published in 1786 (anonymous, approved by Beckford); 1849 George Slater edition
+- **Source:** [Project Gutenberg #42401](https://www.gutenberg.org/ebooks/42401)
+- **Licence:** Public domain in the USA · Project Gutenberg #42401
+- **Coverage:** William North’s memoir, the 1786 preface, the complete tale and the critical notes (4 reading parts); 39,796 words.
 
 ## Typefaces
 
