@@ -1870,6 +1870,26 @@
         "The Dog (1866)",
         "I was sixteen years old at the time"
       ]
+    },
+    {
+      "id": "the-old-english-baron",
+      "title": "The Old English Baron: A Gothic Story",
+      "author": "Clara Reeve",
+      "pages": 260,
+      "written": "1778",
+      "group": "dark",
+      "rank": 51,
+      "translator": "",
+      "profile": "registry-v64-custom",
+      "description": "Clara Reeve’s 1778 Gothic novel, written as a corrective successor to Walpole’s The Castle of Otranto, following the fortunes of Edmund Lord Lovel and the haunted Castle of Lovel, complete with the author’s preface and the whole narrative.",
+      "reason": "The novel that followed and corrected The Castle of Otranto, absent beside Otranto, The Monk, Uncle Silas, Vathek and The House of the Seven Gables.",
+      "status": "accepted",
+      "expect": [
+        2,
+        "Preface",
+        "The Old English Baron",
+        "In the minority of Henry the Sixth"
+      ]
     }
   ],
   "accepted": [],

@@ -4034,6 +4034,31 @@
       }
     ]
   },
+  "the-old-english-baron": {
+    "artifactSha256": "8cef6db5e220b54602503e644afacfbefd71555b807b8c9ca08ecc61dbe20afc",
+    "files": [
+      {
+        "path": "data/the-old-english-baron/all.json",
+        "bytes": 334475,
+        "sha256": "e446ee46b74e937f223ecb9279d9d68d950c8cd7ac5e193855520165fe60b38c"
+      },
+      {
+        "path": "data/the-old-english-baron/meta.json",
+        "bytes": 1493,
+        "sha256": "3dc691ce4d73e6e57d8244e16e3900886715037b614cdb60a2812b5c4e32b571"
+      },
+      {
+        "path": "data/the-old-english-baron/the-old-english-baron.json",
+        "bytes": 333011,
+        "sha256": "87c5264b2a716688d7b25aef918befd44919e1a4045a1e3e5e209b1658d34f61"
+      },
+      {
+        "path": "assets/covers/the-old-english-baron.jpg",
+        "bytes": 13732,
+        "sha256": "19e4fcafbed231409ae18b254924e783360133f4bb35ef4c825d203435e58107"
+      }
+    ]
+  },
   "the-professor": {
     "artifactSha256": "ea7e69484eb241b1f546c0d469d469464a5b0c912dc9e1218b46022f9c9f5663",
     "files": [

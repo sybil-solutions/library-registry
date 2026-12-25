@@ -1,0 +1,37 @@
+{
+  "id": "the-old-english-baron",
+  "book": "the-old-english-baron",
+  "title": "The Old English Baron: A Gothic Story",
+  "author": "Clara Reeve",
+  "translator": "",
+  "written": "1778",
+  "pages": 260,
+  "parts": 2,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 51,
+  "cover": "assets/covers/the-old-english-baron.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/5182",
+  "license": "Public domain in the USA · Project Gutenberg #5182",
+  "description": "Clara Reeve’s 1778 Gothic novel, written as a corrective successor to Walpole’s The Castle of Otranto, following the fortunes of Edmund Lord Lovel and the haunted Castle of Lovel, complete with the author’s preface and the whole narrative.",
+  "downloadUrl": "",
+  "sourceSha256": "634a6853dcd91a4e88bc6a70c97937494755c6c371e5da8aa0c5304b954b70d8",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #5182. Clara Reeve (1729–1807) published The Old English Baron in 1778; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Clara Reeve’s 1778 Gothic novel, written as a corrective successor to Walpole’s The Castle of Otranto, following the fortunes of Edmund Lord Lovel and the haunted Castle of Lovel, complete with the author’s preface and the whole narrative.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #5182",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #5182. Clara Reeve (1729–1807) published The Old English Baron in 1778; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/5182",
+  "artifactSha256": "8cef6db5e220b54602503e644afacfbefd71555b807b8c9ca08ecc61dbe20afc",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/5182",
+    "revision": "",
+    "sha256": "634a6853dcd91a4e88bc6a70c97937494755c6c371e5da8aa0c5304b954b70d8"
+  }
+}
