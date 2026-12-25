@@ -4309,6 +4309,31 @@
       }
     ]
   },
+  "the-sonnets-triumphs-and-other-poems-of-petrarch": {
+    "artifactSha256": "afb7420988b6f5231f89e13fe7a237f3bb7299bc925711e1472f4ef28f008197",
+    "files": [
+      {
+        "path": "data/the-sonnets-triumphs-and-other-poems-of-petrarch/all.json",
+        "bytes": 1283043,
+        "sha256": "f74e0bf43016ef603bdc9c51d61ac7250cb4d930ad4eeeee5d60434ee119b89e"
+      },
+      {
+        "path": "data/the-sonnets-triumphs-and-other-poems-of-petrarch/meta.json",
+        "bytes": 7470,
+        "sha256": "e460e85145d2d45bd6f7a433a295ab5813f03646066f4c90405d33fe4c92c244"
+      },
+      {
+        "path": "data/the-sonnets-triumphs-and-other-poems-of-petrarch/the-sonnets-triumphs-and-other-poems-of-petrarch.json",
+        "bytes": 1275605,
+        "sha256": "dba29f3842cda41b7ddcf719759c4e816546e34115a0ddd9ac82cb590c2d1819"
+      },
+      {
+        "path": "assets/covers/the-sonnets-triumphs-and-other-poems-of-petrarch.jpg",
+        "bytes": 22739,
+        "sha256": "ec1b51d833981e8af72a270cbdf372355511c7271e39dd19d006c3b7cd1ed8df"
+      }
+    ]
+  },
   "the-tenant-of-wildfell-hall": {
     "artifactSha256": "45ff1b61899cb09a98c9bbc6ba4f81e0e11b57fa3878e160fcc012e7230a4b00",
     "files": [

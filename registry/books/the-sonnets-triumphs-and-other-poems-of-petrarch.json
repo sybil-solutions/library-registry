@@ -1,0 +1,37 @@
+{
+  "id": "the-sonnets-triumphs-and-other-poems-of-petrarch",
+  "book": "the-sonnets-triumphs-and-other-poems-of-petrarch",
+  "title": "The Sonnets, Triumphs, and Other Poems of Petrarch",
+  "author": "Francesco Petrarch",
+  "translator": "Various hands, with a Life of the Poet by Thomas Campbell",
+  "written": "1879",
+  "pages": 520,
+  "parts": 381,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 81,
+  "cover": "assets/covers/the-sonnets-triumphs-and-other-poems-of-petrarch.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/17650",
+  "license": "Public domain in the USA · Project Gutenberg #17650",
+  "description": "The 1879 George Bell and Sons edition of Petrarch’s sonnets, canzoni, sestinas, ballatas, madrigals and the Triumphs, translated into English verse by various hands, with Thomas Campbell’s life of the poet, the preface, the chronological summary, the list of plates, the index and the footnotes.",
+  "downloadUrl": "",
+  "sourceSha256": "2def08ff956767b922f14362281009b25cc122c6b50dfc9e02645764cee08ebd",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #17650. The edition was published in London in 1879; Petrarch (1304–1374), Thomas Campbell (1777–1844) and the Victorian translators are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "The 1879 George Bell and Sons edition of Petrarch’s sonnets, canzoni, sestinas, ballatas, madrigals and the Triumphs, translated into English verse by various hands, with Thomas Campbell’s life of the poet, the preface, the chronological summary, the list of plates, the index and the footnotes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #17650",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #17650. The edition was published in London in 1879; Petrarch (1304–1374), Thomas Campbell (1777–1844) and the Victorian translators are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/17650",
+  "artifactSha256": "afb7420988b6f5231f89e13fe7a237f3bb7299bc925711e1472f4ef28f008197",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/17650",
+    "revision": "",
+    "sha256": "2def08ff956767b922f14362281009b25cc122c6b50dfc9e02645764cee08ebd"
+  }
+}

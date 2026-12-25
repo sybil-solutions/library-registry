@@ -2053,6 +2053,27 @@
         "Chapter LIII — Conclusion",
         "In the latter days of July"
       ]
+    },
+    {
+      "id": "the-sonnets-triumphs-and-other-poems-of-petrarch",
+      "title": "The Sonnets, Triumphs, and Other Poems of Petrarch",
+      "author": "Francesco Petrarch",
+      "pages": 520,
+      "written": "1879",
+      "group": "classics",
+      "rank": 81,
+      "translator": "Various hands, with a Life of the Poet by Thomas Campbell",
+      "profile": "registry-v73-custom",
+      "description": "The 1879 George Bell and Sons edition of Petrarch’s sonnets, canzoni, sestinas, ballatas, madrigals and the Triumphs, translated into English verse by various hands, with Thomas Campbell’s life of the poet, the preface, the chronological summary, the list of plates, the index and the footnotes.",
+      "reason": "Petrarch in English absent beside Dante’s Divine Comedy and La Vita Nuova and Boccaccio’s Decameron.",
+      "status": "accepted",
+      "expect": [
+        381,
+        "Preface",
+        "Sonnet I",
+        "Footnotes",
+        "Voi, ch' ascoltate in rime sparse il suono."
+      ]
     }
   ],
   "accepted": [],

@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **190 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **191 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1330,6 +1330,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #3409](https://www.gutenberg.org/ebooks/3409)
 - **Licence:** Public domain in the USA · Project Gutenberg #3409
 - **Coverage:** All fifty-three chapters (53 reading parts); 197,516 words.
+
+### The Sonnets, Triumphs, and Other Poems of Petrarch — Francesco Petrarch
+
+- **Edition/translation:** English verse translation by various hands, with a life of the poet by Thomas Campbell (London: George Bell and Sons, 1879)
+- **Source:** [Project Gutenberg #17650](https://www.gutenberg.org/ebooks/17650)
+- **Licence:** Public domain in the USA · Project Gutenberg #17650
+- **Coverage:** Preface, list of plates, chronological summary, Campbell’s life, every sonnet, canzone, sestina, ballata and madrigal, the Triumphs, index and footnotes (381 reading parts); 190,945 words.
 
 ## Typefaces
 

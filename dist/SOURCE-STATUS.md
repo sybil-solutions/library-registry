@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **190 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **191 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -107,6 +107,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Queen of Spades** — Alexander Pushkin: Public domain in the USA · Project Gutenberg #23058; [Project Gutenberg #23058](https://www.gutenberg.org/ebooks/23058).
 - **Revelations of Divine Love — Comfortable Words for Christ’s Lovers** — Julian of Norwich: Public domain in the USA · 1911 Harford Amherst Short Text edition; [https://archive.org/details/comfortablewords00juliuoft](https://archive.org/details/comfortablewords00juliuoft).
 - **Resurrection** — Leo Tolstoy: Public domain in the USA · Project Gutenberg #1938; [Project Gutenberg #1938](https://www.gutenberg.org/ebooks/1938).
+- **The Sonnets, Triumphs, and Other Poems of Petrarch** — Francesco Petrarch, trans. various hands (with Thomas Campbell’s Life): Public domain in the USA · Project Gutenberg #17650; [Project Gutenberg #17650](https://www.gutenberg.org/ebooks/17650).
 - **La Vita Nuova** — Dante Alighieri: Public domain; [Project Gutenberg #41085](https://www.gutenberg.org/ebooks/41085).
 - **The Sandman** — E. T. A. Hoffmann: Public domain in the USA; [https://www.gutenberg.org/ebooks/31377](https://www.gutenberg.org/ebooks/31377).
 - **The Scarlet Letter** — Nathaniel Hawthorne: Public domain in the USA · Project Gutenberg #33; [Project Gutenberg #33](https://www.gutenberg.org/ebooks/33).
