@@ -4034,6 +4034,31 @@
       }
     ]
   },
+  "the-jewel-of-seven-stars": {
+    "artifactSha256": "352a9a91452e52b4c5631a311a1b886e1c3c4ddb0f22838478ed52bff9c53f3f",
+    "files": [
+      {
+        "path": "data/the-jewel-of-seven-stars/all.json",
+        "bytes": 504619,
+        "sha256": "9670c960eddc0f42c990e515326251ce109d803a7e37f27a91e7b26bea938e33"
+      },
+      {
+        "path": "data/the-jewel-of-seven-stars/meta.json",
+        "bytes": 2071,
+        "sha256": "94f4164c6f576b3842bcfe9c90c4026c3ad879e7e0a705406be0e0c0177d5123"
+      },
+      {
+        "path": "data/the-jewel-of-seven-stars/the-jewel-of-seven-stars.json",
+        "bytes": 502578,
+        "sha256": "20bde16915075786852f72ffc479ed73c0905471f101cdc7cbba84ba5be57ffb"
+      },
+      {
+        "path": "assets/covers/the-jewel-of-seven-stars.jpg",
+        "bytes": 13411,
+        "sha256": "738a8eca53c6502cedb3ba3ec6ab4c0f511639590b1c19595c551af50a94c756"
+      }
+    ]
+  },
   "the-lair-of-the-white-worm": {
     "artifactSha256": "d7a6af427e5f48fd5db4c11162d4fcbd59239b7bb266d94c8c522a931183758a",
     "files": [

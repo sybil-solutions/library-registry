@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **186 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **187 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -18,6 +18,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Brothers Karamazov** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #28054; [Project Gutenberg #28054](https://www.gutenberg.org/ebooks/28054).
 - **Bushido: The Soul of Japan** — Inazo Nitobe: Public domain in the USA · Project Gutenberg #12096; [Project Gutenberg #12096](https://www.gutenberg.org/ebooks/12096).
 - **The Call of Cthulhu** — H. P. Lovecraft: Public domain in the USA · Project Gutenberg #68283; [Project Gutenberg #68283](https://www.gutenberg.org/ebooks/68283).
+- **The Jewel of Seven Stars** — Bram Stoker: Public domain in the USA · Project Gutenberg #3781; [Project Gutenberg #3781](https://www.gutenberg.org/ebooks/3781).
 - **The Lair of the White Worm** — Bram Stoker: Public domain in the USA · Project Gutenberg #1188; [Project Gutenberg #1188](https://www.gutenberg.org/ebooks/1188).
 - **The Aspern Papers** — Henry James: Public domain in the USA · Project Gutenberg #211; [Project Gutenberg #211](https://www.gutenberg.org/ebooks/211).
 - **The Old English Baron: A Gothic Story** — Clara Reeve: Public domain in the USA · Project Gutenberg #5182; [Project Gutenberg #5182](https://www.gutenberg.org/ebooks/5182).

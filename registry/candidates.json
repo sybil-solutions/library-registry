@@ -1971,6 +1971,26 @@
         "My Life",
         "Doomed by fate to permanent idleness"
       ]
+    },
+    {
+      "id": "the-jewel-of-seven-stars",
+      "title": "The Jewel of Seven Stars",
+      "author": "Bram Stoker",
+      "pages": 320,
+      "written": "1903",
+      "group": "dark",
+      "rank": 54,
+      "translator": "",
+      "profile": "registry-v69-custom",
+      "description": "Bram Stoker’s 1903 horror novel of the Egyptologist Abel Trelawny and the mummified Queen Tera, whose seven-fingered ruby jewel holds the secret of her resurrection, complete in all nineteen chapters.",
+      "reason": "Stoker’s Egyptian horror novel absent beside Dracula and The Lair of the White Worm on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        19,
+        "Chapter I — A Summons in the Night",
+        "Chapter XIX — The Great Experiment",
+        "It all seemed so real"
+      ]
     }
   ],
   "accepted": [],

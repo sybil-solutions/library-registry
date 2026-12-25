@@ -1,0 +1,37 @@
+{
+  "id": "the-jewel-of-seven-stars",
+  "book": "the-jewel-of-seven-stars",
+  "title": "The Jewel of Seven Stars",
+  "author": "Bram Stoker",
+  "translator": "",
+  "written": "1903",
+  "pages": 320,
+  "parts": 19,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 54,
+  "cover": "assets/covers/the-jewel-of-seven-stars.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3781",
+  "license": "Public domain in the USA · Project Gutenberg #3781",
+  "description": "Bram Stoker’s 1903 horror novel of the Egyptologist Abel Trelawny and the mummified Queen Tera, whose seven-fingered ruby jewel holds the secret of her resurrection, complete in all nineteen chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "90656416db73bb1cdd7ddc286846d37190a162f9cdc3be4c19517db96ec28c67",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3781. Bram Stoker (1847–1912) published The Jewel of Seven Stars in 1903; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Bram Stoker’s 1903 horror novel of the Egyptologist Abel Trelawny and the mummified Queen Tera, whose seven-fingered ruby jewel holds the secret of her resurrection, complete in all nineteen chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3781",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3781. Bram Stoker (1847–1912) published The Jewel of Seven Stars in 1903; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3781",
+  "artifactSha256": "352a9a91452e52b4c5631a311a1b886e1c3c4ddb0f22838478ed52bff9c53f3f",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3781",
+    "revision": "",
+    "sha256": "90656416db73bb1cdd7ddc286846d37190a162f9cdc3be4c19517db96ec28c67"
+  }
+}
