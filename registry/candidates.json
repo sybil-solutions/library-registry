@@ -1991,6 +1991,27 @@
         "Chapter XIX — The Great Experiment",
         "It all seemed so real"
       ]
+    },
+    {
+      "id": "the-diary-of-a-superfluous-man",
+      "title": "The Diary of a Superfluous Man, and Other Stories",
+      "author": "Ivan Turgenev",
+      "pages": 320,
+      "written": "1850–1852",
+      "group": "classics",
+      "rank": 79,
+      "translator": "Isabel Florence Hapgood",
+      "profile": "registry-v70-custom",
+      "description": "Isabel Florence Hapgood’s English translation of five Turgenev stories — The Diary of a Superfluous Man, Three Portraits, Three Meetings, Mumú and The Inn — complete with the translator’s preface and each story’s notes.",
+      "reason": "Turgenev’s early stories absent beside the five Turgenev novels and First Love, and Other Stories; the Hapgood volume shares no story with the First Love volume already on the shelf.",
+      "status": "accepted",
+      "expect": [
+        6,
+        "Preface",
+        "The Diary of a Superfluous Man",
+        "The Inn",
+        "Hamlet of Ovétchi-Vódy"
+      ]
     }
   ],
   "accepted": [],

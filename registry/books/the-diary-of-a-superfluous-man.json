@@ -1,0 +1,37 @@
+{
+  "id": "the-diary-of-a-superfluous-man",
+  "book": "the-diary-of-a-superfluous-man",
+  "title": "The Diary of a Superfluous Man, and Other Stories",
+  "author": "Ivan Turgenev",
+  "translator": "Isabel Florence Hapgood",
+  "written": "1850–1852",
+  "pages": 320,
+  "parts": 6,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 79,
+  "cover": "assets/covers/the-diary-of-a-superfluous-man.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/41201",
+  "license": "Public domain in the USA · Project Gutenberg #41201",
+  "description": "Isabel Florence Hapgood’s English translation of five Turgenev stories — The Diary of a Superfluous Man, Three Portraits, Three Meetings, Mumú and The Inn — complete with the translator’s preface and each story’s notes.",
+  "downloadUrl": "",
+  "sourceSha256": "0f648fb15718059643fa1440b04aa62aec0a4c487f4dbb45552d0fbc2b7dd422",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #41201. Turgenev (1818–1883) and his translator Isabel Florence Hapgood (1850–1928) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Isabel Florence Hapgood’s English translation of five Turgenev stories — The Diary of a Superfluous Man, Three Portraits, Three Meetings, Mumú and The Inn — complete with the translator’s preface and each story’s notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #41201",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #41201. Turgenev (1818–1883) and his translator Isabel Florence Hapgood (1850–1928) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/41201",
+  "artifactSha256": "5df3152828aca2890341fe33f1c3915ed70a8d6c33563deaeff342c8ddd333c3",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/41201",
+    "revision": "",
+    "sha256": "0f648fb15718059643fa1440b04aa62aec0a4c487f4dbb45552d0fbc2b7dd422"
+  }
+}

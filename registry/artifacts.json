@@ -3959,6 +3959,31 @@
       }
     ]
   },
+  "the-diary-of-a-superfluous-man": {
+    "artifactSha256": "5df3152828aca2890341fe33f1c3915ed70a8d6c33563deaeff342c8ddd333c3",
+    "files": [
+      {
+        "path": "data/the-diary-of-a-superfluous-man/all.json",
+        "bytes": 471045,
+        "sha256": "ea0a07eceaee1e7dadfb9a34daae6ee67a51360eb629e37e173fc907ce298a30"
+      },
+      {
+        "path": "data/the-diary-of-a-superfluous-man/meta.json",
+        "bytes": 1676,
+        "sha256": "b8419ab9e8d4b86d91bf81ce7f454f8c9f5e139442ff5fa23d1c0ec5f9e2cd9a"
+      },
+      {
+        "path": "data/the-diary-of-a-superfluous-man/the-diary-of-a-superfluous-man.json",
+        "bytes": 469398,
+        "sha256": "a7f390b1623a74614389193c41951349321e48960a2b24c40b2a147b412894bc"
+      },
+      {
+        "path": "assets/covers/the-diary-of-a-superfluous-man.jpg",
+        "bytes": 23632,
+        "sha256": "71cb7cabbabb6587ef657200202cbca5df0158c22ba3fe60b1def9762a01e140"
+      }
+    ]
+  },
   "the-house-of-the-seven-gables": {
     "artifactSha256": "05d06faec59974498ed43205a38033dbc192fd8eefd5055b563dc574412c4e9d",
     "files": [
