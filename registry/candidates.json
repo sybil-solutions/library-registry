@@ -2328,6 +2328,26 @@
         "How Much Land Does a Man Need? · IX",
         "Notes"
       ]
+    },
+    {
+      "id": "the-bet-and-other-stories",
+      "title": "The Bet, and Other Stories",
+      "author": "Anton Chekhov",
+      "pages": 280,
+      "written": "1889–1902",
+      "group": "classics",
+      "rank": 87,
+      "translator": "S. S. Koteliansky and J. M. Murry",
+      "profile": "registry-v83-custom",
+      "description": "Thirteen Chekhov stories in the 1915 Koteliansky and Murry translation, with the translators’ note and every numbered section.",
+      "reason": "Chekhov’s later stories absent beside the Garnett and Koteliansky volumes already on the shelf; no story overlaps an existing entry.",
+      "status": "accepted",
+      "expect": [
+        26,
+        "Translators' Note",
+        "The Bet · I",
+        "Old Age"
+      ]
     }
   ],
   "accepted": [],

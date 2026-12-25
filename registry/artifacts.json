@@ -4034,6 +4034,31 @@
       }
     ]
   },
+  "the-bet-and-other-stories": {
+    "artifactSha256": "f9d296fbe86b3d4513b6f06185590a0ec2be4bf04043f88075ae69dacce50c8b",
+    "files": [
+      {
+        "path": "data/the-bet-and-other-stories/all.json",
+        "bytes": 325779,
+        "sha256": "7d486d0f9b7389ebb7609a681d2f558fec07d32283e4f96325cadca12cf89034"
+      },
+      {
+        "path": "data/the-bet-and-other-stories/meta.json",
+        "bytes": 1980,
+        "sha256": "f4e72130caaaf883a275d765953274f22a251cd8dea7886f8a149821e02d97fd"
+      },
+      {
+        "path": "data/the-bet-and-other-stories/the-bet-and-other-stories.json",
+        "bytes": 323829,
+        "sha256": "fc1a45c2aaf87349dfd700a3631a5603c3dbf190590a63e2d560e58cb630c56c"
+      },
+      {
+        "path": "assets/covers/the-bet-and-other-stories.jpg",
+        "bytes": 13672,
+        "sha256": "c83ca4e33158788eaea34e705a6c4bf9a0c79954a46d8838b4d18b04b7acdb7d"
+      }
+    ]
+  },
   "the-boats-of-the-glen-carrig": {
     "artifactSha256": "1df8d798a663632399fe7594b97909891d93cd8df52c75321eb436b185e9a1e6",
     "files": [

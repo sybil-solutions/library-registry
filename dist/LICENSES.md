@@ -1429,6 +1429,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #6157
 - **Coverage:** All four tales with every numbered section and the closing notes (24 reading parts); 18,167 words.
 
+### The Bet, and Other Stories — Anton Chekhov
+
+- **Edition/translation:** English translation by S. S. Koteliansky and J. M. Murry (Boston: John W. Luce & Co., 1915)
+- **Source:** [Project Gutenberg #55283](https://www.gutenberg.org/ebooks/55283)
+- **Licence:** Public domain in the USA · Project Gutenberg #55283
+- **Coverage:** Translators’ note and all thirteen stories with their numbered sections (26 reading parts); 54,776 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

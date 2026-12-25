@@ -1,0 +1,37 @@
+{
+  "id": "the-bet-and-other-stories",
+  "book": "the-bet-and-other-stories",
+  "title": "The Bet, and Other Stories",
+  "author": "Anton Chekhov",
+  "translator": "S. S. Koteliansky and J. M. Murry",
+  "written": "1889–1902",
+  "pages": 280,
+  "parts": 26,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 87,
+  "cover": "assets/covers/the-bet-and-other-stories.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/55283",
+  "license": "Public domain in the USA · Project Gutenberg #55283",
+  "description": "Thirteen Chekhov stories in the 1915 Koteliansky and Murry translation — The Bet, A Tedious Story, The Fit, Misfortune, After the Theatre, Enemies, A Trifling Occurrence, Old Age and others — with the translators' note and every numbered section.",
+  "downloadUrl": "",
+  "sourceSha256": "aa1de5473a8f17077e11aa03381a3598a926254d8d37aa95f2231244eff06439",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #55283. The translation was published in Boston in 1915; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Thirteen Chekhov stories in the 1915 Koteliansky and Murry translation — The Bet, A Tedious Story, The Fit, Misfortune, After the Theatre, Enemies, A Trifling Occurrence, Old Age and others — with the translators' note and every numbered section.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #55283",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #55283. The translation was published in Boston in 1915; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/55283",
+  "artifactSha256": "f9d296fbe86b3d4513b6f06185590a0ec2be4bf04043f88075ae69dacce50c8b",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/55283",
+    "revision": "",
+    "sha256": "aa1de5473a8f17077e11aa03381a3598a926254d8d37aa95f2231244eff06439"
+  }
+}
