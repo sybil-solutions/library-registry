@@ -2269,6 +2269,25 @@
         "What Is Art?",
         "Footnotes"
       ]
+    },
+    {
+      "id": "the-cooks-wedding-and-other-stories",
+      "title": "The Cook's Wedding and Other Stories",
+      "author": "Anton Chekhov",
+      "pages": 300,
+      "written": "1885–1887",
+      "group": "classics",
+      "rank": 84,
+      "translator": "Constance Garnett",
+      "profile": "registry-v80-custom",
+      "description": "Twenty-two early Chekhov stories in Constance Garnett’s translation (The Tales of Chekhov, Volume 12), including The Cook’s Wedding, Sleepy, Vanka, Kashtanka, A Chameleon and The Swedish Match.",
+      "reason": "Chekhov’s early stories in Garnett’s translation absent beside The Witch and Other Stories, The Duel and The Black Monk; no story overlaps an existing entry.",
+      "status": "accepted",
+      "expect": [
+        25,
+        "The Cook’s Wedding",
+        "The Swedish Match"
+      ]
     }
   ],
   "accepted": [],

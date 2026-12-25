@@ -4059,6 +4059,31 @@
       }
     ]
   },
+  "the-cooks-wedding-and-other-stories": {
+    "artifactSha256": "f34ab5c90e5b22cda5932f99e3400e6c6af4cf15f2dda8aa00bf5329d5f08987",
+    "files": [
+      {
+        "path": "data/the-cooks-wedding-and-other-stories/all.json",
+        "bytes": 371500,
+        "sha256": "80a3c0fa0bd7050ea7843b8d9b0c6207314f940950e18bc4d78bdafb7cfb9556"
+      },
+      {
+        "path": "data/the-cooks-wedding-and-other-stories/meta.json",
+        "bytes": 1889,
+        "sha256": "af48250ea903c417f5f6b5b338e65cee741090b66fcbeb58baa3bdd7807c1296"
+      },
+      {
+        "path": "data/the-cooks-wedding-and-other-stories/the-cooks-wedding-and-other-stories.json",
+        "bytes": 369641,
+        "sha256": "293d33d851b5705caf33b1a48beeebbd34200e520b5e2e8117d29104d74dddc5"
+      },
+      {
+        "path": "assets/covers/the-cooks-wedding-and-other-stories.jpg",
+        "bytes": 15706,
+        "sha256": "71a8cf3fd51884ab9b044c44d37d99c5e0eb2576ae30277b682dc61f07923b34"
+      }
+    ]
+  },
   "the-cossacks": {
     "artifactSha256": "064347e9ac9ca6d3aeebebd129312cf7b1540565132a67db7ca603f769e58fd9",
     "files": [

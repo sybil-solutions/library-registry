@@ -145,6 +145,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The White People** — Arthur Machen: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/arthur-machen/short-fiction).
 - **The Willows** — Algernon Blackwood: Public domain in the USA; [https://www.gutenberg.org/ebooks/11438](https://www.gutenberg.org/ebooks/11438).
 - **The House with the Mezzanine and Other Stories** — Anton Chekhov, trans. S. S. Koteliansky and Gilbert Cannan: Public domain in the USA · Project Gutenberg #27411; [Project Gutenberg #27411](https://www.gutenberg.org/ebooks/27411).
+- **The Cook's Wedding and Other Stories** — Anton Chekhov, trans. Constance Garnett: Public domain in the USA · Project Gutenberg #13417; [Project Gutenberg #13417](https://www.gutenberg.org/ebooks/13417).
 - **The Witch and Other Stories** — Anton Chekhov: Public domain in the USA · Project Gutenberg #1944; [Project Gutenberg #1944](https://www.gutenberg.org/ebooks/1944).
 - **Wuthering Heights** — Emily Brontë: Public domain in the USA · CC0 edition contributions; [Public Domain Library](https://publicdomainlibrary.org/en/ebooks/wuthering-heights).
 - **The Yellow Wallpaper** — Charlotte Perkins Gilman: Public domain in the USA · Project Gutenberg #1952; [https://www.gutenberg.org/ebooks/1952](https://www.gutenberg.org/ebooks/1952).

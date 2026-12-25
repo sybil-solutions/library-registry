@@ -1,0 +1,37 @@
+{
+  "id": "the-cooks-wedding-and-other-stories",
+  "book": "the-cooks-wedding-and-other-stories",
+  "title": "The Cook's Wedding and Other Stories",
+  "author": "Anton Chekhov",
+  "translator": "Constance Garnett",
+  "written": "1885–1887",
+  "pages": 300,
+  "parts": 25,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 84,
+  "cover": "assets/covers/the-cooks-wedding-and-other-stories.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/13417",
+  "license": "Public domain in the USA · Project Gutenberg #13417",
+  "description": "Twenty-two early Chekhov stories in Constance Garnett's translation (The Tales of Chekhov, Volume 12), including The Cook's Wedding, Sleepy, Vanka, Kashtanka, A Chameleon and The Swedish Match, each as its own reading part.",
+  "downloadUrl": "",
+  "sourceSha256": "0af3d5b082ad15003c6f43fba66fd02076ee09ba162c141023b1aa1682c6a21a",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #13417. Chekhov (1860–1904) and his translator Constance Garnett (1861–1946) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Twenty-two early Chekhov stories in Constance Garnett's translation (The Tales of Chekhov, Volume 12), including The Cook's Wedding, Sleepy, Vanka, Kashtanka, A Chameleon and The Swedish Match, each as its own reading part.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #13417",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #13417. Chekhov (1860–1904) and his translator Constance Garnett (1861–1946) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/13417",
+  "artifactSha256": "f34ab5c90e5b22cda5932f99e3400e6c6af4cf15f2dda8aa00bf5329d5f08987",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/13417",
+    "revision": "",
+    "sha256": "0af3d5b082ad15003c6f43fba66fd02076ee09ba162c141023b1aa1682c6a21a"
+  }
+}
