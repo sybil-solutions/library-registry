@@ -1,0 +1,37 @@
+{
+  "id": "poems-of-william-blake",
+  "book": "poems-of-william-blake",
+  "title": "Poems of William Blake",
+  "author": "William Blake",
+  "translator": "",
+  "written": "1789–1794",
+  "pages": 120,
+  "parts": 50,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 82,
+  "cover": "assets/covers/poems-of-william-blake.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/574",
+  "license": "Public domain in the USA · Project Gutenberg #574",
+  "description": "William Blake's Songs of Innocence and of Experience, the appendix poem A Divine Image and The Book of Thel, in a collected edition with every poem as its own reading part.",
+  "downloadUrl": "",
+  "sourceSha256": "03cec24a183db2181efd2453347b74a6b9023ced13ce824cbdc10ada383e4f86",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #574. William Blake (1757–1827) and the editor of this edition are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "William Blake's Songs of Innocence and of Experience, the appendix poem A Divine Image and The Book of Thel, in a collected edition with every poem as its own reading part.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #574",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #574. William Blake (1757–1827) and the editor of this edition are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/574",
+  "artifactSha256": "405b3950cb0735f231b3b7c55e994db226673e68810c0eac2bcb896a5ba13925",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/574",
+    "revision": "",
+    "sha256": "03cec24a183db2181efd2453347b74a6b9023ced13ce824cbdc10ada383e4f86"
+  }
+}

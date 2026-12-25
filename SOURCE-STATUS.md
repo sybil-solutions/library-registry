@@ -70,6 +70,11 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Horla** — Guy de Maupassant: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/guy-de-maupassant/short-fiction/various-translators).
 - **The House on the Borderland** — William Hope Hodgson: Public domain in the USA · Project Gutenberg #10002; [Project Gutenberg #10002](https://www.gutenberg.org/ebooks/10002).
 - **A Hunger Artist** — Franz Kafka: Public-domain declaration by the translator, released October 2003; [https://www.kafka.org/translations/english/a-hunger-artist-transl-by-ian-johnston/](https://www.kafka.org/translations/english/a-hunger-artist-transl-by-ian-johnston/).
+- **The Gospel of the Birth of Mary** — Anonymous, trans. William Wake and others: Public domain in the USA · Project Gutenberg #6507; [Project Gutenberg #6507](https://www.gutenberg.org/ebooks/6507).
+- **The Gospel of Nicodemus** — Anonymous, trans. William Wake and others: Public domain in the USA · Project Gutenberg #6510; [Project Gutenberg #6510](https://www.gutenberg.org/ebooks/6510).
+- **Pistis Sophia** — Anonymous, trans. G. Horner: Public domain in the USA · Project Gutenberg #76266; [Project Gutenberg #76266](https://www.gutenberg.org/ebooks/76266).
+- **The Writings of the Apostolic Fathers** — Clement, Ignatius, Polycarp, Hermas and Papias, trans. Frederick Crombie: Public domain in the USA · Project Gutenberg #77576; [Project Gutenberg #77576](https://www.gutenberg.org/ebooks/77576).
+- **Poems of William Blake** — William Blake: Public domain in the USA · Project Gutenberg #574; [Project Gutenberg #574](https://www.gutenberg.org/ebooks/574).
 - **The Hymn of the Pearl** — Anonymous: Public domain in the USA; [http://www.gnosis.org/library/grs-mead/grsm_robeofglory.htm](http://www.gnosis.org/library/grs-mead/grsm_robeofglory.htm).
 - **The Idiot** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #2638; [Project Gutenberg #2638](https://www.gutenberg.org/ebooks/2638).
 - **The Imitation of Christ** — Thomas à Kempis: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/thomas-a-kempis/the-imitation-of-christ/william-benham).

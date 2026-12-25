@@ -1338,6 +1338,41 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #17650
 - **Coverage:** Preface, list of plates, chronological summary, Campbell’s life, every sonnet, canzone, sestina, ballata and madrigal, the Triumphs, index and footnotes (381 reading parts); 190,945 words.
 
+### The Gospel of the Birth of Mary — Anonymous
+
+- **Edition/translation:** English translation by Archbishop William Wake and other learned divines (The Suppressed Gospels and Epistles)
+- **Source:** [Project Gutenberg #6507](https://www.gutenberg.org/ebooks/6507)
+- **Licence:** Public domain in the USA · Project Gutenberg #6507
+- **Coverage:** Preface, all eight chapters and the editor’s references (10 reading parts); 5,112 words.
+
+### The Gospel of Nicodemus — Anonymous
+
+- **Edition/translation:** English translation by Archbishop William Wake and other learned divines (The Suppressed Gospels and Epistles)
+- **Source:** [Project Gutenberg #6510](https://www.gutenberg.org/ebooks/6510)
+- **Licence:** Public domain in the USA · Project Gutenberg #6510
+- **Coverage:** All twenty-two chapters and the editor’s references (23 reading parts); 14,683 words.
+
+### Pistis Sophia — Anonymous
+
+- **Edition/translation:** Literal English translation by G. Horner, with an introduction by Francis Legge (London: SPCK, 1924)
+- **Source:** [Project Gutenberg #76266](https://www.gutenberg.org/ebooks/76266)
+- **Licence:** Public domain in the USA · Project Gutenberg #76266
+- **Coverage:** Preface, introduction, all five documents and both indexes (9 reading parts); 120,702 words.
+
+### The Writings of the Apostolic Fathers — Clement, Ignatius, Polycarp, Hermas and Papias
+
+- **Edition/translation:** English translation by Frederick Crombie (Edinburgh: T. & T. Clark, 1870)
+- **Source:** [Project Gutenberg #77576](https://www.gutenberg.org/ebooks/77576)
+- **Licence:** Public domain in the USA · Project Gutenberg #77576
+- **Coverage:** Clement, Ignatius, Polycarp, the Shepherd of Hermas and Papias, with the editors’ notes and both indexes (44 reading parts); 154,177 words.
+
+### Poems of William Blake — William Blake
+
+- **Edition/translation:** English original (Songs of Innocence and of Experience, the appendix and The Book of Thel)
+- **Source:** [Project Gutenberg #574](https://www.gutenberg.org/ebooks/574)
+- **Licence:** Public domain in the USA · Project Gutenberg #574
+- **Coverage:** Every poem as its own reading part (50 reading parts); 6,686 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

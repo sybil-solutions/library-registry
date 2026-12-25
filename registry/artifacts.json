@@ -3234,6 +3234,31 @@
       }
     ]
   },
+  "pistis-sophia": {
+    "artifactSha256": "4f0f06c56ab15d6dcbd5859de2e29fe7288b077bd60334f0e5bc8c96f89a66e3",
+    "files": [
+      {
+        "path": "data/pistis-sophia/all.json",
+        "bytes": 672606,
+        "sha256": "756157fea7e41fb702d127587cb789f4145d4a62c8ffbad4d60b3294b206739d"
+      },
+      {
+        "path": "data/pistis-sophia/meta.json",
+        "bytes": 1813,
+        "sha256": "0f6b6eefc7ec6f4c05dbd6dacc372750a6a89f62a6b4cc3e454d1962076f0da4"
+      },
+      {
+        "path": "data/pistis-sophia/pistis-sophia.json",
+        "bytes": 670822,
+        "sha256": "0ed39cd6d107891ed25e6db3d6a1ab2bb1696059fac7ed7192fe96da34d65f7d"
+      },
+      {
+        "path": "assets/covers/pistis-sophia.jpg",
+        "bytes": 5418,
+        "sha256": "c3ad71840016a78bf910521abd5249647e6d0fa1b47241a5b30064d1f6f6ffcd"
+      }
+    ]
+  },
   "plays-by-chekhov-second-series": {
     "artifactSha256": "595bd7b9312c39a697d0a1f612306342fc59c1846d50801ec2e5a8a168d9c86c",
     "files": [
@@ -3256,6 +3281,31 @@
         "path": "assets/covers/plays-by-chekhov-second-series.jpg",
         "bytes": 16163,
         "sha256": "5feb059221b86ec4418c84498bdf015c6931911e5570622d9c03b0ade3a6ffb0"
+      }
+    ]
+  },
+  "poems-of-william-blake": {
+    "artifactSha256": "405b3950cb0735f231b3b7c55e994db226673e68810c0eac2bcb896a5ba13925",
+    "files": [
+      {
+        "path": "data/poems-of-william-blake/all.json",
+        "bytes": 53020,
+        "sha256": "c86d83a21a8e8266726a77ad2aad774e222cdf5e9a224a3745f175916bade9f7"
+      },
+      {
+        "path": "data/poems-of-william-blake/meta.json",
+        "bytes": 3155,
+        "sha256": "4b1ec40f4702280544aac9541e78bf9f0ed902cf7ded6646636cce52f2830829"
+      },
+      {
+        "path": "data/poems-of-william-blake/poems-of-william-blake.json",
+        "bytes": 49894,
+        "sha256": "89c42a340311f607688512eae36cf63208b1e2bb66108efc378a6d7d0b673527"
+      },
+      {
+        "path": "assets/covers/poems-of-william-blake.jpg",
+        "bytes": 14309,
+        "sha256": "cd21634973d3b8ac9c77c6cbf6573be2bd752fe7c9482e6488a54b15f18498bd"
       }
     ]
   },
@@ -4034,6 +4084,56 @@
       }
     ]
   },
+  "the-gospel-of-nicodemus": {
+    "artifactSha256": "007a4c121addbd8829cf4a5e14cefa10c31ef0c088fa8cd5e69fa3c99c020435",
+    "files": [
+      {
+        "path": "data/the-gospel-of-nicodemus/all.json",
+        "bytes": 86658,
+        "sha256": "e1b4412fe00dc67a6e877e29f59b86021ebbea32742c10e8567984ccb8435a3f"
+      },
+      {
+        "path": "data/the-gospel-of-nicodemus/meta.json",
+        "bytes": 2384,
+        "sha256": "56ad7d6cee33b08af0adc46fec3f7f3a932a88efc4ca93707a63c8bfbca1e182"
+      },
+      {
+        "path": "data/the-gospel-of-nicodemus/the-gospel-of-nicodemus.json",
+        "bytes": 84303,
+        "sha256": "a8ee5d9f04d3ae9a559dca2296f7306f44222a02c9d1172e5168bb9d143fe6bc"
+      },
+      {
+        "path": "assets/covers/the-gospel-of-nicodemus.jpg",
+        "bytes": 26741,
+        "sha256": "e7cf8b66dcd8f15c26af4423a9a51ed0379e1a09e32adf2b579980af47417180"
+      }
+    ]
+  },
+  "the-gospel-of-the-birth-of-mary": {
+    "artifactSha256": "650702c2ccb1b013918b75a09e796edeba157fd51633a9e5828d93a7430ad544",
+    "files": [
+      {
+        "path": "data/the-gospel-of-the-birth-of-mary/all.json",
+        "bytes": 32004,
+        "sha256": "b01f4ae1dce5abd9256388ed07c8ab370e9058d2d9fc1bbdb0b904ff719dcf3c"
+      },
+      {
+        "path": "data/the-gospel-of-the-birth-of-mary/meta.json",
+        "bytes": 1934,
+        "sha256": "ec9de3e5148935f785acda87da3d6edc61f91f193ba46c9f84a58cd0a8889cf1"
+      },
+      {
+        "path": "data/the-gospel-of-the-birth-of-mary/the-gospel-of-the-birth-of-mary.json",
+        "bytes": 30099,
+        "sha256": "9825c52f69917810e972fd594ed413723fe0e8448d001c909c43ad5d1b198aa5"
+      },
+      {
+        "path": "assets/covers/the-gospel-of-the-birth-of-mary.jpg",
+        "bytes": 26294,
+        "sha256": "471ed16c23e2a5947e592faa1a0932116b4537ce8e7ecf6000ecfdc17e208229"
+      }
+    ]
+  },
   "the-house-of-the-seven-gables": {
     "artifactSha256": "05d06faec59974498ed43205a38033dbc192fd8eefd5055b563dc574412c4e9d",
     "files": [
@@ -4381,6 +4481,31 @@
         "path": "assets/covers/the-turn-of-the-screw.jpg",
         "bytes": 3394885,
         "sha256": "004da7679f1757cb14b7b9ac3ffd626453de141664d548693ac7a535d079772e"
+      }
+    ]
+  },
+  "the-writings-of-the-apostolic-fathers": {
+    "artifactSha256": "6d142ed9c1c90a25208645aed6195f8f18ac9713fab935afd0c8135a2020ed76",
+    "files": [
+      {
+        "path": "data/the-writings-of-the-apostolic-fathers/all.json",
+        "bytes": 959262,
+        "sha256": "25fd968a750cc226721df33eddf7cfa1e2986a21db94e1db4e38cecaf871a21b"
+      },
+      {
+        "path": "data/the-writings-of-the-apostolic-fathers/meta.json",
+        "bytes": 3318,
+        "sha256": "8dd41f2775afb12ff1c0ef201c8dcf4833d19e0f076da93352d65eff2f6d704b"
+      },
+      {
+        "path": "data/the-writings-of-the-apostolic-fathers/the-writings-of-the-apostolic-fathers.json",
+        "bytes": 955974,
+        "sha256": "00d8415986a884c3019168f8e4733ee4996550b4ddca84a1fdfffa25fa22c52b"
+      },
+      {
+        "path": "assets/covers/the-writings-of-the-apostolic-fathers.jpg",
+        "bytes": 7420,
+        "sha256": "a86d568f4e51ffb205159a58bf121d2ba51f7161567a52750f669996da52a045"
       }
     ]
   },

@@ -2074,6 +2074,102 @@
         "Footnotes",
         "Voi, ch' ascoltate in rime sparse il suono."
       ]
+    },
+    {
+      "id": "the-gospel-of-the-birth-of-mary",
+      "title": "The Gospel of the Birth of Mary",
+      "author": "Anonymous",
+      "pages": 60,
+      "written": "c. 140",
+      "group": "ancient",
+      "rank": 94,
+      "translator": "William Wake and other learned divines",
+      "profile": "registry-v74-custom",
+      "description": "The apocryphal Gospel of the Birth of Mary in Archbishop William Wake’s English translation, complete with the preface and the editor’s references.",
+      "reason": "Short apocryphal gospel requested alongside The Hymn of the Pearl.",
+      "status": "accepted",
+      "expect": [
+        10,
+        "Preface",
+        "The Gospel of the Birth of Mary · Chapter VIII"
+      ]
+    },
+    {
+      "id": "the-gospel-of-nicodemus",
+      "title": "The Gospel of Nicodemus",
+      "author": "Anonymous",
+      "pages": 120,
+      "written": "c. 400",
+      "group": "ancient",
+      "rank": 95,
+      "translator": "William Wake and other learned divines",
+      "profile": "registry-v74-custom",
+      "description": "The apocryphal Gospel of Nicodemus, formerly called the Acts of Pontius Pilate, in Archbishop William Wake’s English translation, complete in all twenty-two chapters.",
+      "reason": "Short apocryphal gospel requested alongside The Hymn of the Pearl.",
+      "status": "accepted",
+      "expect": [
+        23,
+        "The Gospel of Nicodemus · Chapter I",
+        "The Gospel of Nicodemus · Chapter XXII"
+      ]
+    },
+    {
+      "id": "pistis-sophia",
+      "title": "Pistis Sophia",
+      "author": "Anonymous",
+      "pages": 340,
+      "written": "1924",
+      "group": "ancient",
+      "rank": 96,
+      "translator": "G. Horner, with an introduction by Francis Legge",
+      "profile": "registry-v74-custom",
+      "description": "The Gnostic Pistis Sophia in G. Horner’s literal English translation (SPCK, 1924) with Francis Legge’s introduction, complete with all five documents and both indexes.",
+      "reason": "The closest companion to The Hymn of the Pearl, in the same Gnostic tradition.",
+      "status": "accepted",
+      "expect": [
+        9,
+        "Preface",
+        "The Fifth Document",
+        "Index"
+      ]
+    },
+    {
+      "id": "the-writings-of-the-apostolic-fathers",
+      "title": "The Writings of the Apostolic Fathers",
+      "author": "Clement of Rome, Ignatius, Polycarp, Hermas and Papias",
+      "pages": 560,
+      "written": "1870",
+      "group": "ancient",
+      "rank": 97,
+      "translator": "Frederick Crombie",
+      "profile": "registry-v74-custom",
+      "description": "The 1870 T. & T. Clark edition of the Apostolic Fathers in Frederick Crombie’s translation, including the Shepherd of Hermas.",
+      "reason": "The earliest Christian writings outside the New Testament, including the Shepherd of Hermas.",
+      "status": "accepted",
+      "expect": [
+        44,
+        "Note by the Editors to Vol I",
+        "Index of Texts"
+      ]
+    },
+    {
+      "id": "poems-of-william-blake",
+      "title": "Poems of William Blake",
+      "author": "William Blake",
+      "pages": 120,
+      "written": "1789–1794",
+      "group": "classics",
+      "rank": 82,
+      "translator": "",
+      "profile": "registry-v74-custom",
+      "description": "William Blake’s Songs of Innocence and of Experience, the appendix poem A Divine Image and The Book of Thel, with every poem as its own reading part.",
+      "reason": "Blake’s lyric poems requested; the library already holds The Marriage of Heaven and Hell and The Book of Job illustrations.",
+      "status": "accepted",
+      "expect": [
+        50,
+        "Songs of Innocence · Introduction",
+        "Thel · IV"
+      ]
     }
   ],
   "accepted": [],

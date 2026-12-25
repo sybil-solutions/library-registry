@@ -1,0 +1,37 @@
+{
+  "id": "the-gospel-of-nicodemus",
+  "book": "the-gospel-of-nicodemus",
+  "title": "The Gospel of Nicodemus",
+  "author": "Anonymous",
+  "translator": "William Wake and other learned divines",
+  "written": "c. 400",
+  "pages": 120,
+  "parts": 23,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 95,
+  "cover": "assets/covers/the-gospel-of-nicodemus.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/6510",
+  "license": "Public domain in the USA · Project Gutenberg #6510",
+  "description": "The apocryphal Gospel of Nicodemus, formerly called the Acts of Pontius Pilate, in Archbishop William Wake's English translation from The Suppressed Gospels and Epistles, complete in all twenty-two chapters with the editor's references.",
+  "downloadUrl": "",
+  "sourceSha256": "8ca71c852d8f09eaf1a5170ae1747c279612418a3b2006002d6c800cd77a7e69",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #6510. Archbishop William Wake (1657–1737) and the other translators are long out of copyright; the apocryphal text itself is ancient. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "The apocryphal Gospel of Nicodemus, formerly called the Acts of Pontius Pilate, in Archbishop William Wake's English translation from The Suppressed Gospels and Epistles, complete in all twenty-two chapters with the editor's references.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #6510",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #6510. Archbishop William Wake (1657–1737) and the other translators are long out of copyright; the apocryphal text itself is ancient. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/6510",
+  "artifactSha256": "007a4c121addbd8829cf4a5e14cefa10c31ef0c088fa8cd5e69fa3c99c020435",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6510",
+    "revision": "",
+    "sha256": "8ca71c852d8f09eaf1a5170ae1747c279612418a3b2006002d6c800cd77a7e69"
+  }
+}

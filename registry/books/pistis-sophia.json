@@ -1,0 +1,37 @@
+{
+  "id": "pistis-sophia",
+  "book": "pistis-sophia",
+  "title": "Pistis Sophia",
+  "author": "Anonymous",
+  "translator": "G. Horner, with an introduction by Francis Legge",
+  "written": "1924",
+  "pages": 340,
+  "parts": 9,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 96,
+  "cover": "assets/covers/pistis-sophia.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/76266",
+  "license": "Public domain in the USA · Project Gutenberg #76266",
+  "description": "The Gnostic Pistis Sophia in G. Horner's literal English translation, published by the Society for Promoting Christian Knowledge in 1924 with Francis Legge's introduction, complete with the preface, the introduction, all five documents and both indexes.",
+  "downloadUrl": "",
+  "sourceSha256": "1efe42bc6ecf46b41d20b6209d92f4797e4833639634146540779cbdeba827f8",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #76266. The translation was published in London in 1924; G. Horner and Francis Legge (1872–1960) are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "The Gnostic Pistis Sophia in G. Horner's literal English translation, published by the Society for Promoting Christian Knowledge in 1924 with Francis Legge's introduction, complete with the preface, the introduction, all five documents and both indexes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #76266",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #76266. The translation was published in London in 1924; G. Horner and Francis Legge (1872–1960) are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/76266",
+  "artifactSha256": "4f0f06c56ab15d6dcbd5859de2e29fe7288b077bd60334f0e5bc8c96f89a66e3",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/76266",
+    "revision": "",
+    "sha256": "1efe42bc6ecf46b41d20b6209d92f4797e4833639634146540779cbdeba827f8"
+  }
+}

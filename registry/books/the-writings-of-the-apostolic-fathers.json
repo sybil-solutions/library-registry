@@ -1,0 +1,37 @@
+{
+  "id": "the-writings-of-the-apostolic-fathers",
+  "book": "the-writings-of-the-apostolic-fathers",
+  "title": "The Writings of the Apostolic Fathers",
+  "author": "Clement of Rome, Ignatius, Polycarp, Hermas and Papias",
+  "translator": "Frederick Crombie",
+  "written": "1870",
+  "pages": 560,
+  "parts": 44,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 97,
+  "cover": "assets/covers/the-writings-of-the-apostolic-fathers.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/77576",
+  "license": "Public domain in the USA · Project Gutenberg #77576",
+  "description": "The 1870 T. & T. Clark edition of the Apostolic Fathers in Frederick Crombie's translation: the First Epistle of Clement, the Epistles of Ignatius, the Epistle and Martyrdom of Polycarp, the Shepherd of Hermas and the fragments of Papias, with the editors' notes and both indexes.",
+  "downloadUrl": "",
+  "sourceSha256": "5cef11d737d7f5d65aa99f44ca2d8e967d725f3bed872960330e88c0905597a9",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #77576. The edition was published in Edinburgh in 1870; the translators and editors are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "The 1870 T. & T. Clark edition of the Apostolic Fathers in Frederick Crombie's translation: the First Epistle of Clement, the Epistles of Ignatius, the Epistle and Martyrdom of Polycarp, the Shepherd of Hermas and the fragments of Papias, with the editors' notes and both indexes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #77576",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #77576. The edition was published in Edinburgh in 1870; the translators and editors are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/77576",
+  "artifactSha256": "6d142ed9c1c90a25208645aed6195f8f18ac9713fab935afd0c8135a2020ed76",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/77576",
+    "revision": "",
+    "sha256": "5cef11d737d7f5d65aa99f44ca2d8e967d725f3bed872960330e88c0905597a9"
+  }
+}

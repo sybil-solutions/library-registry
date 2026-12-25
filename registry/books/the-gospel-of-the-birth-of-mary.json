@@ -1,0 +1,37 @@
+{
+  "id": "the-gospel-of-the-birth-of-mary",
+  "book": "the-gospel-of-the-birth-of-mary",
+  "title": "The Gospel of the Birth of Mary",
+  "author": "Anonymous",
+  "translator": "William Wake and other learned divines",
+  "written": "c. 140",
+  "pages": 60,
+  "parts": 10,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 94,
+  "cover": "assets/covers/the-gospel-of-the-birth-of-mary.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/6507",
+  "license": "Public domain in the USA · Project Gutenberg #6507",
+  "description": "The apocryphal Gospel of the Birth of Mary (the Protevangelium of James tradition), in Archbishop William Wake's English translation from The Suppressed Gospels and Epistles, complete with the preface and the editor's references.",
+  "downloadUrl": "",
+  "sourceSha256": "4b41ed59d94112b9bcf731987300eb2a6fc3d796a7eeb3733ac04b4cdd01b2a4",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #6507. Archbishop William Wake (1657–1737) and the other translators are long out of copyright; the apocryphal text itself is ancient. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "The apocryphal Gospel of the Birth of Mary (the Protevangelium of James tradition), in Archbishop William Wake's English translation from The Suppressed Gospels and Epistles, complete with the preface and the editor's references.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #6507",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #6507. Archbishop William Wake (1657–1737) and the other translators are long out of copyright; the apocryphal text itself is ancient. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/6507",
+  "artifactSha256": "650702c2ccb1b013918b75a09e796edeba157fd51633a9e5828d93a7430ad544",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/6507",
+    "revision": "",
+    "sha256": "4b41ed59d94112b9bcf731987300eb2a6fc3d796a7eeb3733ac04b4cdd01b2a4"
+  }
+}
