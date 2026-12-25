@@ -1415,6 +1415,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #13417
 - **Coverage:** All twenty-five stories, each its own reading part (25 reading parts); 63,036 words.
 
+### Master and Man — Leo Tolstoy
+
+- **Edition/translation:** English translation by Louise and Aylmer Maude
+- **Source:** [Project Gutenberg #986](https://www.gutenberg.org/ebooks/986)
+- **Licence:** Public domain in the USA · Project Gutenberg #986
+- **Coverage:** All ten chapters (10 reading parts); 19,143 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

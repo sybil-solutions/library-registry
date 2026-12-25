@@ -84,6 +84,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Idiot** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #2638; [Project Gutenberg #2638](https://www.gutenberg.org/ebooks/2638).
 - **The Imitation of Christ** — Thomas à Kempis: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/thomas-a-kempis/the-imitation-of-christ/william-benham).
 - **The Interior Castle** — Teresa of Ávila: Public domain in the USA; [https://bibliothecacatholica.com/work/interior-castle/](https://bibliothecacatholica.com/work/interior-castle/).
+- **Master and Man** — Leo Tolstoy, trans. Louise and Aylmer Maude: Public domain in the USA · Project Gutenberg #986; [Project Gutenberg #986](https://www.gutenberg.org/ebooks/986).
 - **The Death of Ivan Ilyich** — Leo Tolstoy: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators).
 - **Jane Eyre** — Charlotte Brontë: Public domain in the USA · CC0 edition contributions; [Public Domain Library](https://publicdomainlibrary.org/en/ebooks/jane-eyre).
 - **The Strange Case of Dr. Jekyll and Mr. Hyde** — Robert Louis Stevenson: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde).

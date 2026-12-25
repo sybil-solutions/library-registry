@@ -2288,6 +2288,26 @@
         "The Cook’s Wedding",
         "The Swedish Match"
       ]
+    },
+    {
+      "id": "master-and-man",
+      "title": "Master and Man",
+      "author": "Leo Tolstoy",
+      "pages": 120,
+      "written": "1895",
+      "group": "classics",
+      "rank": 85,
+      "translator": "Louise and Aylmer Maude",
+      "profile": "registry-v81-custom",
+      "description": "Leo Tolstoy’s 1895 story of the merchant Vasili Andreevich and his servant Nikita, caught in a blizzard, in Louise and Aylmer Maude’s translation, complete in all ten chapters.",
+      "reason": "Tolstoy’s late story absent beside The Death of Ivan Ilyich and the novels.",
+      "status": "accepted",
+      "expect": [
+        10,
+        "Chapter I",
+        "Chapter X",
+        "It happened in the ‘seventies in winter"
+      ]
     }
   ],
   "accepted": [],

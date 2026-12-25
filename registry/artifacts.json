@@ -2584,6 +2584,31 @@
       }
     ]
   },
+  "master-and-man": {
+    "artifactSha256": "53638698db7bb8ea4640d6d14b9de34c73c5c77fa047a3303870bc5249653cdd",
+    "files": [
+      {
+        "path": "data/master-and-man/all.json",
+        "bytes": 115440,
+        "sha256": "df33d17989599b583312d3bc6a9276c4803039b8f395fd1a0a7882b962e6e09b"
+      },
+      {
+        "path": "data/master-and-man/master-and-man.json",
+        "bytes": 113957,
+        "sha256": "23e255fa3cd9ce16d35c10279687ba1008799df58cebf8ecab0458c252b42548"
+      },
+      {
+        "path": "data/master-and-man/meta.json",
+        "bytes": 1513,
+        "sha256": "ed180bf73c736b57e81f01a85df3bcd65cca2d51c63f27df7dfb84ba1579ba77"
+      },
+      {
+        "path": "assets/covers/master-and-man.jpg",
+        "bytes": 13279,
+        "sha256": "c1a5f041496c511e1a99423efbadbbe8334ed0830eba5bbf54b5bde584a92014"
+      }
+    ]
+  },
   "meditations": {
     "artifactSha256": "fe4c5095ccab726f2b9fa1b36842f9f3634f3e085a5fe80ceb8402f1892c7efd",
     "files": [

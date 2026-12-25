@@ -1,0 +1,37 @@
+{
+  "id": "master-and-man",
+  "book": "master-and-man",
+  "title": "Master and Man",
+  "author": "Leo Tolstoy",
+  "translator": "Louise and Aylmer Maude",
+  "written": "1895",
+  "pages": 120,
+  "parts": 10,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 85,
+  "cover": "assets/covers/master-and-man.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/986",
+  "license": "Public domain in the USA · Project Gutenberg #986",
+  "description": "Leo Tolstoy’s 1895 story of the merchant Vasili Andreevich and his servant Nikita, caught in a blizzard on the way to a neighbouring town, in Louise and Aylmer Maude’s translation, complete in all ten chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "82ad5d54889f742bff4c804c8901140226fc3d1acef0ab3d932bc40988024f03",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #986. Tolstoy (1828–1910) and his translators Louise Maude (1855–1939) and Aylmer Maude (1858–1925) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Leo Tolstoy’s 1895 story of the merchant Vasili Andreevich and his servant Nikita, caught in a blizzard on the way to a neighbouring town, in Louise and Aylmer Maude’s translation, complete in all ten chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #986",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #986. Tolstoy (1828–1910) and his translators Louise Maude (1855–1939) and Aylmer Maude (1858–1925) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/986",
+  "artifactSha256": "53638698db7bb8ea4640d6d14b9de34c73c5c77fa047a3303870bc5249653cdd",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/986",
+    "revision": "",
+    "sha256": "82ad5d54889f742bff4c804c8901140226fc3d1acef0ab3d932bc40988024f03"
+  }
+}
