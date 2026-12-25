@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **180 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **181 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -153,6 +153,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Taras Bulba** — Nikolai Gogol: Public domain in the USA · Project Gutenberg #1197; [Project Gutenberg #1197](https://www.gutenberg.org/ebooks/1197).
 - **Notre-Dame de Paris** — Victor Hugo, translated by Isabel Florence Hapgood: Public domain in the USA · Project Gutenberg #2610; [Project Gutenberg #2610](https://www.gutenberg.org/ebooks/2610).
 - **Les Misérables** — Victor Hugo, translated by Isabel Florence Hapgood: Public domain in the USA · Project Gutenberg #135; [Project Gutenberg #135](https://www.gutenberg.org/ebooks/135).
+- **First Love, and Other Stories** — Ivan Turgenev, trans. Isabel Florence Hapgood: Public domain in the USA · Project Gutenberg #56878; [Project Gutenberg #56878](https://www.gutenberg.org/ebooks/56878).
 - **Virgin Soil** — Ivan Turgenev, translated by R. S. Townsend: Public domain in the USA · Project Gutenberg #2466; [Project Gutenberg #2466](https://www.gutenberg.org/ebooks/2466).
 - **Smoke** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #40813; [Project Gutenberg #40813](https://www.gutenberg.org/ebooks/40813).
 - **A House of Gentlefolk** — Ivan Turgenev, translated by Constance Garnett: Public domain in the USA · Project Gutenberg #5721; [Project Gutenberg #5721](https://www.gutenberg.org/ebooks/5721).

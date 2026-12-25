@@ -1,0 +1,37 @@
+{
+  "id": "first-love-and-other-stories",
+  "book": "first-love-and-other-stories",
+  "title": "First Love, and Other Stories",
+  "author": "Ivan Turgenev",
+  "translator": "Isabel Florence Hapgood",
+  "written": "1854–1866",
+  "pages": 300,
+  "parts": 66,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 76,
+  "cover": "assets/covers/first-love-and-other-stories.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/56878",
+  "license": "Public domain in the USA · Project Gutenberg #56878",
+  "description": "Isabel Florence Hapgood’s English translation of five Turgenev stories — First Love, A Correspondence, The Region of Dead Calm, It Is Enough and The Dog — complete with the translator’s preface and every numbered section.",
+  "downloadUrl": "",
+  "sourceSha256": "00ebceac89f041a81ec62dcd9606d7bfdd9c6b47ba67ebea64aaeb5e578f760e",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #56878. Turgenev (1818–1883) and his translator Isabel Florence Hapgood (1850–1928) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Isabel Florence Hapgood’s English translation of five Turgenev stories — First Love, A Correspondence, The Region of Dead Calm, It Is Enough and The Dog — complete with the translator’s preface and every numbered section.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #56878",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #56878. Turgenev (1818–1883) and his translator Isabel Florence Hapgood (1850–1928) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/56878",
+  "artifactSha256": "230435e42cad22369244094448160d6d6c62c8a725d4f72c650e1a3ac058e186",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/56878",
+    "revision": "",
+    "sha256": "00ebceac89f041a81ec62dcd9606d7bfdd9c6b47ba67ebea64aaeb5e578f760e"
+  }
+}

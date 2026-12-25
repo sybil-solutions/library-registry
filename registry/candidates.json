@@ -1849,6 +1849,27 @@
         "Chapter I — The Old Pyncheon Family",
         "Chapter XXI — The Departure"
       ]
+    },
+    {
+      "id": "first-love-and-other-stories",
+      "title": "First Love, and Other Stories",
+      "author": "Ivan Turgenev",
+      "pages": 300,
+      "written": "1854–1866",
+      "group": "classics",
+      "rank": 76,
+      "translator": "Isabel Florence Hapgood",
+      "profile": "registry-v63-custom",
+      "description": "Isabel Florence Hapgood’s English translation of five Turgenev stories — First Love, A Correspondence, The Region of Dead Calm, It Is Enough and The Dog — complete with the translator’s preface and every numbered section.",
+      "reason": "Turgenev’s best-known short works absent beside the five Turgenev novels already on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        66,
+        "Preface",
+        "First Love (1860)",
+        "The Dog (1866)",
+        "I was sixteen years old at the time"
+      ]
     }
   ],
   "accepted": [],

@@ -1479,6 +1479,31 @@
       }
     ]
   },
+  "first-love-and-other-stories": {
+    "artifactSha256": "230435e42cad22369244094448160d6d6c62c8a725d4f72c650e1a3ac058e186",
+    "files": [
+      {
+        "path": "data/first-love-and-other-stories/all.json",
+        "bytes": 485489,
+        "sha256": "f0a750e7d4db57f059e37e95d4319bfdfa948abb80582c53c48640649c76c44e"
+      },
+      {
+        "path": "data/first-love-and-other-stories/first-love-and-other-stories.json",
+        "bytes": 480551,
+        "sha256": "c4cb4a1f1aac012b210160d4fa3bebd293cffd95a0d3dcd52d319a0f55fd183c"
+      },
+      {
+        "path": "data/first-love-and-other-stories/meta.json",
+        "bytes": 4968,
+        "sha256": "6e9734cd7429edd3313d88645a09ea2afb696e29b6b785ee71926271de8684d1"
+      },
+      {
+        "path": "assets/covers/first-love-and-other-stories.jpg",
+        "bytes": 9894,
+        "sha256": "cc2508cf97ad255d97e12a2454c1d7bdc08b2709e46b71d72eb4258e459de82c"
+      }
+    ]
+  },
   "frankenstein": {
     "artifactSha256": "d053458f861f5cc82a499a8077f641f2ecf86c1f3e038b03836a569faef82578",
     "files": [
