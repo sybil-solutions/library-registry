@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **189 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **190 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1323,6 +1323,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #69566](https://www.gutenberg.org/ebooks/69566)
 - **Licence:** Public domain in the USA · Project Gutenberg #69566
 - **Coverage:** Index to the chapters, introduction, all chapters and the list of plates (184 reading parts); 129,898 words.
+
+### Barchester Towers — Anthony Trollope
+
+- **Edition/translation:** English original (1857)
+- **Source:** [Project Gutenberg #3409](https://www.gutenberg.org/ebooks/3409)
+- **Licence:** Public domain in the USA · Project Gutenberg #3409
+- **Coverage:** All fifty-three chapters (53 reading parts); 197,516 words.
 
 ## Typefaces
 

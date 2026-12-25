@@ -249,6 +249,31 @@
       }
     ]
   },
+  "barchester-towers": {
+    "artifactSha256": "350c3d15dd39bb228266f52936cc1e52ae5aebe82f88a2795dc713a483ca1178",
+    "files": [
+      {
+        "path": "data/barchester-towers/all.json",
+        "bytes": 1145842,
+        "sha256": "9086c8b8c5f1c14f20aedd6c735816d261d33e5432070b1bc4a2a32ffd0edd6b"
+      },
+      {
+        "path": "data/barchester-towers/barchester-towers.json",
+        "bytes": 1141778,
+        "sha256": "94ba9f0d05d5d0a69d4eb2f8d3b8e4510267965a690c43034606e0149722613f"
+      },
+      {
+        "path": "data/barchester-towers/meta.json",
+        "bytes": 4095,
+        "sha256": "404e4c32605bd7794089c92acbcc4491ba7155109f62d9630367195484992778"
+      },
+      {
+        "path": "assets/covers/barchester-towers.jpg",
+        "bytes": 13381,
+        "sha256": "44f15434f79b4a390e65c10804d40d4095c123b679d7d3c009a3434d920a71cf"
+      }
+    ]
+  },
   "beyond-good-and-evil": {
     "artifactSha256": "3b40aee1dfb7278be1b4cb767c33f1ac9b02bf43e625b6f28f2e9a4d717b1be8",
     "files": [

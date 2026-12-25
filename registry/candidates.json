@@ -2033,6 +2033,26 @@
         "Chapter I",
         "Plates"
       ]
+    },
+    {
+      "id": "barchester-towers",
+      "title": "Barchester Towers",
+      "author": "Anthony Trollope",
+      "pages": 560,
+      "written": "1857",
+      "group": "classics",
+      "rank": 80,
+      "translator": "",
+      "profile": "registry-v72-custom",
+      "description": "Anthony Trollope’s 1857 Barsetshire novel of the fight over the vacant bishopric of Barchester, with Mrs. Proudie, Mr. Slope, the Archdeacon Grantly and Mr. Harding, complete in all fifty-three chapters.",
+      "reason": "The central Barsetshire novel absent beside the Victorian shelf of Dickens, Eliot, Thackeray, Collins and James.",
+      "status": "accepted",
+      "expect": [
+        53,
+        "Chapter I — Who Will Be the New Bishop?",
+        "Chapter LIII — Conclusion",
+        "In the latter days of July"
+      ]
     }
   ],
   "accepted": [],

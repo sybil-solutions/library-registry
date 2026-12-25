@@ -1,0 +1,37 @@
+{
+  "id": "barchester-towers",
+  "book": "barchester-towers",
+  "title": "Barchester Towers",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1857",
+  "pages": 560,
+  "parts": 53,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 80,
+  "cover": "assets/covers/barchester-towers.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3409",
+  "license": "Public domain in the USA · Project Gutenberg #3409",
+  "description": "Anthony Trollope’s 1857 Barsetshire novel of the fight over the vacant bishopric of Barchester, with Mrs. Proudie, Mr. Slope, the Archdeacon Grantly and Mr. Harding, complete in all fifty-three chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "8a06e7a5600d754bc2ef0e423ad3aa3e3e4f499fc6cfc58a0ea925e692a2071e",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3409. Anthony Trollope (1815–1882) published Barchester Towers in 1857; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope’s 1857 Barsetshire novel of the fight over the vacant bishopric of Barchester, with Mrs. Proudie, Mr. Slope, the Archdeacon Grantly and Mr. Harding, complete in all fifty-three chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3409",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3409. Anthony Trollope (1815–1882) published Barchester Towers in 1857; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3409",
+  "artifactSha256": "350c3d15dd39bb228266f52936cc1e52ae5aebe82f88a2795dc713a483ca1178",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3409",
+    "revision": "",
+    "sha256": "8a06e7a5600d754bc2ef0e423ad3aa3e3e4f499fc6cfc58a0ea925e692a2071e"
+  }
+}
