@@ -3984,6 +3984,31 @@
       }
     ]
   },
+  "the-house-with-the-mezzanine": {
+    "artifactSha256": "4c691cdce17b69df0293a1a52e939b6ea01a18b087c681ff5388a706b3bbfd05",
+    "files": [
+      {
+        "path": "data/the-house-with-the-mezzanine/all.json",
+        "bytes": 362537,
+        "sha256": "e53571bdaceff83015dbc7a6c40c86095cec5a51dd3dad7392348e0107613b1e"
+      },
+      {
+        "path": "data/the-house-with-the-mezzanine/meta.json",
+        "bytes": 1763,
+        "sha256": "f292256b8085004930029eb95cfa9636818fc8b9c79c964e0e535bda0966ea06"
+      },
+      {
+        "path": "data/the-house-with-the-mezzanine/the-house-with-the-mezzanine.json",
+        "bytes": 360803,
+        "sha256": "91f6c2c4883f5e17ee27995c181b460119ca739cb5b42efe4334bb80fa2f2942"
+      },
+      {
+        "path": "assets/covers/the-house-with-the-mezzanine.jpg",
+        "bytes": 19551,
+        "sha256": "1a3fe36df5ee26613fa9674675a33e3d61191b8bc3d6189f710301d7f7ce19c5"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [

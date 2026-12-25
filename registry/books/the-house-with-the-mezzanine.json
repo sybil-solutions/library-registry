@@ -1,0 +1,37 @@
+{
+  "id": "the-house-with-the-mezzanine",
+  "book": "the-house-with-the-mezzanine",
+  "title": "The House with the Mezzanine and Other Stories",
+  "author": "Anton Chekhov",
+  "translator": "S. S. Koteliansky and Gilbert Cannan",
+  "written": "1917",
+  "pages": 300,
+  "parts": 7,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 78,
+  "cover": "assets/covers/the-house-with-the-mezzanine.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/27411",
+  "license": "Public domain in the USA · Project Gutenberg #27411",
+  "description": "Seven Chekhov stories in the 1917 Koteliansky and Cannan translation — The House with the Mezzanine, Typhus, Gooseberries, In Exile, The Lady with the Toy Dog, Goussiev and My Life — complete as published by Charles Scribner’s Sons.",
+  "downloadUrl": "",
+  "sourceSha256": "319668a2a7ce17a4419925fb2034796fa91ee6db0542ba50cedbb0ac1deb200c",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #27411. The translation was published in New York in 1917; Chekhov (1860–1904), S. S. Koteliansky (1880–1955) and Gilbert Cannan (1884–1955) are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Seven Chekhov stories in the 1917 Koteliansky and Cannan translation — The House with the Mezzanine, Typhus, Gooseberries, In Exile, The Lady with the Toy Dog, Goussiev and My Life — complete as published by Charles Scribner’s Sons.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #27411",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #27411. The translation was published in New York in 1917; Chekhov (1860–1904), S. S. Koteliansky (1880–1955) and Gilbert Cannan (1884–1955) are out of copyright, and Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/27411",
+  "artifactSha256": "4c691cdce17b69df0293a1a52e939b6ea01a18b087c681ff5388a706b3bbfd05",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/27411",
+    "revision": "",
+    "sha256": "319668a2a7ce17a4419925fb2034796fa91ee6db0542ba50cedbb0ac1deb200c"
+  }
+}

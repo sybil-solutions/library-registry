@@ -1951,6 +1951,26 @@
         "Chapter XXVIII — The Breaking of the Storm",
         "Adam Salton sauntered into the Empire Club"
       ]
+    },
+    {
+      "id": "the-house-with-the-mezzanine",
+      "title": "The House with the Mezzanine and Other Stories",
+      "author": "Anton Chekhov",
+      "pages": 300,
+      "written": "1917",
+      "group": "classics",
+      "rank": 78,
+      "translator": "S. S. Koteliansky and Gilbert Cannan",
+      "profile": "registry-v68-custom",
+      "description": "Seven Chekhov stories in the 1917 Koteliansky and Cannan translation — The House with the Mezzanine, Typhus, Gooseberries, In Exile, The Lady with the Toy Dog, Goussiev and My Life — complete as published by Charles Scribner’s Sons.",
+      "reason": "Chekhov’s late stories in a public-domain English translation absent beside The Duel, The Black Monk and The Witch and Other Stories.",
+      "status": "accepted",
+      "expect": [
+        7,
+        "The House with the Mezzanine",
+        "My Life",
+        "Doomed by fate to permanent idleness"
+      ]
     }
   ],
   "accepted": [],
