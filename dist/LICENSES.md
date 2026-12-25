@@ -1380,6 +1380,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #13969
 - **Coverage:** All seven chapters (7 reading parts); 65,852 words.
 
+### The Night Land — William Hope Hodgson
+
+- **Edition/translation:** English original (1912)
+- **Source:** [Project Gutenberg #10662](https://www.gutenberg.org/ebooks/10662)
+- **Licence:** Public domain in the USA · Project Gutenberg #10662
+- **Coverage:** The opening prose-poem and all seventeen chapters (18 reading parts); 196,985 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

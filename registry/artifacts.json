@@ -4359,6 +4359,31 @@
       }
     ]
   },
+  "the-night-land": {
+    "artifactSha256": "b652ee0358b4a25644259bda291d34e9583e354924e95989908f7e2638f22899",
+    "files": [
+      {
+        "path": "data/the-night-land/all.json",
+        "bytes": 1024836,
+        "sha256": "37d1e031d91fb8fff4ad8d140f637ef8fd228731e9517364e3eb17ce56c3c5e8"
+      },
+      {
+        "path": "data/the-night-land/meta.json",
+        "bytes": 2030,
+        "sha256": "e24608aabaa4c06fee364ff4ffb07fab2dea5b43b82ac98ad5050535b5690b15"
+      },
+      {
+        "path": "data/the-night-land/the-night-land.json",
+        "bytes": 1022837,
+        "sha256": "984a805bb016a069b8ee82c66757ab4019cab6fb778683e85bc3db568bb52942"
+      },
+      {
+        "path": "assets/covers/the-night-land.jpg",
+        "bytes": 11435,
+        "sha256": "fee5bd4ec51f049d28ba0e94839b4d673bf7160e269c6d8b71c15e4539020253"
+      }
+    ]
+  },
   "the-old-english-baron": {
     "artifactSha256": "8cef6db5e220b54602503e644afacfbefd71555b807b8c9ca08ecc61dbe20afc",
     "files": [

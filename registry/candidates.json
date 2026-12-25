@@ -2190,6 +2190,26 @@
         "Chapter VII",
         "There was a glow in the sky"
       ]
+    },
+    {
+      "id": "the-night-land",
+      "title": "The Night Land",
+      "author": "William Hope Hodgson",
+      "pages": 640,
+      "written": "1912",
+      "group": "dark",
+      "rank": 56,
+      "translator": "",
+      "profile": "registry-v76-custom",
+      "description": "William Hope Hodgson’s 1912 vision of the Last Redoubt and of X’s long journey through the Night Land to find Mirdath, complete in all seventeen chapters.",
+      "reason": "Hodgson’s great weird novel absent beside The House on the Borderland.",
+      "status": "accepted",
+      "expect": [
+        18,
+        "The Dreams That Are Only Dreams",
+        "Chapter I — Mirdath the Beautiful",
+        "Chapter XVII — The Love Days"
+      ]
     }
   ],
   "accepted": [],
