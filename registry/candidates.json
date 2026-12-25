@@ -2249,6 +2249,26 @@
         "No. 1 — The Gateway of the Monster",
         "No. 6 — The Thing Invisible"
       ]
+    },
+    {
+      "id": "what-is-art",
+      "title": "What Is Art?",
+      "author": "Leo Tolstoy",
+      "pages": 380,
+      "written": "1897",
+      "group": "classics",
+      "rank": 83,
+      "translator": "Aylmer Maude",
+      "profile": "registry-v79-custom",
+      "description": "Leo Tolstoy’s 1897 essay on the nature and purpose of art, in Aylmer Maude’s English translation, complete with the introduction, preface, twenty chapters, appendices and footnotes.",
+      "reason": "Tolstoy’s major theoretical work absent beside A Confession and the novels.",
+      "status": "accepted",
+      "expect": [
+        28,
+        "Introduction",
+        "What Is Art?",
+        "Footnotes"
+      ]
     }
   ],
   "accepted": [],

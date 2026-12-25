@@ -1401,6 +1401,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #10832
 - **Coverage:** All six Carnacki stories (6 reading parts); 53,801 words.
 
+### What Is Art? — Leo Tolstoy
+
+- **Edition/translation:** English translation by Aylmer Maude (1897 essay)
+- **Source:** [Project Gutenberg #64908](https://www.gutenberg.org/ebooks/64908)
+- **Licence:** Public domain in the USA · Project Gutenberg #64908
+- **Coverage:** Introduction, author’s preface, all twenty chapters, the four appendices and the footnotes (28 reading parts); 76,148 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

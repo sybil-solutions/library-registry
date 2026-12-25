@@ -5,6 +5,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 ## Complete local editions
 
 - **1 Enoch** — Multiple authors: Public domain in the USA; [https://www.gutenberg.org/ebooks/77935](https://www.gutenberg.org/ebooks/77935).
+- **What Is Art?** — Leo Tolstoy, trans. Aylmer Maude: Public domain in the USA · Project Gutenberg #64908; [Project Gutenberg #64908](https://www.gutenberg.org/ebooks/64908).
 - **A Confession** — Leo Tolstoy: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/leo-tolstoy/a-confession/aylmer-maude).
 - **The Aeneid** — Virgil: Public domain in the USA · Project Gutenberg #228; [Project Gutenberg #228](https://www.gutenberg.org/ebooks/228).
 - **The Analects of Confucius** — Confucius: Public domain in the USA · Project Gutenberg #3330; [Project Gutenberg #3330](https://www.gutenberg.org/ebooks/3330).

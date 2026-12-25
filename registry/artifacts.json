@@ -5009,6 +5009,31 @@
       }
     ]
   },
+  "what-is-art": {
+    "artifactSha256": "540ed21bc2f8d210e1e0158876aa45f1ad37c515fe58010a3e85bbe5efc5973b",
+    "files": [
+      {
+        "path": "data/what-is-art/all.json",
+        "bytes": 471267,
+        "sha256": "5d522b76f387c7cea7ebe52302031787674bb0568375db9e9256f09e5fde76d7"
+      },
+      {
+        "path": "data/what-is-art/meta.json",
+        "bytes": 1851,
+        "sha256": "f1f72f2c990a7136b0024f5200def21b6039976e8aa57cb42413865149e50e87"
+      },
+      {
+        "path": "data/what-is-art/what-is-art.json",
+        "bytes": 469446,
+        "sha256": "86d7d45453986eb0ce948e6d7fa80a7c05ec70c9457c3de18c8b81530423e052"
+      },
+      {
+        "path": "assets/covers/what-is-art.jpg",
+        "bytes": 7165,
+        "sha256": "ba558ea4cc60504510ec379b34b2d806f4d0183c3ce7abeff3c025933b23b451"
+      }
+    ]
+  },
   "when-demons-surface-preview": {
     "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
     "files": [

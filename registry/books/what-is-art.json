@@ -1,0 +1,37 @@
+{
+  "id": "what-is-art",
+  "book": "what-is-art",
+  "title": "What Is Art?",
+  "author": "Leo Tolstoy",
+  "translator": "Aylmer Maude",
+  "written": "1897",
+  "pages": 380,
+  "parts": 28,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 83,
+  "cover": "assets/covers/what-is-art.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/64908",
+  "license": "Public domain in the USA · Project Gutenberg #64908",
+  "description": "Leo Tolstoy’s 1897 essay on the nature and purpose of art, in Aylmer Maude’s English translation, complete with the introduction, the author’s preface, all twenty chapters, the appendices of translated French verse and the footnotes.",
+  "downloadUrl": "",
+  "sourceSha256": "8fec5aa6c6c37a155ed1dbe19b8d217722f4b52817ffb3b328cd231a7fd91c97",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #64908. Tolstoy (1828–1910) and his translator Aylmer Maude (1858–1925) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Leo Tolstoy’s 1897 essay on the nature and purpose of art, in Aylmer Maude’s English translation, complete with the introduction, the author’s preface, all twenty chapters, the appendices of translated French verse and the footnotes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #64908",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #64908. Tolstoy (1828–1910) and his translator Aylmer Maude (1858–1925) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/64908",
+  "artifactSha256": "540ed21bc2f8d210e1e0158876aa45f1ad37c515fe58010a3e85bbe5efc5973b",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/64908",
+    "revision": "",
+    "sha256": "8fec5aa6c6c37a155ed1dbe19b8d217722f4b52817ffb3b328cd231a7fd91c97"
+  }
+}
