@@ -1,0 +1,37 @@
+{
+  "id": "the-aspern-papers",
+  "book": "the-aspern-papers",
+  "title": "The Aspern Papers",
+  "author": "Henry James",
+  "translator": "",
+  "written": "1888",
+  "pages": 180,
+  "parts": 9,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 52,
+  "cover": "assets/covers/the-aspern-papers.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/211",
+  "license": "Public domain in the USA · Project Gutenberg #211",
+  "description": "Henry James’s 1888 novella of an editor who travels to Venice to pry the letters of the dead poet Jeffrey Aspern from his aged mistress and her niece, complete in all nine chapters, following the first American book edition of 1888.",
+  "downloadUrl": "",
+  "sourceSha256": "2512ea4bb8fe5f2dab3f37a5836bcb52f5a00dbeda7ae8fe3249883a6d5360d8",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #211. Henry James (1843–1916) published The Aspern Papers in 1888; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Henry James’s 1888 novella of an editor who travels to Venice to pry the letters of the dead poet Jeffrey Aspern from his aged mistress and her niece, complete in all nine chapters, following the first American book edition of 1888.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #211",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #211. Henry James (1843–1916) published The Aspern Papers in 1888; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/211",
+  "artifactSha256": "700fd279ba4ad07f164821dce6068b969cc61ca1de9beb226e748a5a8b48c984",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/211",
+    "revision": "",
+    "sha256": "2512ea4bb8fe5f2dab3f37a5836bcb52f5a00dbeda7ae8fe3249883a6d5360d8"
+  }
+}

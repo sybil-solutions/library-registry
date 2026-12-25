@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **182 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **183 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1274,6 +1274,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #5182](https://www.gutenberg.org/ebooks/5182)
 - **Licence:** Public domain in the USA · Project Gutenberg #5182
 - **Coverage:** Author’s preface and the complete narrative (2 reading parts; the source carries no chapter divisions); 54,924 words.
+
+### The Aspern Papers — Henry James
+
+- **Edition/translation:** English original (1888), first American book edition
+- **Source:** [Project Gutenberg #211](https://www.gutenberg.org/ebooks/211)
+- **Licence:** Public domain in the USA · Project Gutenberg #211
+- **Coverage:** All nine chapters (9 reading parts); 38,792 words.
 
 ## Typefaces
 

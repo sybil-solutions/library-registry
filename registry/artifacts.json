@@ -3859,6 +3859,31 @@
       }
     ]
   },
+  "the-aspern-papers": {
+    "artifactSha256": "700fd279ba4ad07f164821dce6068b969cc61ca1de9beb226e748a5a8b48c984",
+    "files": [
+      {
+        "path": "data/the-aspern-papers/all.json",
+        "bytes": 222094,
+        "sha256": "02796b1351d654381a833eb6e41b2c5b93c5ed4524a1852c5eb46ec411378ff2"
+      },
+      {
+        "path": "data/the-aspern-papers/meta.json",
+        "bytes": 1471,
+        "sha256": "9acbdd1c70edd5ec36bddebf5df9f4029279f710c8bb5a1962ff9ff04758fa25"
+      },
+      {
+        "path": "data/the-aspern-papers/the-aspern-papers.json",
+        "bytes": 220652,
+        "sha256": "cfb14ded94936386ed3bcf131feeed93a8f8a02d7df829c1089155bd7c6f120d"
+      },
+      {
+        "path": "assets/covers/the-aspern-papers.jpg",
+        "bytes": 12748,
+        "sha256": "1db1958f632b17991a2e89b2b1c3a4b666ddf24bdd2c2ca02f809098e093e4d7"
+      }
+    ]
+  },
   "the-castle-of-otranto": {
     "artifactSha256": "bd1f4843c3de69d6bffdac94f5bfba890b3dfa33d454669ff80920e1762a95e3",
     "files": [

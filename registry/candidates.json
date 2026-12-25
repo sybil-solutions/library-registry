@@ -1890,6 +1890,26 @@
         "The Old English Baron",
         "In the minority of Henry the Sixth"
       ]
+    },
+    {
+      "id": "the-aspern-papers",
+      "title": "The Aspern Papers",
+      "author": "Henry James",
+      "pages": 180,
+      "written": "1888",
+      "group": "dark",
+      "rank": 52,
+      "translator": "",
+      "profile": "registry-v65-custom",
+      "description": "Henry James’s 1888 novella of an editor who travels to Venice to pry the letters of the dead poet Jeffrey Aspern from his aged mistress and her niece, complete in all nine chapters, following the first American book edition of 1888.",
+      "reason": "Henry James’s Venice novella absent beside The Turn of the Screw on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        9,
+        "Chapter I",
+        "Chapter IX",
+        "I had taken Mrs. Prest into my confidence"
+      ]
     }
   ],
   "accepted": [],
