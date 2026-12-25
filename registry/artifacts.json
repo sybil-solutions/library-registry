@@ -929,6 +929,31 @@
       }
     ]
   },
+  "dante-and-de-monarchia": {
+    "artifactSha256": "d2578c2637ffae692c4051609a04b464b30746dcdb68b3d422150ec8bc703a7a",
+    "files": [
+      {
+        "path": "data/dante-and-de-monarchia/all.json",
+        "bytes": 449248,
+        "sha256": "9fcc8b75ba77997d121e2affe2d3523a37d0e9d78765a9f665b8a86b481c11ea"
+      },
+      {
+        "path": "data/dante-and-de-monarchia/dante-and-de-monarchia.json",
+        "bytes": 447611,
+        "sha256": "a2d960e9036ef629067b9552bee8200108c4cd7ddcbba2c75cf7de5002585ed7"
+      },
+      {
+        "path": "data/dante-and-de-monarchia/meta.json",
+        "bytes": 1666,
+        "sha256": "147c641834b45f97c22c1abc912e5c5b047cd10bab0a789388e54a3c3404af3b"
+      },
+      {
+        "path": "assets/covers/dante-and-de-monarchia.jpg",
+        "bytes": 25812,
+        "sha256": "6f861364108128c56947998e7e6311cb2c818998f3b21c232887a389fcc78c3e"
+      }
+    ]
+  },
   "dark-night-soul": {
     "artifactSha256": "c66892c04e49612c26d1b15849a20448c36d6904de8855c5c6902578e7eb0e8e",
     "files": [

@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **183 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **184 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1281,6 +1281,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #211](https://www.gutenberg.org/ebooks/211)
 - **Licence:** Public domain in the USA · Project Gutenberg #211
 - **Coverage:** All nine chapters (9 reading parts); 38,792 words.
+
+### Dante: An Essay, with a Translation of De Monarchia — R. W. Church
+
+- **Edition/translation:** R. W. Church’s essay (1878) with F. J. Church’s English translation of Dante’s De Monarchia
+- **Source:** [Project Gutenberg #33896](https://www.gutenberg.org/ebooks/33896)
+- **Licence:** Public domain in the USA · Project Gutenberg #33896
+- **Coverage:** Notice, the essay, all three books of De Monarchia, its contents and the footnotes (7 reading parts); 72,278 words.
 
 ## Typefaces
 

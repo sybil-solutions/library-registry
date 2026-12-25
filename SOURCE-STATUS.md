@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **183 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **184 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -41,6 +41,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Dhammapada** — Gautama Buddha: Public domain in the USA · Project Gutenberg #2017; [Project Gutenberg #2017](https://www.gutenberg.org/ebooks/2017).
 - **The Didache** — Charles H. Hoole: Public domain in the USA · 1894; [https://www.earlychristianwritings.com/text/didache-hoole.html](https://www.earlychristianwritings.com/text/didache-hoole.html).
 - **The Epistle to Diognetus** — Anonymous: Public domain in the USA · Project Gutenberg #77576; [https://www.gutenberg.org/ebooks/77576](https://www.gutenberg.org/ebooks/77576).
+- **Dante: An Essay, with a Translation of De Monarchia** — R. W. Church, trans. F. J. Church: Public domain in the USA · Project Gutenberg #33896; [Project Gutenberg #33896](https://www.gutenberg.org/ebooks/33896).
 - **The Divine Comedy** — Dante Alighieri: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow).
 - **The Divine Names** — Pseudo-Dionysius: Public domain in the USA; [https://katholikon.org/dionysius-the-areopagite/divine-names](https://katholikon.org/dionysius-the-areopagite/divine-names).
 - **The Picture of Dorian Gray** — Oscar Wilde: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray).

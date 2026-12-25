@@ -1,0 +1,37 @@
+{
+  "id": "dante-and-de-monarchia",
+  "book": "dante-and-de-monarchia",
+  "title": "Dante: An Essay, with a Translation of De Monarchia",
+  "author": "R. W. Church",
+  "translator": "F. J. Church",
+  "written": "1878",
+  "pages": 320,
+  "parts": 7,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 77,
+  "cover": "assets/covers/dante-and-de-monarchia.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/33896",
+  "license": "Public domain in the USA · Project Gutenberg #33896",
+  "description": "Richard William Church’s essay on Dante, with Francis J. Church’s English translation of Dante’s De Monarchia in three books, complete with the author’s notice, the essay, the translation, its contents and the footnotes.",
+  "downloadUrl": "",
+  "sourceSha256": "022ef1f8a2203f5f7a6b01161a0814f1fdfa57a29a1452a6a813ad0d15f3d5c4",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #33896. R. W. Church (1815–1890) and F. J. Church are out of copyright, as is Dante (1265–1321); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Richard William Church’s essay on Dante, with Francis J. Church’s English translation of Dante’s De Monarchia in three books, complete with the author’s notice, the essay, the translation, its contents and the footnotes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #33896",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #33896. R. W. Church (1815–1890) and F. J. Church are out of copyright, as is Dante (1265–1321); Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/33896",
+  "artifactSha256": "d2578c2637ffae692c4051609a04b464b30746dcdb68b3d422150ec8bc703a7a",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/33896",
+    "revision": "",
+    "sha256": "022ef1f8a2203f5f7a6b01161a0814f1fdfa57a29a1452a6a813ad0d15f3d5c4"
+  }
+}

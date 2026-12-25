@@ -1910,6 +1910,27 @@
         "Chapter IX",
         "I had taken Mrs. Prest into my confidence"
       ]
+    },
+    {
+      "id": "dante-and-de-monarchia",
+      "title": "Dante: An Essay, with a Translation of De Monarchia",
+      "author": "R. W. Church",
+      "pages": 320,
+      "written": "1878",
+      "group": "classics",
+      "rank": 77,
+      "translator": "F. J. Church",
+      "profile": "registry-v66-custom",
+      "description": "Richard William Church’s essay on Dante, with Francis J. Church’s English translation of Dante’s De Monarchia in three books, complete with the author’s notice, the essay, the translation, its contents and the footnotes.",
+      "reason": "Dante’s political treatise in English absent beside The Divine Comedy and La Vita Nuova.",
+      "status": "accepted",
+      "expect": [
+        7,
+        "Notice",
+        "Dante: An Essay",
+        "De Monarchia · Book I",
+        "Footnotes"
+      ]
     }
   ],
   "accepted": [],
