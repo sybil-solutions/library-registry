@@ -634,6 +634,31 @@
       }
     ]
   },
+  "carnacki-the-ghost-finder": {
+    "artifactSha256": "25d5f7d33b6cb6877380776816919df377ff9ea9316557156bf0811af0d530ba",
+    "files": [
+      {
+        "path": "data/carnacki-the-ghost-finder/all.json",
+        "bytes": 303219,
+        "sha256": "71e5894d5c5f9de5286cd0088fe7e5abd1c66249704cc6c7d04feff518b44df6"
+      },
+      {
+        "path": "data/carnacki-the-ghost-finder/carnacki-the-ghost-finder.json",
+        "bytes": 301519,
+        "sha256": "3fb43c4f66d1593ca4971b68df633a1442011764765ff3246de5745206c87557"
+      },
+      {
+        "path": "data/carnacki-the-ghost-finder/meta.json",
+        "bytes": 1729,
+        "sha256": "18bbf0bf1c317a448d54f7bb4254e2f02f40c3ba3bf53245f070bf75582fe93e"
+      },
+      {
+        "path": "assets/covers/carnacki-the-ghost-finder.jpg",
+        "bytes": 10548,
+        "sha256": "2e0530554f6819e5e2bd2443565db92272159dd21d3c582fc290aecc05fb02c1"
+      }
+    ]
+  },
   "castle-of-otranto": {
     "artifactSha256": "23daedff207bf7fc65064c42949cd3f18a07d6a99d3bb0e0597d1d2f147cc72a",
     "files": [

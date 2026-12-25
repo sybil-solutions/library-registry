@@ -1394,6 +1394,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #10542
 - **Coverage:** Dedication poem and all seventeen chapters (18 reading parts); 60,139 words.
 
+### Carnacki, the Ghost Finder — William Hope Hodgson
+
+- **Edition/translation:** English original (1913)
+- **Source:** [Project Gutenberg #10832](https://www.gutenberg.org/ebooks/10832)
+- **Licence:** Public domain in the USA · Project Gutenberg #10832
+- **Coverage:** All six Carnacki stories (6 reading parts); 53,801 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

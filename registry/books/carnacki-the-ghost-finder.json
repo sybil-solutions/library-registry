@@ -1,0 +1,37 @@
+{
+  "id": "carnacki-the-ghost-finder",
+  "book": "carnacki-the-ghost-finder",
+  "title": "Carnacki, the Ghost Finder",
+  "author": "William Hope Hodgson",
+  "translator": "",
+  "written": "1913",
+  "pages": 260,
+  "parts": 6,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 58,
+  "cover": "assets/covers/carnacki-the-ghost-finder.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10832",
+  "license": "Public domain in the USA · Project Gutenberg #10832",
+  "description": "William Hope Hodgson’s six Carnacki stories — The Gateway of the Monster, The House Among the Laurels, The Whistling Room, The Horse of the Invisible, The Searcher of the End House and The Thing Invisible — told by his friend Dodgson, complete as collected.",
+  "downloadUrl": "",
+  "sourceSha256": "1b705ad898ca6512046ca4e1d6f523e316f256079ecf8e8d3b4f2958b09e0580",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10832. William Hope Hodgson (1877–1918) published Carnacki, the Ghost Finder in 1913; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "William Hope Hodgson’s six Carnacki stories — The Gateway of the Monster, The House Among the Laurels, The Whistling Room, The Horse of the Invisible, The Searcher of the End House and The Thing Invisible — told by his friend Dodgson, complete as collected.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10832",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10832. William Hope Hodgson (1877–1918) published Carnacki, the Ghost Finder in 1913; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10832",
+  "artifactSha256": "25d5f7d33b6cb6877380776816919df377ff9ea9316557156bf0811af0d530ba",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10832",
+    "revision": "",
+    "sha256": "1b705ad898ca6512046ca4e1d6f523e316f256079ecf8e8d3b4f2958b09e0580"
+  }
+}

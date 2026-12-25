@@ -69,6 +69,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Heart of Darkness** — Joseph Conrad: Public domain in the USA · CC0 edition contributions; [Public Domain Library](https://publicdomainlibrary.org/en/ebooks/heart-of-darkness).
 - **The Heavenly Christmas Tree** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #40745; [https://www.gutenberg.org/ebooks/40745](https://www.gutenberg.org/ebooks/40745).
 - **The Horla** — Guy de Maupassant: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/guy-de-maupassant/short-fiction/various-translators).
+- **Carnacki, the Ghost Finder** — William Hope Hodgson: Public domain in the USA · Project Gutenberg #10832; [Project Gutenberg #10832](https://www.gutenberg.org/ebooks/10832).
 - **The Boats of the "Glen Carrig"** — William Hope Hodgson: Public domain in the USA · Project Gutenberg #10542; [Project Gutenberg #10542](https://www.gutenberg.org/ebooks/10542).
 - **The Night Land** — William Hope Hodgson: Public domain in the USA · Project Gutenberg #10662; [Project Gutenberg #10662](https://www.gutenberg.org/ebooks/10662).
 - **The House on the Borderland** — William Hope Hodgson: Public domain in the USA · Project Gutenberg #10002; [Project Gutenberg #10002](https://www.gutenberg.org/ebooks/10002).

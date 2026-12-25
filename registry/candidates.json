@@ -2230,6 +2230,25 @@
         "Chapter I",
         "Chapter XVII"
       ]
+    },
+    {
+      "id": "carnacki-the-ghost-finder",
+      "title": "Carnacki, the Ghost Finder",
+      "author": "William Hope Hodgson",
+      "pages": 260,
+      "written": "1913",
+      "group": "dark",
+      "rank": 58,
+      "translator": "",
+      "profile": "registry-v78-custom",
+      "description": "William Hope Hodgson’s six Carnacki stories, told by his friend Dodgson, complete as collected.",
+      "reason": "Hodgson’s ghost-investigator stories absent beside his three novels already on the dark shelf.",
+      "status": "accepted",
+      "expect": [
+        6,
+        "No. 1 — The Gateway of the Monster",
+        "No. 6 — The Thing Invisible"
+      ]
     }
   ],
   "accepted": [],
