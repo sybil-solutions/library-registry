@@ -2406,6 +2406,26 @@
         "Chapter I · I",
         "Chapter XIV · II"
       ]
+    },
+    {
+      "id": "the-centaur",
+      "title": "The Centaur",
+      "author": "Algernon Blackwood",
+      "pages": 380,
+      "written": "1911",
+      "group": "dark",
+      "rank": 62,
+      "translator": "",
+      "profile": "registry-v87-custom",
+      "description": "Algernon Blackwood’s 1911 novel of Terence O’Malley and the elemental forces behind the world, complete with the epigraphs and all forty-six chapters.",
+      "reason": "Blackwood’s novel absent beside The Willows, The Empty House and The Human Chord.",
+      "status": "accepted",
+      "expect": [
+        47,
+        "Epigraph",
+        "Chapter I",
+        "Chapter XLVI"
+      ]
     }
   ],
   "accepted": [],

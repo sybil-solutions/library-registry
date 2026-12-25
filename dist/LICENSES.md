@@ -1457,6 +1457,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #11988
 - **Coverage:** All fourteen chapters with their numbered sections (51 reading parts); 58,252 words.
 
+### The Centaur — Algernon Blackwood
+
+- **Edition/translation:** English original (1911)
+- **Source:** [Project Gutenberg #9964](https://www.gutenberg.org/ebooks/9964)
+- **Licence:** Public domain in the USA · Project Gutenberg #9964
+- **Coverage:** Epigraphs and all forty-six chapters (47 reading parts); 90,295 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

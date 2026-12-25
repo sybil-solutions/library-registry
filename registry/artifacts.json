@@ -4109,6 +4109,31 @@
       }
     ]
   },
+  "the-centaur": {
+    "artifactSha256": "f9fcbabe0cc394f0eabff3b4085ce1fd68a2b1661e88b1eb7afc218cc9a5bb45",
+    "files": [
+      {
+        "path": "data/the-centaur/all.json",
+        "bytes": 555734,
+        "sha256": "9dd62f5b998a936643541305ab42120754d9ac702ca9bc37391b4c73a6fbcb31"
+      },
+      {
+        "path": "data/the-centaur/meta.json",
+        "bytes": 2025,
+        "sha256": "ebaa62d422258a9de1624d9bda51833496a804b430cea09ad51f0f94ec0b5ef6"
+      },
+      {
+        "path": "data/the-centaur/the-centaur.json",
+        "bytes": 553739,
+        "sha256": "40d3d9dd890769851b2e3a2217b8f56f6a5a729b4d2b849562c78d70e2914e14"
+      },
+      {
+        "path": "assets/covers/the-centaur.jpg",
+        "bytes": 11510,
+        "sha256": "63048f83bf1eb17abbb76728ffd3402e7aa1321a1ab6613f826156c5b9e75a91"
+      }
+    ]
+  },
   "the-cooks-wedding-and-other-stories": {
     "artifactSha256": "f34ab5c90e5b22cda5932f99e3400e6c6af4cf15f2dda8aa00bf5329d5f08987",
     "files": [

@@ -1,0 +1,37 @@
+{
+  "id": "the-centaur",
+  "book": "the-centaur",
+  "title": "The Centaur",
+  "author": "Algernon Blackwood",
+  "translator": "",
+  "written": "1911",
+  "pages": 380,
+  "parts": 47,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 62,
+  "cover": "assets/covers/the-centaur.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/9964",
+  "license": "Public domain in the USA · Project Gutenberg #9964",
+  "description": "Algernon Blackwood's 1911 novel of Terence O'Malley, who sees the elemental forces behind the surface of the world and is drawn towards a mountain that hides the secret of his own nature, complete with the epigraphs and all forty-six chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "950820bb538a63a8190c9a62068b597eecbb410d66c4a66fd60a2032a9c2619e",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #9964. Algernon Blackwood (1869–1951) published The Centaur in 1911; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Algernon Blackwood's 1911 novel of Terence O'Malley, who sees the elemental forces behind the surface of the world and is drawn towards a mountain that hides the secret of his own nature, complete with the epigraphs and all forty-six chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #9964",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #9964. Algernon Blackwood (1869–1951) published The Centaur in 1911; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/9964",
+  "artifactSha256": "f9fcbabe0cc394f0eabff3b4085ce1fd68a2b1661e88b1eb7afc218cc9a5bb45",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9964",
+    "revision": "",
+    "sha256": "950820bb538a63a8190c9a62068b597eecbb410d66c4a66fd60a2032a9c2619e"
+  }
+}
