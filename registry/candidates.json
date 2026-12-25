@@ -1931,6 +1931,26 @@
         "De Monarchia · Book I",
         "Footnotes"
       ]
+    },
+    {
+      "id": "the-lair-of-the-white-worm",
+      "title": "The Lair of the White Worm",
+      "author": "Bram Stoker",
+      "pages": 280,
+      "written": "1911",
+      "group": "dark",
+      "rank": 53,
+      "translator": "",
+      "profile": "registry-v67-custom",
+      "description": "Bram Stoker’s 1911 horror novel of the giant prehistoric worm that coils beneath Diana’s Grove in Derbyshire, and of Adam Salton’s attempt to destroy it, complete in all twenty-eight chapters.",
+      "reason": "Stoker’s late horror novel absent beside Dracula on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        28,
+        "Chapter I — Adam Salton Arrives",
+        "Chapter XXVIII — The Breaking of the Storm",
+        "Adam Salton sauntered into the Empire Club"
+      ]
     }
   ],
   "accepted": [],

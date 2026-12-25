@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **184 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **185 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1288,6 +1288,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #33896](https://www.gutenberg.org/ebooks/33896)
 - **Licence:** Public domain in the USA · Project Gutenberg #33896
 - **Coverage:** Notice, the essay, all three books of De Monarchia, its contents and the footnotes (7 reading parts); 72,278 words.
+
+### The Lair of the White Worm — Bram Stoker
+
+- **Edition/translation:** English original (1911), transcribed from the W. Foulsham & Co. edition
+- **Source:** [Project Gutenberg #1188](https://www.gutenberg.org/ebooks/1188)
+- **Licence:** Public domain in the USA · Project Gutenberg #1188
+- **Coverage:** All twenty-eight chapters (28 reading parts); 55,079 words.
 
 ## Typefaces
 

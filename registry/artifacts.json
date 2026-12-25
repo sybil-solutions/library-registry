@@ -4009,6 +4009,31 @@
       }
     ]
   },
+  "the-lair-of-the-white-worm": {
+    "artifactSha256": "d7a6af427e5f48fd5db4c11162d4fcbd59239b7bb266d94c8c522a931183758a",
+    "files": [
+      {
+        "path": "data/the-lair-of-the-white-worm/all.json",
+        "bytes": 323365,
+        "sha256": "dbdcb66f7f94c95bb557abe75bc6e5d8b9c59969d35469590f030c4cd1e80192"
+      },
+      {
+        "path": "data/the-lair-of-the-white-worm/meta.json",
+        "bytes": 2363,
+        "sha256": "107db1ff68f56b2f415408321ddfb2879a4cb3eee101c9eb06fe39f35cd3c510"
+      },
+      {
+        "path": "data/the-lair-of-the-white-worm/the-lair-of-the-white-worm.json",
+        "bytes": 321032,
+        "sha256": "ec3a5a4e49cbd73ff6048e1f42f88eb04bb4871f10c41ea6f29652eb742f953a"
+      },
+      {
+        "path": "assets/covers/the-lair-of-the-white-worm.jpg",
+        "bytes": 13149,
+        "sha256": "1f4cd4794a6483f60542606a259fa843aaefacbf75926637e6773ccc0b8a77c3"
+      }
+    ]
+  },
   "the-man-who-laughs": {
     "artifactSha256": "953d3a81fd188f7c9bdcf5544bfe38ea6f6e427005be399bef00a69c5e0bfa5b",
     "files": [

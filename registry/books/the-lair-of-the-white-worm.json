@@ -1,0 +1,37 @@
+{
+  "id": "the-lair-of-the-white-worm",
+  "book": "the-lair-of-the-white-worm",
+  "title": "The Lair of the White Worm",
+  "author": "Bram Stoker",
+  "translator": "",
+  "written": "1911",
+  "pages": 280,
+  "parts": 28,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 53,
+  "cover": "assets/covers/the-lair-of-the-white-worm.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1188",
+  "license": "Public domain in the USA · Project Gutenberg #1188",
+  "description": "Bram Stoker’s 1911 horror novel of the giant prehistoric worm that coils beneath Diana’s Grove in Derbyshire, and of Adam Salton’s attempt to destroy it, complete in all twenty-eight chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "9fe96dd26e36806d9aaf85ea82ef1767a6fde2f02cc57f6f0ed8474b6795697f",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1188. Bram Stoker (1847–1912) published The Lair of the White Worm in 1911; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Bram Stoker’s 1911 horror novel of the giant prehistoric worm that coils beneath Diana’s Grove in Derbyshire, and of Adam Salton’s attempt to destroy it, complete in all twenty-eight chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1188",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1188. Bram Stoker (1847–1912) published The Lair of the White Worm in 1911; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1188",
+  "artifactSha256": "d7a6af427e5f48fd5db4c11162d4fcbd59239b7bb266d94c8c522a931183758a",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1188",
+    "revision": "",
+    "sha256": "9fe96dd26e36806d9aaf85ea82ef1767a6fde2f02cc57f6f0ed8474b6795697f"
+  }
+}
