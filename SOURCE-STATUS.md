@@ -64,6 +64,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Golden Key** — George MacDonald: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/george-macdonald/short-fiction).
 - **The Grand Inquisitor** — Fyodor Dostoevsky: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/fyodor-dostoevsky/the-brothers-karamazov/constance-garnett).
 - **Great Expectations** — Charles Dickens: Public domain in the USA · Project Gutenberg #1400; [Project Gutenberg #1400](https://www.gutenberg.org/ebooks/1400).
+- **The Hill of Dreams** — Arthur Machen: Public domain in the USA · Project Gutenberg #13969; [Project Gutenberg #13969](https://www.gutenberg.org/ebooks/13969).
 - **The Great God Pan** — Arthur Machen: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/arthur-machen/short-fiction).
 - **Heart of Darkness** — Joseph Conrad: Public domain in the USA · CC0 edition contributions; [Public Domain Library](https://publicdomainlibrary.org/en/ebooks/heart-of-darkness).
 - **The Heavenly Christmas Tree** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #40745; [https://www.gutenberg.org/ebooks/40745](https://www.gutenberg.org/ebooks/40745).

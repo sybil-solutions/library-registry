@@ -1,0 +1,37 @@
+{
+  "id": "the-hill-of-dreams",
+  "book": "the-hill-of-dreams",
+  "title": "The Hill of Dreams",
+  "author": "Arthur Machen",
+  "translator": "",
+  "written": "1907",
+  "pages": 220,
+  "parts": 7,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 55,
+  "cover": "assets/covers/the-hill-of-dreams.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/13969",
+  "license": "Public domain in the USA · Project Gutenberg #13969",
+  "description": "Arthur Machen’s 1907 novel of Lucian Taylor, the young writer who withdraws to an ancient hill in Wales and is drawn into a dream-world of the old gods, complete in all seven chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "1cfe47866399d84e955b8ebf185027c58a5788d5aa3f8e9e98e363b24adf8c64",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #13969. Arthur Machen (1863–1947) published The Hill of Dreams in 1907; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Arthur Machen’s 1907 novel of Lucian Taylor, the young writer who withdraws to an ancient hill in Wales and is drawn into a dream-world of the old gods, complete in all seven chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #13969",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #13969. Arthur Machen (1863–1947) published The Hill of Dreams in 1907; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/13969",
+  "artifactSha256": "fd69f83369b60adc4a91af986682bdec3b36848a2844ea4ac63aaf7f16bf98a3",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/13969",
+    "revision": "",
+    "sha256": "1cfe47866399d84e955b8ebf185027c58a5788d5aa3f8e9e98e363b24adf8c64"
+  }
+}

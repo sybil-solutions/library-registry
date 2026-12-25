@@ -2170,6 +2170,26 @@
         "Songs of Innocence · Introduction",
         "Thel · IV"
       ]
+    },
+    {
+      "id": "the-hill-of-dreams",
+      "title": "The Hill of Dreams",
+      "author": "Arthur Machen",
+      "pages": 220,
+      "written": "1907",
+      "group": "dark",
+      "rank": 55,
+      "translator": "",
+      "profile": "registry-v75-custom",
+      "description": "Arthur Machen’s 1907 novel of Lucian Taylor, the young writer who withdraws to an ancient hill in Wales and is drawn into a dream-world of the old gods, complete in all seven chapters.",
+      "reason": "Machen’s central novel absent beside The Great God Pan and The White People on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        7,
+        "Chapter I",
+        "Chapter VII",
+        "There was a glow in the sky"
+      ]
     }
   ],
   "accepted": [],

@@ -4134,6 +4134,31 @@
       }
     ]
   },
+  "the-hill-of-dreams": {
+    "artifactSha256": "fd69f83369b60adc4a91af986682bdec3b36848a2844ea4ac63aaf7f16bf98a3",
+    "files": [
+      {
+        "path": "data/the-hill-of-dreams/all.json",
+        "bytes": 375837,
+        "sha256": "2ffec3e822f0771d5ca1dc8783cf98c6b116275527e077d8315b6a16309dbdc3"
+      },
+      {
+        "path": "data/the-hill-of-dreams/meta.json",
+        "bytes": 1369,
+        "sha256": "8166d30b2bc4d7b10c7df506c3f244d6effa06448aaae7fa2db0c7d69a623a0c"
+      },
+      {
+        "path": "data/the-hill-of-dreams/the-hill-of-dreams.json",
+        "bytes": 374497,
+        "sha256": "66a18db33977877f13e5d15be4c1d8b25dbc7e98018607fc22f873e3467213bd"
+      },
+      {
+        "path": "assets/covers/the-hill-of-dreams.jpg",
+        "bytes": 20984,
+        "sha256": "973ac2f3da4700ae69ca1fa3b9e1ad3c93a88e0f706199d81ae5b6b2b402a7d3"
+      }
+    ]
+  },
   "the-house-of-the-seven-gables": {
     "artifactSha256": "05d06faec59974498ed43205a38033dbc192fd8eefd5055b563dc574412c4e9d",
     "files": [

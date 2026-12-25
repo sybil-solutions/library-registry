@@ -1373,6 +1373,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #574
 - **Coverage:** Every poem as its own reading part (50 reading parts); 6,686 words.
 
+### The Hill of Dreams — Arthur Machen
+
+- **Edition/translation:** English original (1907)
+- **Source:** [Project Gutenberg #13969](https://www.gutenberg.org/ebooks/13969)
+- **Licence:** Public domain in the USA · Project Gutenberg #13969
+- **Coverage:** All seven chapters (7 reading parts); 65,852 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.
