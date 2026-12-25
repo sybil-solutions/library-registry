@@ -1450,6 +1450,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #14471
 - **Coverage:** All ten ghost stories, with the three parts of The Strange Adventures of a Private Secretary in New York (12 reading parts); 66,093 words.
 
+### The Human Chord — Algernon Blackwood
+
+- **Edition/translation:** English original (1910)
+- **Source:** [Project Gutenberg #11988](https://www.gutenberg.org/ebooks/11988)
+- **Licence:** Public domain in the USA · Project Gutenberg #11988
+- **Coverage:** All fourteen chapters with their numbered sections (51 reading parts); 58,252 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

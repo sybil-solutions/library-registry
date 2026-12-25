@@ -4384,6 +4384,31 @@
       }
     ]
   },
+  "the-human-chord": {
+    "artifactSha256": "d9c89566987be8a08a61a2ce275b7b5911402a411d42a663091e8421a178d582",
+    "files": [
+      {
+        "path": "data/the-human-chord/all.json",
+        "bytes": 355568,
+        "sha256": "05ac51656a82bf8e9b972b7ca22d92d3bc1dbca302a3485994df57e32dcaad89"
+      },
+      {
+        "path": "data/the-human-chord/meta.json",
+        "bytes": 2317,
+        "sha256": "62c0a5de2f2545ad705aa965e5b914694a70c6b7648e12737ba486838ada2d63"
+      },
+      {
+        "path": "data/the-human-chord/the-human-chord.json",
+        "bytes": 353281,
+        "sha256": "2252c46b928a932dbf4d2fcd40e703f2ba06c3deba8cbea0656ac9181e4e4d17"
+      },
+      {
+        "path": "assets/covers/the-human-chord.jpg",
+        "bytes": 13006,
+        "sha256": "73fe1b75764bd13e8b03796f2e31f9d40b47b887432d9bd90eb663a4dee34480"
+      }
+    ]
+  },
   "the-iliad": {
     "artifactSha256": "9f83919e5a2ada5e43080efe7f861894fd77abe2960e45d8f53f0f87ec2712a2",
     "files": [

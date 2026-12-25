@@ -2387,6 +2387,25 @@
         "The Empty House",
         "Skeleton Lake: An Episode in Camp"
       ]
+    },
+    {
+      "id": "the-human-chord",
+      "title": "The Human Chord",
+      "author": "Algernon Blackwood",
+      "pages": 280,
+      "written": "1910",
+      "group": "dark",
+      "rank": 61,
+      "translator": "",
+      "profile": "registry-v86-custom",
+      "description": "Algernon Blackwood’s 1910 novel of Philip Skale and the lost language of creation, complete in all fourteen chapters.",
+      "reason": "Blackwood’s novel absent beside The Willows and The Empty House on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        51,
+        "Chapter I · I",
+        "Chapter XIV · II"
+      ]
     }
   ],
   "accepted": [],

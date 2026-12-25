@@ -1,0 +1,37 @@
+{
+  "id": "the-human-chord",
+  "book": "the-human-chord",
+  "title": "The Human Chord",
+  "author": "Algernon Blackwood",
+  "translator": "",
+  "written": "1910",
+  "pages": 280,
+  "parts": 51,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 61,
+  "cover": "assets/covers/the-human-chord.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/11988",
+  "license": "Public domain in the USA · Project Gutenberg #11988",
+  "description": "Algernon Blackwood's 1910 novel of the retired minister Philip Skale, who discovers that the true language of creation was lost at Babel and that he can speak the names of things into being, complete in all fourteen chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "de3c30d424c115d10d53cd158f24642ee7abccb90c73d9bb809b784fb0be2576",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #11988. Algernon Blackwood (1869–1951) published The Human Chord in 1910; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Algernon Blackwood's 1910 novel of the retired minister Philip Skale, who discovers that the true language of creation was lost at Babel and that he can speak the names of things into being, complete in all fourteen chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #11988",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #11988. Algernon Blackwood (1869–1951) published The Human Chord in 1910; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/11988",
+  "artifactSha256": "d9c89566987be8a08a61a2ce275b7b5911402a411d42a663091e8421a178d582",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/11988",
+    "revision": "",
+    "sha256": "de3c30d424c115d10d53cd158f24642ee7abccb90c73d9bb809b784fb0be2576"
+  }
+}

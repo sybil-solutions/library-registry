@@ -146,6 +146,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Where Love Is, God Is** — Leo Tolstoy: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators).
 - **White Nights** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #36034; [Project Gutenberg #36034](https://www.gutenberg.org/ebooks/36034).
 - **The White People** — Arthur Machen: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/arthur-machen/short-fiction).
+- **The Human Chord** — Algernon Blackwood: Public domain in the USA · Project Gutenberg #11988; [Project Gutenberg #11988](https://www.gutenberg.org/ebooks/11988).
 - **The Empty House and Other Ghost Stories** — Algernon Blackwood: Public domain in the USA · Project Gutenberg #14471; [Project Gutenberg #14471](https://www.gutenberg.org/ebooks/14471).
 - **The Willows** — Algernon Blackwood: Public domain in the USA; [https://www.gutenberg.org/ebooks/11438](https://www.gutenberg.org/ebooks/11438).
 - **The Bet, and Other Stories** — Anton Chekhov, trans. S. S. Koteliansky and J. M. Murry: Public domain in the USA · Project Gutenberg #55283; [Project Gutenberg #55283](https://www.gutenberg.org/ebooks/55283).
