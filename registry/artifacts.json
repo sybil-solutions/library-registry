@@ -5084,6 +5084,31 @@
       }
     ]
   },
+  "what-men-live-by-and-other-tales": {
+    "artifactSha256": "d840a9036adad90d1068558662c6f2c41e09b094bf6487a42c2e9117e9fa8f58",
+    "files": [
+      {
+        "path": "data/what-men-live-by-and-other-tales/all.json",
+        "bytes": 104669,
+        "sha256": "e8d8b8a1644adbce87a582ce06243a15c6d1851af37cc0ba2c683375d6dc4d6c"
+      },
+      {
+        "path": "data/what-men-live-by-and-other-tales/meta.json",
+        "bytes": 2189,
+        "sha256": "d8ce8e4d39623387d1bedb54cab7e4fdab3aa80572291307c03218ba743aa6e4"
+      },
+      {
+        "path": "data/what-men-live-by-and-other-tales/what-men-live-by-and-other-tales.json",
+        "bytes": 102510,
+        "sha256": "83ddbc90a0b57acc7ce7aaad44f956bbe71f62cf04d226a6fac51f9f83c9f8a3"
+      },
+      {
+        "path": "assets/covers/what-men-live-by-and-other-tales.jpg",
+        "bytes": 15064,
+        "sha256": "eff52da58f510123d6c80d03b1c381983ce04b5643919caf6df4ad61a9838531"
+      }
+    ]
+  },
   "when-demons-surface-preview": {
     "artifactSha256": "e5d6f12477a7a8c94babc5672e33f72a68b01ad02326ab44ba4e9fe433f3a170",
     "files": [

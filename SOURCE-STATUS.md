@@ -141,6 +141,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Cossacks** — Leo Tolstoy, trans. Louise and Aylmer Maude: Public domain in the USA · Project Gutenberg #4761; [Project Gutenberg #4761](https://www.gutenberg.org/ebooks/4761).
 - **War and Peace** — Leo Tolstoy: Public domain in the USA · Project Gutenberg #2600; [Project Gutenberg #2600](https://www.gutenberg.org/ebooks/2600).
 - **The War of the Worlds** — H. G. Wells: Public domain in the USA · Project Gutenberg #36; [Project Gutenberg #36](https://www.gutenberg.org/ebooks/36).
+- **What Men Live By, and Other Tales** — Leo Tolstoy, trans. Aylmer Maude: Public domain in the USA · Project Gutenberg #6157; [Project Gutenberg #6157](https://www.gutenberg.org/ebooks/6157).
 - **Where Love Is, God Is** — Leo Tolstoy: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators).
 - **White Nights** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #36034; [Project Gutenberg #36034](https://www.gutenberg.org/ebooks/36034).
 - **The White People** — Arthur Machen: Public-domain source text · CC0 edition contributions; [Standard Ebooks](https://standardebooks.org/ebooks/arthur-machen/short-fiction).

@@ -2308,6 +2308,26 @@
         "Chapter X",
         "It happened in the ‘seventies in winter"
       ]
+    },
+    {
+      "id": "what-men-live-by-and-other-tales",
+      "title": "What Men Live By, and Other Tales",
+      "author": "Leo Tolstoy",
+      "pages": 140,
+      "written": "1885–1895",
+      "group": "classics",
+      "rank": 86,
+      "translator": "Aylmer Maude",
+      "profile": "registry-v82-custom",
+      "description": "Four Tolstoy tales in Aylmer Maude’s translation — What Men Live By, Three Questions, The Coffee-House of Surat and How Much Land Does a Man Need? — complete with every numbered section and the closing notes.",
+      "reason": "Tolstoy’s short parables absent beside the Maude translations already on the shelf; no tale overlaps an existing entry.",
+      "status": "accepted",
+      "expect": [
+        24,
+        "What Men Live By · I",
+        "How Much Land Does a Man Need? · IX",
+        "Notes"
+      ]
     }
   ],
   "accepted": [],
