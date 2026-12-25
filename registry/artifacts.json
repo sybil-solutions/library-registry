@@ -3984,6 +3984,31 @@
       }
     ]
   },
+  "the-boats-of-the-glen-carrig": {
+    "artifactSha256": "1df8d798a663632399fe7594b97909891d93cd8df52c75321eb436b185e9a1e6",
+    "files": [
+      {
+        "path": "data/the-boats-of-the-glen-carrig/all.json",
+        "bytes": 319876,
+        "sha256": "d035539535f82b10444da06da8421566eeb39654e271b797ead294460143fb5b"
+      },
+      {
+        "path": "data/the-boats-of-the-glen-carrig/meta.json",
+        "bytes": 1722,
+        "sha256": "c15fd260be3be138826dd4482dd70eeece04c357bc65f0798dc6a362c21f7af3"
+      },
+      {
+        "path": "data/the-boats-of-the-glen-carrig/the-boats-of-the-glen-carrig.json",
+        "bytes": 318184,
+        "sha256": "ea32b1d78b5eb970c61c055f7e287d9a1b1f145fa00269198f2d36af97b318f7"
+      },
+      {
+        "path": "assets/covers/the-boats-of-the-glen-carrig.jpg",
+        "bytes": 14112,
+        "sha256": "0cdc88641e6a7240719bdf7e261bc749550d20ec1a91d6f434409efd3c770bed"
+      }
+    ]
+  },
   "the-castle-of-otranto": {
     "artifactSha256": "bd1f4843c3de69d6bffdac94f5bfba890b3dfa33d454669ff80920e1762a95e3",
     "files": [

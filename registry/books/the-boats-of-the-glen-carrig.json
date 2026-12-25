@@ -1,0 +1,37 @@
+{
+  "id": "the-boats-of-the-glen-carrig",
+  "book": "the-boats-of-the-glen-carrig",
+  "title": "The Boats of the \"Glen Carrig\"",
+  "author": "William Hope Hodgson",
+  "translator": "",
+  "written": "1907",
+  "pages": 260,
+  "parts": 18,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 57,
+  "cover": "assets/covers/the-boats-of-the-glen-carrig.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10542",
+  "license": "Public domain in the USA · Project Gutenberg #10542",
+  "description": "William Hope Hodgson’s 1907 novel, the narrative of John Harden, sole survivor of the wrecked Glen Carrig, who is swept into a sea of monstrous islands and haunted weed, complete with the dedication poem and all seventeen chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "1e9aac6b367019a7222c63786e9ee1569e5cea0b637bbce957172cef0f2f44c5",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10542. William Hope Hodgson (1877–1918) published The Boats of the Glen Carrig in 1907; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "William Hope Hodgson’s 1907 novel, the narrative of John Harden, sole survivor of the wrecked Glen Carrig, who is swept into a sea of monstrous islands and haunted weed, complete with the dedication poem and all seventeen chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10542",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10542. William Hope Hodgson (1877–1918) published The Boats of the Glen Carrig in 1907; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10542",
+  "artifactSha256": "1df8d798a663632399fe7594b97909891d93cd8df52c75321eb436b185e9a1e6",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10542",
+    "revision": "",
+    "sha256": "1e9aac6b367019a7222c63786e9ee1569e5cea0b637bbce957172cef0f2f44c5"
+  }
+}

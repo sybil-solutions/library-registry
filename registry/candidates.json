@@ -2210,6 +2210,26 @@
         "Chapter I — Mirdath the Beautiful",
         "Chapter XVII — The Love Days"
       ]
+    },
+    {
+      "id": "the-boats-of-the-glen-carrig",
+      "title": "The Boats of the \"Glen Carrig\"",
+      "author": "William Hope Hodgson",
+      "pages": 260,
+      "written": "1907",
+      "group": "dark",
+      "rank": 57,
+      "translator": "",
+      "profile": "registry-v77-custom",
+      "description": "William Hope Hodgson’s 1907 novel, the narrative of John Harden, sole survivor of the wrecked Glen Carrig, complete with the dedication poem and all seventeen chapters.",
+      "reason": "Hodgson’s first novel absent beside The House on the Borderland and The Night Land.",
+      "status": "accepted",
+      "expect": [
+        18,
+        "Dedication",
+        "Chapter I",
+        "Chapter XVII"
+      ]
     }
   ],
   "accepted": [],
