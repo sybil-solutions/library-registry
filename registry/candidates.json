@@ -2348,6 +2348,26 @@
         "The Bet · I",
         "Old Age"
       ]
+    },
+    {
+      "id": "the-ghost-pirates",
+      "title": "The Ghost Pirates",
+      "author": "William Hope Hodgson",
+      "pages": 260,
+      "written": "1909",
+      "group": "dark",
+      "rank": 59,
+      "translator": "",
+      "profile": "registry-v84-custom",
+      "description": "William Hope Hodgson’s 1909 novel of the schooner Mary Dearborn and the phantom vessels that shadow her, complete with the dedication, all sixteen chapters and the appendix.",
+      "reason": "The last of Hodgson’s major works absent from the dark shelf.",
+      "status": "accepted",
+      "expect": [
+        18,
+        "Dedication",
+        "Chapter I",
+        "Appendix"
+      ]
     }
   ],
   "accepted": [],

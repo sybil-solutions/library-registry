@@ -4209,6 +4209,31 @@
       }
     ]
   },
+  "the-ghost-pirates": {
+    "artifactSha256": "b32bf09e85c8d8223a8dc79b3aaecd0a36e681dc2ab26a20b88eed7be0415ca0",
+    "files": [
+      {
+        "path": "data/the-ghost-pirates/all.json",
+        "bytes": 290615,
+        "sha256": "418642e6b3571ac70c75dc36e566884cae261e56136fb6684524b9c98227aa32"
+      },
+      {
+        "path": "data/the-ghost-pirates/meta.json",
+        "bytes": 1602,
+        "sha256": "0fc3d525a2f615e8b7bbbcc3376993a77fd11958f01c014615217e12a777ddab"
+      },
+      {
+        "path": "data/the-ghost-pirates/the-ghost-pirates.json",
+        "bytes": 289043,
+        "sha256": "f04e815e45cebe218a2fcdd865d9b3f44a75b4ba17ce0aaf52ea69cc0a482eee"
+      },
+      {
+        "path": "assets/covers/the-ghost-pirates.jpg",
+        "bytes": 12223,
+        "sha256": "a0cbd7e6c11f0a31fa7adcc4c6ee2c9788ca3b9dafe9181e14e504b27dbdf205"
+      }
+    ]
+  },
   "the-gospel-of-nicodemus": {
     "artifactSha256": "007a4c121addbd8829cf4a5e14cefa10c31ef0c088fa8cd5e69fa3c99c020435",
     "files": [

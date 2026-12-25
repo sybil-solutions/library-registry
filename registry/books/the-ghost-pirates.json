@@ -1,0 +1,37 @@
+{
+  "id": "the-ghost-pirates",
+  "book": "the-ghost-pirates",
+  "title": "The Ghost Pirates",
+  "author": "William Hope Hodgson",
+  "translator": "",
+  "written": "1909",
+  "pages": 260,
+  "parts": 18,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 59,
+  "cover": "assets/covers/the-ghost-pirates.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10966",
+  "license": "Public domain in the USA · Project Gutenberg #10966",
+  "description": "William Hope Hodgson’s 1909 novel of the schooner Mary Dearborn, whose crew find their ship shadowed by phantom vessels that steal men out of the rigging, complete with the dedication, all sixteen chapters and the appendix.",
+  "downloadUrl": "",
+  "sourceSha256": "f5eaa5f87f7950daf4de4626be43c4a5644236d179c323ecfbccf47c8374d238",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10966. William Hope Hodgson (1877–1918) published The Ghost Pirates in 1909; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "William Hope Hodgson’s 1909 novel of the schooner Mary Dearborn, whose crew find their ship shadowed by phantom vessels that steal men out of the rigging, complete with the dedication, all sixteen chapters and the appendix.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10966",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10966. William Hope Hodgson (1877–1918) published The Ghost Pirates in 1909; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10966",
+  "artifactSha256": "b32bf09e85c8d8223a8dc79b3aaecd0a36e681dc2ab26a20b88eed7be0415ca0",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10966",
+    "revision": "",
+    "sha256": "f5eaa5f87f7950daf4de4626be43c4a5644236d179c323ecfbccf47c8374d238"
+  }
+}
