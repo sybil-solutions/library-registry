@@ -1443,6 +1443,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #10966
 - **Coverage:** Dedication, all sixteen chapters and the appendix (18 reading parts); 47,433 words.
 
+### The Empty House and Other Ghost Stories — Algernon Blackwood
+
+- **Edition/translation:** English original (1906)
+- **Source:** [Project Gutenberg #14471](https://www.gutenberg.org/ebooks/14471)
+- **Licence:** Public domain in the USA · Project Gutenberg #14471
+- **Coverage:** All ten ghost stories, with the three parts of The Strange Adventures of a Private Secretary in New York (12 reading parts); 66,093 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

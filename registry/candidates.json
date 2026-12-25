@@ -2368,6 +2368,25 @@
         "Chapter I",
         "Appendix"
       ]
+    },
+    {
+      "id": "the-empty-house-and-other-ghost-stories",
+      "title": "The Empty House and Other Ghost Stories",
+      "author": "Algernon Blackwood",
+      "pages": 300,
+      "written": "1906",
+      "group": "dark",
+      "rank": 60,
+      "translator": "",
+      "profile": "registry-v85-custom",
+      "description": "Algernon Blackwood’s ten ghost stories from the 1906 collection, complete with the three parts of The Strange Adventures of a Private Secretary in New York.",
+      "reason": "Blackwood’s classic ghost-story collection absent beside The Willows on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        12,
+        "The Empty House",
+        "Skeleton Lake: An Episode in Camp"
+      ]
     }
   ],
   "accepted": [],

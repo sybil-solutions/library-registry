@@ -1,0 +1,37 @@
+{
+  "id": "the-empty-house-and-other-ghost-stories",
+  "book": "the-empty-house-and-other-ghost-stories",
+  "title": "The Empty House and Other Ghost Stories",
+  "author": "Algernon Blackwood",
+  "translator": "",
+  "written": "1906",
+  "pages": 300,
+  "parts": 12,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 60,
+  "cover": "assets/covers/the-empty-house-and-other-ghost-stories.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/14471",
+  "license": "Public domain in the USA · Project Gutenberg #14471",
+  "description": "Algernon Blackwood's ten ghost stories from the 1906 collection — The Empty House, A Haunted Island, A Case of Eavesdropping, Keeping His Promise, With Intent to Steal, The Wood of the Dead, Smith, A Suspicious Gift, The Strange Adventures of a Private Secretary in New York and Skeleton Lake.",
+  "downloadUrl": "",
+  "sourceSha256": "908a156ef8f43b4a3059d52cabdf33a41713107c9a3854ba073676a2b6483d85",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #14471. Algernon Blackwood (1869–1951) published The Empty House and Other Ghost Stories in 1906; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Algernon Blackwood's ten ghost stories from the 1906 collection — The Empty House, A Haunted Island, A Case of Eavesdropping, Keeping His Promise, With Intent to Steal, The Wood of the Dead, Smith, A Suspicious Gift, The Strange Adventures of a Private Secretary in New York and Skeleton Lake.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #14471",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #14471. Algernon Blackwood (1869–1951) published The Empty House and Other Ghost Stories in 1906; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/14471",
+  "artifactSha256": "4bb994f51fc03f6f53cc3e9be09cad1ce6e0c34f1639c381af01ec3d7a90ffd8",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/14471",
+    "revision": "",
+    "sha256": "908a156ef8f43b4a3059d52cabdf33a41713107c9a3854ba073676a2b6483d85"
+  }
+}

@@ -4209,6 +4209,31 @@
       }
     ]
   },
+  "the-empty-house-and-other-ghost-stories": {
+    "artifactSha256": "4bb994f51fc03f6f53cc3e9be09cad1ce6e0c34f1639c381af01ec3d7a90ffd8",
+    "files": [
+      {
+        "path": "data/the-empty-house-and-other-ghost-stories/all.json",
+        "bytes": 386382,
+        "sha256": "8e0eca0edaca4603bd572e28c8d2892e3ce0b41f6610bdd195a1bdcc332b8aa8"
+      },
+      {
+        "path": "data/the-empty-house-and-other-ghost-stories/meta.json",
+        "bytes": 2100,
+        "sha256": "5c5ab58422dd679d4b3d4dd5a2ed1f37bb47a75a6740a7d8c4c17886a95749a0"
+      },
+      {
+        "path": "data/the-empty-house-and-other-ghost-stories/the-empty-house-and-other-ghost-stories.json",
+        "bytes": 384312,
+        "sha256": "56f997f0b0fd0d5234c8d2d51701ab2c601bc1b1f61563713c06079ef9b8104e"
+      },
+      {
+        "path": "assets/covers/the-empty-house-and-other-ghost-stories.jpg",
+        "bytes": 15248,
+        "sha256": "aaaa1caf351b32d481702c709569fe347aafe87b74d07265a3e1c3567cf30997"
+      }
+    ]
+  },
   "the-ghost-pirates": {
     "artifactSha256": "b32bf09e85c8d8223a8dc79b3aaecd0a36e681dc2ab26a20b88eed7be0415ca0",
     "files": [
