@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **188 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **189 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1316,6 +1316,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #41201](https://www.gutenberg.org/ebooks/41201)
 - **Licence:** Public domain in the USA · Project Gutenberg #41201
 - **Coverage:** Preface and all five stories with their notes (6 reading parts); 75,799 words.
+
+### The Egyptian Book of the Dead — P. Le Page Renouf
+
+- **Edition/translation:** English translation and commentary by P. Le Page Renouf (London: Society of Biblical Archaeology, 1904)
+- **Source:** [Project Gutenberg #69566](https://www.gutenberg.org/ebooks/69566)
+- **Licence:** Public domain in the USA · Project Gutenberg #69566
+- **Coverage:** Index to the chapters, introduction, all chapters and the list of plates (184 reading parts); 129,898 words.
 
 ## Typefaces
 

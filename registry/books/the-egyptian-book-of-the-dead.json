@@ -1,0 +1,37 @@
+{
+  "id": "the-egyptian-book-of-the-dead",
+  "book": "the-egyptian-book-of-the-dead",
+  "title": "The Egyptian Book of the Dead",
+  "author": "P. Le Page Renouf",
+  "translator": "P. Le Page Renouf",
+  "written": "1904",
+  "pages": 420,
+  "parts": 184,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 93,
+  "cover": "assets/covers/the-egyptian-book-of-the-dead.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/69566",
+  "license": "Public domain in the USA · Project Gutenberg #69566",
+  "description": "Peter Le Page Renouf’s 1904 translation and commentary on the Egyptian Book of the Dead for the Society of Biblical Archaeology, with the index to the chapters, the introduction, all one hundred and eighty-six chapters and the list of plates.",
+  "downloadUrl": "",
+  "sourceSha256": "1683b8ea0ac7a03bbf67b0ba112eaf80f2a07b82134ad0952197354d5ffc322e",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #69566. P. Le Page Renouf (1822–1897) published this translation in 1904; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Peter Le Page Renouf’s 1904 translation and commentary on the Egyptian Book of the Dead for the Society of Biblical Archaeology, with the index to the chapters, the introduction, all one hundred and eighty-six chapters and the list of plates.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #69566",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #69566. P. Le Page Renouf (1822–1897) published this translation in 1904; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-25"
+  },
+  "source": "https://www.gutenberg.org/ebooks/69566",
+  "artifactSha256": "f1b5ea5d732cba8abd120956c69859d6846384705fee457a005f7a566698bc5c",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/69566",
+    "revision": "",
+    "sha256": "1683b8ea0ac7a03bbf67b0ba112eaf80f2a07b82134ad0952197354d5ffc322e"
+  }
+}

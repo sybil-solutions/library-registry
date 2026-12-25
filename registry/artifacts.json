@@ -3984,6 +3984,31 @@
       }
     ]
   },
+  "the-egyptian-book-of-the-dead": {
+    "artifactSha256": "f1b5ea5d732cba8abd120956c69859d6846384705fee457a005f7a566698bc5c",
+    "files": [
+      {
+        "path": "data/the-egyptian-book-of-the-dead/all.json",
+        "bytes": 812071,
+        "sha256": "5452878b50afd9df0a9e9e6971c1a2a2bb466f4adef0e5312740ace820bc7478"
+      },
+      {
+        "path": "data/the-egyptian-book-of-the-dead/meta.json",
+        "bytes": 4404,
+        "sha256": "f8a88c1478ebbe6ee57154ddd6ea117c2c8501486e055e9dc4fd6f04dd8b1ba8"
+      },
+      {
+        "path": "data/the-egyptian-book-of-the-dead/the-egyptian-book-of-the-dead.json",
+        "bytes": 807698,
+        "sha256": "dde201712af7622716b7769bdbacf81d06cdf707e567d762edcaeacdd34c2b33"
+      },
+      {
+        "path": "assets/covers/the-egyptian-book-of-the-dead.jpg",
+        "bytes": 15828,
+        "sha256": "3373b27010d65dc3f313ba37ab336236ee12f4db348b15780bede9a31b39a5d6"
+      }
+    ]
+  },
   "the-house-of-the-seven-gables": {
     "artifactSha256": "05d06faec59974498ed43205a38033dbc192fd8eefd5055b563dc574412c4e9d",
     "files": [

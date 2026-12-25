@@ -2012,6 +2012,27 @@
         "The Inn",
         "Hamlet of Ovétchi-Vódy"
       ]
+    },
+    {
+      "id": "the-egyptian-book-of-the-dead",
+      "title": "The Egyptian Book of the Dead",
+      "author": "P. Le Page Renouf",
+      "pages": 420,
+      "written": "1904",
+      "group": "ancient",
+      "rank": 93,
+      "translator": "P. Le Page Renouf",
+      "profile": "registry-v71-custom",
+      "description": "Peter Le Page Renouf’s 1904 translation and commentary on the Egyptian Book of the Dead for the Society of Biblical Archaeology, with the index to the chapters, the introduction, all one hundred and eighty-six chapters and the list of plates.",
+      "reason": "The standard scholarly English translation of the Egyptian Book of the Dead, absent beside The Epic of Gilgamesh, 1 Enoch and Budge’s Desert Fathers on the ancient and religious shelf.",
+      "status": "accepted",
+      "expect": [
+        184,
+        "Index to the Chapters and References to the Vignettes",
+        "Introduction",
+        "Chapter I",
+        "Plates"
+      ]
     }
   ],
   "accepted": [],

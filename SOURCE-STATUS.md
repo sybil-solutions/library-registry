@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **188 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **189 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -39,6 +39,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Dead Souls** — Nikolai Gogol: Public domain in the USA · Project Gutenberg #1081; [Project Gutenberg #1081](https://www.gutenberg.org/ebooks/1081).
 - **The Decameron** — Giovanni Boccaccio: Public domain in the USA · Project Gutenberg #23700; [Project Gutenberg #23700](https://www.gutenberg.org/ebooks/23700).
 - **Demons** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #8117; [Project Gutenberg #8117](https://www.gutenberg.org/ebooks/8117).
+- **The Egyptian Book of the Dead** — P. Le Page Renouf: Public domain in the USA · Project Gutenberg #69566; [Project Gutenberg #69566](https://www.gutenberg.org/ebooks/69566).
 - **The Sayings of the Desert Fathers** — Multiple authors: Public domain in the USA; [https://katholikon.org/paradise-of-the-holy-fathers](https://katholikon.org/paradise-of-the-holy-fathers).
 - **The Dhammapada** — Gautama Buddha: Public domain in the USA · Project Gutenberg #2017; [Project Gutenberg #2017](https://www.gutenberg.org/ebooks/2017).
 - **The Didache** — Charles H. Hoole: Public domain in the USA · 1894; [https://www.earlychristianwritings.com/text/didache-hoole.html](https://www.earlychristianwritings.com/text/didache-hoole.html).
