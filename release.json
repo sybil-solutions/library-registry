@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "version": "registry-v90",
+  "version": "registry-v91",
   "repository": "sybil-solutions/library-registry",
   "assets": {
     "library-content.tar.gz": {
-      "bytes": 160952787,
-      "sha256": "09d3a185276775264d579b6a5e43473007ba8122fc8fbc8ff388b956289c5fc7"
+      "bytes": 160952788,
+      "sha256": "5a1f9b0d3c018b7985db7e635b1cbd1388eb5170f3ab1f3018c145ba30855856"
     },
     "manifest.json": {
       "bytes": 272043,
-      "sha256": "ea095e65017b83884d062265128a56d0d0d8cf5cfc01f6f7928fb511600662a8"
+      "sha256": "87c381140710f7890e40322c4ef047929f44a8a9a87f2191ed4ad8a5f52b129e"
     },
     "library.json": {
       "bytes": 1134138,
