@@ -2483,6 +2483,25 @@
         "Chapter I — “Omnes Omnia Bona Dicere.”",
         "Chapter XLVIII — How They Were All Married, Had Two Children, and Lived Happy Ever After"
       ]
+    },
+    {
+      "id": "small-house-at-allington",
+      "title": "The Small House at Allington",
+      "author": "Anthony Trollope",
+      "pages": 704,
+      "written": "1864",
+      "group": "classics",
+      "rank": 91,
+      "translator": "",
+      "profile": "registry-v92-custom",
+      "description": "Anthony Trollope’s 1864 Barsetshire novel of Lily Dale, John Eames and the Small House at Allington, complete with the preliminary editorial note and all sixty chapters.",
+      "reason": "The next Barsetshire novel absent beside Barchester Towers, Doctor Thorne and Framley Parsonage.",
+      "status": "accepted",
+      "expect": [
+        61,
+        "Editorial Note",
+        "Chapter LX — Conclusion"
+      ]
     }
   ],
   "accepted": [],

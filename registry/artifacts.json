@@ -3834,6 +3834,31 @@
       }
     ]
   },
+  "small-house-at-allington": {
+    "artifactSha256": "90428aa047073e1518e49f40e4702e68b3427d5f38a5ead288a06fcad287b1ed",
+    "files": [
+      {
+        "path": "data/small-house-at-allington/all.json",
+        "bytes": 1470560,
+        "sha256": "ef23e618ba902369a088f48f1daeee900c94f1bc4ae2be110bb82f212452c300"
+      },
+      {
+        "path": "data/small-house-at-allington/meta.json",
+        "bytes": 4065,
+        "sha256": "7540888051bb235e2264075e245061ebb41622a7f0db133697ea8fb8c4279830"
+      },
+      {
+        "path": "data/small-house-at-allington/small-house-at-allington.json",
+        "bytes": 1466526,
+        "sha256": "0a85043ba6f718a75904323c8d234e5b4afa9dc6888da099afe7b8bfb1e2c969"
+      },
+      {
+        "path": "assets/covers/small-house-at-allington.jpg",
+        "bytes": 13842,
+        "sha256": "0e6750309c18fd7109c6e84ef6342085ccd983972cf43b7c7485c7c0f80dfe75"
+      }
+    ]
+  },
   "smoke": {
     "artifactSha256": "2c3d5cc54aa798641d2c2b6cac06f2b935772ae05b3c5a9f3fff92be12e969f8",
     "files": [

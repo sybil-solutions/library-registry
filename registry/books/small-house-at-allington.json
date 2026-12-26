@@ -1,0 +1,37 @@
+{
+  "id": "small-house-at-allington",
+  "book": "small-house-at-allington",
+  "title": "The Small House at Allington",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1864",
+  "pages": 704,
+  "parts": 61,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 91,
+  "cover": "assets/covers/small-house-at-allington.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/4599",
+  "license": "Public domain in the USA · Project Gutenberg #4599",
+  "description": "Anthony Trollope's 1864 Barsetshire novel of Lily Dale, John Eames and the Small House at Allington, complete with the preliminary editorial note and all sixty chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "809c36517b96b75464fd2a56cfa3440a21eb5154cc7c5810f493e8e560683a6d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #4599. Anthony Trollope (1815–1882) published The Small House at Allington in 1864; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope's 1864 Barsetshire novel of Lily Dale, John Eames and the Small House at Allington, complete with the preliminary editorial note and all sixty chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #4599",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #4599. Anthony Trollope (1815–1882) published The Small House at Allington in 1864; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/4599",
+  "artifactSha256": "90428aa047073e1518e49f40e4702e68b3427d5f38a5ead288a06fcad287b1ed",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/4599",
+    "revision": "",
+    "sha256": "809c36517b96b75464fd2a56cfa3440a21eb5154cc7c5810f493e8e560683a6d"
+  }
+}

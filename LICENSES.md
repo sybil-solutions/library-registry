@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **212 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **213 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1484,6 +1484,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #2860](https://www.gutenberg.org/ebooks/2860)
 - **Licence:** Public domain in the USA · Project Gutenberg #2860
 - **Coverage:** All forty-eight chapters (48 reading parts); 207,594 words.
+
+### The Small House at Allington — Anthony Trollope
+
+- **Edition/translation:** English original (1864)
+- **Source:** [Project Gutenberg #4599](https://www.gutenberg.org/ebooks/4599)
+- **Licence:** Public domain in the USA · Project Gutenberg #4599
+- **Coverage:** Preliminary editorial note and all sixty chapters (61 reading parts); 256,739 words.
 
 ## Typefaces
 
