@@ -2559,6 +2559,26 @@
         "The Schoolmistress",
         "The Shoemaker and the Devil"
       ]
+    },
+    {
+      "id": "torrents-of-spring-first-love-mumu",
+      "title": "The Torrents of Spring, First Love, and Mumu",
+      "author": "Ivan Turgenev",
+      "pages": 350,
+      "written": "1854\u20131872",
+      "group": "classics",
+      "rank": 95,
+      "translator": "Constance Garnett",
+      "profile": "registry-v97-custom",
+      "description": "Constance Garnett's English translation of three Turgenev works \u2014 the complete novel The Torrents of Spring in all forty-four chapters, First Love with its opening frame and all twenty-two chapters, and Mumu \u2014 each as its own reading section.",
+      "reason": "Covered the remaining major Turgenev prose beside Fathers and Sons, Smoke, On the Eve, Rudin and Virgin Soil.",
+      "status": "accepted",
+      "expect": [
+        69,
+        "The Torrents of Spring",
+        "First Love",
+        "Mumu"
+      ]
     }
   ],
   "accepted": [],

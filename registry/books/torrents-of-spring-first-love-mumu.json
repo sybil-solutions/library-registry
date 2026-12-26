@@ -1,0 +1,37 @@
+{
+  "id": "torrents-of-spring-first-love-mumu",
+  "book": "torrents-of-spring-first-love-mumu",
+  "title": "The Torrents of Spring, First Love, and Mumu",
+  "author": "Ivan Turgenev",
+  "translator": "Constance Garnett",
+  "written": "1854–1872",
+  "pages": 350,
+  "parts": 69,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 95,
+  "cover": "assets/covers/torrents-of-spring-first-love-mumu.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/9911",
+  "license": "Public domain in the USA · Project Gutenberg #9911",
+  "description": "Constance Garnett's English translation of three Turgenev works — the complete novel The Torrents of Spring in all forty-four chapters, First Love with its opening frame and all twenty-two chapters, and Mumu — each as its own reading section.",
+  "downloadUrl": "",
+  "sourceSha256": "ffdbeb559a85785d952ae3c870a299553dc36f212dd9fd9d513cd4787a13468d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #9911. Turgenev (1818–1883) and his translator Constance Garnett (1861–1946) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Constance Garnett's English translation of three Turgenev works — the complete novel The Torrents of Spring in all forty-four chapters, First Love with its opening frame and all twenty-two chapters, and Mumu — each as its own reading section.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #9911",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #9911. Turgenev (1818–1883) and his translator Constance Garnett (1861–1946) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/9911",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9911",
+    "revision": "",
+    "sha256": "ffdbeb559a85785d952ae3c870a299553dc36f212dd9fd9d513cd4787a13468d"
+  },
+  "artifactSha256": "956d26536e3f07c78ad3056d30b16f1d955a50d67e03ed208aba3c7a64d7504c"
+}

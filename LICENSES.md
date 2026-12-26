@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **216 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **217 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1512,6 +1512,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #1732](https://www.gutenberg.org/ebooks/1732)
 - **Licence:** Public domain in the USA · Project Gutenberg #1732
 - **Coverage:** All twenty-one stories (21 reading parts); 63,173 words.
+
+### The Torrents of Spring, First Love, and Mumu — Ivan Turgenev
+
+- **Edition/translation:** English translation by Constance Garnett
+- **Source:** [Project Gutenberg #9911](https://www.gutenberg.org/ebooks/9911)
+- **Licence:** Public domain in the USA · Project Gutenberg #9911
+- **Coverage:** The Torrents of Spring with its opening frame and all forty-four chapters, First Love with its frame and all twenty-two chapters, and Mumu (69 reading parts); 85,505 words.
 
 ## Typefaces
 

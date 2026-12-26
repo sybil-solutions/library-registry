@@ -5658,5 +5658,30 @@
         "sha256": "44f57e1e4763e4181c37be20d1ce54904799972b9f02fea94fca6f4e850f5906"
       }
     ]
+  },
+  "torrents-of-spring-first-love-mumu": {
+    "artifactSha256": "956d26536e3f07c78ad3056d30b16f1d955a50d67e03ed208aba3c7a64d7504c",
+    "files": [
+      {
+        "path": "data/torrents-of-spring-first-love-mumu/all.json",
+        "bytes": 517797,
+        "sha256": "7e1b3ec80b5e405fd96cf22b2b3a1c6b81205524266bce951a6f5416d58ddaf6"
+      },
+      {
+        "path": "data/torrents-of-spring-first-love-mumu/meta.json",
+        "bytes": 3613,
+        "sha256": "7c14d42327e0e914538886d89eb30497be3938bd5cad570cc84beb47828d6ce7"
+      },
+      {
+        "path": "data/torrents-of-spring-first-love-mumu/torrents-of-spring-first-love-mumu.json",
+        "bytes": 514214,
+        "sha256": "4db5d73c3516ec3aa3cf4f84a4b16c49caa0b6be3bdb46dc968a2708a996d8f0"
+      },
+      {
+        "path": "assets/covers/torrents-of-spring-first-love-mumu.jpg",
+        "bytes": 10292,
+        "sha256": "0200a2061495627fbba57d713176b88f82a1cc228180315f7ee67cc6da874ad6"
+      }
+    ]
   }
 }
