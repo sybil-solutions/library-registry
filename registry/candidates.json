@@ -2579,6 +2579,25 @@
         "First Love",
         "Mumu"
       ]
+    },
+    {
+      "id": "songs-of-innocence-and-of-experience",
+      "title": "Songs of Innocence and of Experience",
+      "author": "William Blake",
+      "pages": 80,
+      "written": "1789\u20131794",
+      "group": "classics",
+      "rank": 96,
+      "translator": "",
+      "profile": "registry-v98-custom",
+      "description": "The complete Songs of Innocence and of Experience in Blake\u2019s 1789\u20131794 sequence \u2014 all nineteen Innocence poems and all twenty-eight Experience poems, each preserved as verse with its original line breaks.",
+      "reason": "Blake\u2019s canonical paired song cycles absent beside Poems of William Blake and The Book of Job.",
+      "status": "accepted",
+      "expect": [
+        47,
+        "Songs of Innocence \u00b7 Introduction",
+        "Songs of Experience \u00b7 The Voice of the Ancient Bard"
+      ]
     }
   ],
   "accepted": [],

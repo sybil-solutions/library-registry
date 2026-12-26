@@ -5683,5 +5683,30 @@
         "sha256": "0200a2061495627fbba57d713176b88f82a1cc228180315f7ee67cc6da874ad6"
       }
     ]
+  },
+  "songs-of-innocence-and-of-experience": {
+    "artifactSha256": "951c29091352bc91e5538ab3785ae33d1cee9c41bfad3f7df32821eca40dc496",
+    "files": [
+      {
+        "path": "data/songs-of-innocence-and-of-experience/all.json",
+        "bytes": 42416,
+        "sha256": "e77fe93f7e27031ed34606fe1aad6303bb78463ff37f979fa08989b18b7b3d46"
+      },
+      {
+        "path": "data/songs-of-innocence-and-of-experience/meta.json",
+        "bytes": 3450,
+        "sha256": "c3383c5920f15b3c35e191d9678f3a5200b7d9b6c24fbd65ba0529f3c4fd0fe5"
+      },
+      {
+        "path": "data/songs-of-innocence-and-of-experience/songs-of-innocence-and-of-experience.json",
+        "bytes": 38995,
+        "sha256": "447367df80c9982db032b95dcffff09a4b9e90ea1161ccb2a5104030c5f53a65"
+      },
+      {
+        "path": "assets/covers/songs-of-innocence-and-of-experience.jpg",
+        "bytes": 30462,
+        "sha256": "65e94a55b9efa1ee127cc7942cce27d3ec9899a304b172e7785c171f9acb9e6f"
+      }
+    ]
   }
 }

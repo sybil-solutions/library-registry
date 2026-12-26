@@ -1,0 +1,37 @@
+{
+  "id": "songs-of-innocence-and-of-experience",
+  "book": "songs-of-innocence-and-of-experience",
+  "title": "Songs of Innocence and of Experience",
+  "author": "William Blake",
+  "translator": "",
+  "written": "1789–1794",
+  "pages": 80,
+  "parts": 47,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 96,
+  "cover": "assets/covers/songs-of-innocence-and-of-experience.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1934",
+  "license": "Public domain in the USA · Project Gutenberg #1934",
+  "description": "The complete Songs of Innocence and of Experience in Blake’s 1789–1794 sequence — all nineteen Innocence poems and all twenty-eight Experience poems, each preserved as verse with its original line breaks.",
+  "downloadUrl": "",
+  "sourceSha256": "13f1057257bb5d57c2033f18bd290ca01007cb79bbdfc186dd39536cf1f44ed4",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1934. William Blake (1757–1827) published Songs of Innocence in 1789 and Songs of Experience in 1794; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "The complete Songs of Innocence and of Experience in Blake’s 1789–1794 sequence — all nineteen Innocence poems and all twenty-eight Experience poems, each preserved as verse with its original line breaks.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1934",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1934. William Blake (1757–1827) published Songs of Innocence in 1789 and Songs of Experience in 1794; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1934",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1934",
+    "revision": "",
+    "sha256": "13f1057257bb5d57c2033f18bd290ca01007cb79bbdfc186dd39536cf1f44ed4"
+  },
+  "artifactSha256": "951c29091352bc91e5538ab3785ae33d1cee9c41bfad3f7df32821eca40dc496"
+}

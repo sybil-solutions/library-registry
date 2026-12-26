@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **217 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **218 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -15,6 +15,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Song Celestial — Bhagavad-Gita** — Vyasa: Public domain in the USA · Project Gutenberg #2388; [Project Gutenberg #2388](https://www.gutenberg.org/ebooks/2388).
 - **The Black Monk** — Anton Chekhov: Public domain in the USA; [https://www.gutenberg.org/ebooks/13415](https://www.gutenberg.org/ebooks/13415).
 - **Bobok** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #40745; [https://www.gutenberg.org/ebooks/40745](https://www.gutenberg.org/ebooks/40745).
+- **Songs of Innocence and of Experience** — William Blake: Public domain in the USA · Project Gutenberg #1934; [Project Gutenberg #1934](https://www.gutenberg.org/ebooks/1934).
 - **The Book of Job — Blake’s Illustrations** — William Blake: Public domain in the USA; [https://www.gutenberg.org/ebooks/30526](https://www.gutenberg.org/ebooks/30526).
 - **The Brothers Karamazov** — Fyodor Dostoevsky: Public domain in the USA · Project Gutenberg #28054; [Project Gutenberg #28054](https://www.gutenberg.org/ebooks/28054).
 - **Bushido: The Soul of Japan** — Inazo Nitobe: Public domain in the USA · Project Gutenberg #12096; [Project Gutenberg #12096](https://www.gutenberg.org/ebooks/12096).
