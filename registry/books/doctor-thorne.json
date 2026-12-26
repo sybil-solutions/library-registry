@@ -1,0 +1,37 @@
+{
+  "id": "doctor-thorne",
+  "book": "doctor-thorne",
+  "title": "Doctor Thorne",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1858",
+  "pages": 640,
+  "parts": 47,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 89,
+  "cover": "assets/covers/doctor-thorne.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3166",
+  "license": "Public domain in the USA · Project Gutenberg #3166",
+  "description": "Anthony Trollope's 1858 Barsetshire novel of Mary Thorne and the Greshams of Greshamsbury, complete in all forty-seven chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "c5dcbbfcca82085602b5fdd7bb24e0abe9e178a4670b598cd22ff1d5c27940ec",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3166. Anthony Trollope (1815–1882) published Doctor Thorne in 1858; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope's 1858 Barsetshire novel of Mary Thorne and the Greshams of Greshamsbury, complete in all forty-seven chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3166",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3166. Anthony Trollope (1815–1882) published Doctor Thorne in 1858; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3166",
+  "artifactSha256": "a8bcdd3e24a3871494f3f56c50484f309cdd4355489da7d1f81ee6ca61f338fe",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3166",
+    "revision": "",
+    "sha256": "c5dcbbfcca82085602b5fdd7bb24e0abe9e178a4670b598cd22ff1d5c27940ec"
+  }
+}

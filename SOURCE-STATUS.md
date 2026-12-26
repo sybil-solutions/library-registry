@@ -190,6 +190,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Tenant of Wildfell Hall** — Anne Brontë: Public domain in the USA · Project Gutenberg #969; [Project Gutenberg #969](https://www.gutenberg.org/ebooks/969).
 - **A Tale of Two Cities** — Charles Dickens: Public domain in the USA · Project Gutenberg #98; [Project Gutenberg #98](https://www.gutenberg.org/ebooks/98).
 - **Oliver Twist** — Charles Dickens: Public domain in the USA · Project Gutenberg #730; [Project Gutenberg #730](https://www.gutenberg.org/ebooks/730).
+- **Doctor Thorne** — Anthony Trollope: Public domain in the USA · Project Gutenberg #3166; [Project Gutenberg #3166](https://www.gutenberg.org/ebooks/3166).
 - **Barchester Towers** — Anthony Trollope: Public domain in the USA · Project Gutenberg #3409; [Project Gutenberg #3409](https://www.gutenberg.org/ebooks/3409).
 - **Vanity Fair** — William Makepeace Thackeray: Public domain in the USA · Project Gutenberg #599; [Project Gutenberg #599](https://www.gutenberg.org/ebooks/599).
 - **The Pickwick Papers** — Charles Dickens: Public domain in the USA · Project Gutenberg #580; [Project Gutenberg #580](https://www.gutenberg.org/ebooks/580).

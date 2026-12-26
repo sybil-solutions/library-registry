@@ -1471,6 +1471,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Licence:** Public domain in the USA · Project Gutenberg #580
 - **Coverage:** All fifty-seven chapters (57 reading parts); 296,548 words.
 
+### Doctor Thorne — Anthony Trollope
+
+- **Edition/translation:** English original (1858)
+- **Source:** [Project Gutenberg #3166](https://www.gutenberg.org/ebooks/3166)
+- **Licence:** Public domain in the USA · Project Gutenberg #3166
+- **Coverage:** All forty-seven chapters (47 reading parts); 216,482 words.
+
 ## Typefaces
 
 Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project Authors. JetBrains Mono © 2020 The JetBrains Mono Project Authors. Cormorant Garamond and Pinyon Script are bundled with the shared reader source. All are served locally under the **SIL Open Font License 1.1**; original licence texts are in `web/fonts/`.

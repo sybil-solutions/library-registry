@@ -1279,6 +1279,31 @@
       }
     ]
   },
+  "doctor-thorne": {
+    "artifactSha256": "a8bcdd3e24a3871494f3f56c50484f309cdd4355489da7d1f81ee6ca61f338fe",
+    "files": [
+      {
+        "path": "data/doctor-thorne/all.json",
+        "bytes": 1256924,
+        "sha256": "13394d61f59af3190fc4a0e8e3f02549968a60a9c82a8e300a1596aa298108f0"
+      },
+      {
+        "path": "data/doctor-thorne/doctor-thorne.json",
+        "bytes": 1253817,
+        "sha256": "b3bd4ccb926f6fe8a0818ec963f17beb92df06bacd1d11011b06ef93caf79d6d"
+      },
+      {
+        "path": "data/doctor-thorne/meta.json",
+        "bytes": 3138,
+        "sha256": "585deb4b5694c1764b165839974cd10d2e154d16e9cbdb1cad01e89042cce594"
+      },
+      {
+        "path": "assets/covers/doctor-thorne.jpg",
+        "bytes": 9858,
+        "sha256": "0ce6ea85123b0c975f21881f93790babacdbb6c84f111b15731242e33c595ffb"
+      }
+    ]
+  },
   "dorian-gray": {
     "artifactSha256": "eb0719fab1756e60d17dd43ee9620a44214855b5032c38058608863ff32df215",
     "files": [
