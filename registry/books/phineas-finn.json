@@ -1,0 +1,37 @@
+{
+  "id": "phineas-finn",
+  "book": "phineas-finn",
+  "title": "Phineas Finn",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1867–1869",
+  "pages": 704,
+  "parts": 76,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 97,
+  "cover": "assets/covers/phineas-finn.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/18000",
+  "license": "Public domain in the USA · Project Gutenberg #18000",
+  "description": "Anthony Trollope’s second Palliser novel, Phineas Finn, the Irish Member, complete across both volumes in all seventy-six chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "a2fe1845963999f021f1eac50ecaf18dd9d25e5b89365f44c4f774bc7ca5f109",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #18000. Anthony Trollope (1815–1882) published Phineas Finn in book form in 1869; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope’s second Palliser novel, Phineas Finn, the Irish Member, complete across both volumes in all seventy-six chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #18000",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #18000. Anthony Trollope (1815–1882) published Phineas Finn in book form in 1869; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/18000",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18000",
+    "revision": "",
+    "sha256": "a2fe1845963999f021f1eac50ecaf18dd9d25e5b89365f44c4f774bc7ca5f109"
+  },
+  "artifactSha256": "7b2c23aa8417aafa3619427db6dd46d606583438cc3daf57c60222d99a323476"
+}

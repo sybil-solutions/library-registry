@@ -2598,6 +2598,25 @@
         "Songs of Innocence \u00b7 Introduction",
         "Songs of Experience \u00b7 The Voice of the Ancient Bard"
       ]
+    },
+    {
+      "id": "phineas-finn",
+      "title": "Phineas Finn",
+      "author": "Anthony Trollope",
+      "pages": 704,
+      "written": "1867\u20131869",
+      "group": "classics",
+      "rank": 97,
+      "translator": "",
+      "profile": "registry-v99-custom",
+      "description": "Anthony Trollope\u2019s second Palliser novel, Phineas Finn, the Irish Member, complete across both volumes in all seventy-six chapters.",
+      "reason": "Trollope\u2019s Palliser series opened beside the Barsetshire novels already on the shelf.",
+      "status": "accepted",
+      "expect": [
+        76,
+        "Chapter I \u2014 Phineas Finn Proposes to Stand for Loughshane",
+        "Chapter LXXVI \u2014 Conclusion"
+      ]
     }
   ],
   "accepted": [],

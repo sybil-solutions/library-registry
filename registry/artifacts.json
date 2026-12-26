@@ -5708,5 +5708,30 @@
         "sha256": "65e94a55b9efa1ee127cc7942cce27d3ec9899a304b172e7785c171f9acb9e6f"
       }
     ]
+  },
+  "phineas-finn": {
+    "artifactSha256": "7b2c23aa8417aafa3619427db6dd46d606583438cc3daf57c60222d99a323476",
+    "files": [
+      {
+        "path": "data/phineas-finn/all.json",
+        "bytes": 1509255,
+        "sha256": "09e8c8fdb24c00554dbaca696e73335d46fe0aea680aba74fd0f9443c9536cf8"
+      },
+      {
+        "path": "data/phineas-finn/meta.json",
+        "bytes": 4381,
+        "sha256": "315677ba6be4b02ff3000577d1822b7b1dd5599968661308f892f02770dca295"
+      },
+      {
+        "path": "data/phineas-finn/phineas-finn.json",
+        "bytes": 1504905,
+        "sha256": "d25385a8070a80407c305ff54fa501da1665a2893e940f18eecb5debffa77b64"
+      },
+      {
+        "path": "assets/covers/phineas-finn.jpg",
+        "bytes": 12395,
+        "sha256": "9aeed6045286419a4c0af07408202c671498d92c3f40fb43e8c12a310449909a"
+      }
+    ]
   }
 }
