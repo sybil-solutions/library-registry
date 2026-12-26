@@ -4884,6 +4884,31 @@
       }
     ]
   },
+  "the-warden": {
+    "artifactSha256": "a0f44fa363b19e217fdea533661db4e2d6da0c68878116bc01e3213bf22cff1b",
+    "files": [
+      {
+        "path": "data/the-warden/all.json",
+        "bytes": 416229,
+        "sha256": "0b18b8c698d3c95df81464e44983f714b005c41c608cdbddb773b0ee6f9a3c93"
+      },
+      {
+        "path": "data/the-warden/meta.json",
+        "bytes": 1964,
+        "sha256": "56a2090cfc3222c21797923730e3093f57af847f69dda3cf8dbaf7fe4362d869"
+      },
+      {
+        "path": "data/the-warden/the-warden.json",
+        "bytes": 414295,
+        "sha256": "b82f597167bdf33504275584caf5b0d3672c8022887d40d41cad02ecef6bf6d9"
+      },
+      {
+        "path": "assets/covers/the-warden.jpg",
+        "bytes": 11401,
+        "sha256": "21ab6bedfbc25ec11177cb6b2d494e2fce3d3d80ead6aa253c61c59887f3d825"
+      }
+    ]
+  },
   "the-writings-of-the-apostolic-fathers": {
     "artifactSha256": "6d142ed9c1c90a25208645aed6195f8f18ac9713fab935afd0c8135a2020ed76",
     "files": [

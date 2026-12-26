@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **214 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **215 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1498,6 +1498,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #107](https://www.gutenberg.org/ebooks/107)
 - **Licence:** Public domain in the USA · Project Gutenberg #107
 - **Coverage:** Author’s preface, all fifty-seven chapters and textual notes (59 reading parts); 136,361 words.
+
+### The Warden — Anthony Trollope
+
+- **Edition/translation:** English original (1855)
+- **Source:** [Project Gutenberg #619](https://www.gutenberg.org/ebooks/619)
+- **Licence:** Public domain in the USA · Project Gutenberg #619
+- **Coverage:** All twenty-one chapters (21 reading parts); 71,593 words.
 
 ## Typefaces
 

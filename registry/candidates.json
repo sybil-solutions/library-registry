@@ -2521,6 +2521,25 @@
         "Preface",
         "Notes"
       ]
+    },
+    {
+      "id": "the-warden",
+      "title": "The Warden",
+      "author": "Anthony Trollope",
+      "pages": 272,
+      "written": "1855",
+      "group": "classics",
+      "rank": 93,
+      "translator": "",
+      "profile": "registry-v95-custom",
+      "description": "Anthony Trollope's first Barsetshire novel of Septimus Harding, John Bold and the election of the warden of Hiram's Hospital, complete in all twenty-one chapters.",
+      "reason": "The first Barsetshire novel absent beside the other completed chronicles.",
+      "status": "accepted",
+      "expect": [
+        21,
+        "Chapter I \u2014 Hiram's Hospital",
+        "Chapter XXI \u2014 Conclusion"
+      ]
     }
   ],
   "accepted": [],

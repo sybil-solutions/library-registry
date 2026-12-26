@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **214 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **215 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -195,6 +195,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Framley Parsonage** — Anthony Trollope: Public domain in the USA · Project Gutenberg #2860; [Project Gutenberg #2860](https://www.gutenberg.org/ebooks/2860).
 - **The Small House at Allington** — Anthony Trollope: Public domain in the USA · Project Gutenberg #4599; [Project Gutenberg #4599](https://www.gutenberg.org/ebooks/4599).
 - **Far from the Madding Crowd** — Thomas Hardy: Public domain in the USA · Project Gutenberg #107; [Project Gutenberg #107](https://www.gutenberg.org/ebooks/107).
+- **The Warden** — Anthony Trollope: Public domain in the USA · Project Gutenberg #619; [Project Gutenberg #619](https://www.gutenberg.org/ebooks/619).
 - **Vanity Fair** — William Makepeace Thackeray: Public domain in the USA · Project Gutenberg #599; [Project Gutenberg #599](https://www.gutenberg.org/ebooks/599).
 - **The Pickwick Papers** — Charles Dickens: Public domain in the USA · Project Gutenberg #580; [Project Gutenberg #580](https://www.gutenberg.org/ebooks/580).
 - **David Copperfield** — Charles Dickens: Public domain in the USA · Project Gutenberg #766; [Project Gutenberg #766](https://www.gutenberg.org/ebooks/766).
