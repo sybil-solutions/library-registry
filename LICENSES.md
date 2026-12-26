@@ -1490,7 +1490,7 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Edition/translation:** English original (1864)
 - **Source:** [Project Gutenberg #4599](https://www.gutenberg.org/ebooks/4599)
 - **Licence:** Public domain in the USA · Project Gutenberg #4599
-- **Coverage:** Preliminary editorial note and all sixty chapters (61 reading parts); 256,739 words.
+- **Coverage:** Preliminary editorial note and all sixty chapters (61 reading parts); 256,059 words.
 
 ## Typefaces
 
