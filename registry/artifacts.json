@@ -1604,6 +1604,31 @@
       }
     ]
   },
+  "framley-parsonage": {
+    "artifactSha256": "4e91421bca9824fd88b1798b33a4a9fdcd38e1eccaea6a5e200783f43aa931aa",
+    "files": [
+      {
+        "path": "data/framley-parsonage/all.json",
+        "bytes": 1214167,
+        "sha256": "b12619199ba17da4e426d28b8b7cde105b214cdd18c8afbdbd2e95024446f208"
+      },
+      {
+        "path": "data/framley-parsonage/framley-parsonage.json",
+        "bytes": 1211030,
+        "sha256": "c075aa3a3d7e1cbc53ab6eafbbc6e3cd152a24c7cfd2a4ea122dd9a3c2fb3da0"
+      },
+      {
+        "path": "data/framley-parsonage/meta.json",
+        "bytes": 3168,
+        "sha256": "161807435c4d117ca3338a1428d949f382961c439277a27cd69aa2c4bb6648a4"
+      },
+      {
+        "path": "assets/covers/framley-parsonage.jpg",
+        "bytes": 14506,
+        "sha256": "182b5ae4d527ce851ae3e4d40b1720ba2d9c8eb7f3fec8ef4c667b707d820495"
+      }
+    ]
+  },
   "frankenstein": {
     "artifactSha256": "d053458f861f5cc82a499a8077f641f2ecf86c1f3e038b03836a569faef82578",
     "files": [

@@ -2464,6 +2464,25 @@
         "Chapter I — The Greshams of Greshamsbury",
         "Chapter XLVII — How the Bride Was Received, and Who Were Asked to the Wedding"
       ]
+    },
+    {
+      "id": "framley-parsonage",
+      "title": "Framley Parsonage",
+      "author": "Anthony Trollope",
+      "pages": 608,
+      "written": "1861",
+      "group": "classics",
+      "rank": 90,
+      "translator": "",
+      "profile": "registry-v90-custom",
+      "description": "Anthony Trollope’s 1861 Barsetshire novel of Mark Robarts, Lucy Robarts and Lady Lufton, complete in all forty-eight chapters.",
+      "reason": "The next Barsetshire novel absent beside Barchester Towers and Doctor Thorne.",
+      "status": "accepted",
+      "expect": [
+        48,
+        "Chapter I — “Omnes Omnia Bona Dicere.”",
+        "Chapter XLVIII — How They Were All Married, Had Two Children, and Lived Happy Ever After"
+      ]
     }
   ],
   "accepted": [],

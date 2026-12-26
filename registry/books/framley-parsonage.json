@@ -1,0 +1,37 @@
+{
+  "id": "framley-parsonage",
+  "book": "framley-parsonage",
+  "title": "Framley Parsonage",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1861",
+  "pages": 608,
+  "parts": 48,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 90,
+  "cover": "assets/covers/framley-parsonage.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2860",
+  "license": "Public domain in the USA · Project Gutenberg #2860",
+  "description": "Anthony Trollope's 1861 Barsetshire novel of Mark Robarts, Lucy Robarts and Lady Lufton, complete in all forty-eight chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "243b9ee70ee21460d1622384d7fd4160d9deb676994cade88012e23e09d0641c",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2860. Anthony Trollope (1815–1882) published Framley Parsonage in 1861; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope's 1861 Barsetshire novel of Mark Robarts, Lucy Robarts and Lady Lufton, complete in all forty-eight chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2860",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2860. Anthony Trollope (1815–1882) published Framley Parsonage in 1861; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2860",
+  "artifactSha256": "4e91421bca9824fd88b1798b33a4a9fdcd38e1eccaea6a5e200783f43aa931aa",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2860",
+    "revision": "",
+    "sha256": "243b9ee70ee21460d1622384d7fd4160d9deb676994cade88012e23e09d0641c"
+  }
+}
