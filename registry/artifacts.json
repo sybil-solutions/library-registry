@@ -4634,6 +4634,31 @@
       }
     ]
   },
+  "the-pickwick-papers": {
+    "artifactSha256": "c0f37abd3ea90d18b178147cf858c9e0ee48df28cbe6a2fb12ccf5ecd30fd3cb",
+    "files": [
+      {
+        "path": "data/the-pickwick-papers/all.json",
+        "bytes": 1916649,
+        "sha256": "42ccaa9418e5547372bf46d6f0bed438a0a7103742d89a73afd5f915fbd95b8f"
+      },
+      {
+        "path": "data/the-pickwick-papers/meta.json",
+        "bytes": 9889,
+        "sha256": "0b81e42ba21a4e2a149adb2c7e6d87322ae9831b6cc5bf74f06df6b22ea5211b"
+      },
+      {
+        "path": "data/the-pickwick-papers/the-pickwick-papers.json",
+        "bytes": 1906791,
+        "sha256": "d3c52657eed4fd1620a0ce30712c4313de759cd9b2a4fc74c7be258e1305a07a"
+      },
+      {
+        "path": "assets/covers/the-pickwick-papers.jpg",
+        "bytes": 21820,
+        "sha256": "60da28760fb0b1af47918a25618c3e60d134130d2df9994edbacb3ad4f872015"
+      }
+    ]
+  },
   "the-professor": {
     "artifactSha256": "ea7e69484eb241b1f546c0d469d469464a5b0c912dc9e1218b46022f9c9f5663",
     "files": [

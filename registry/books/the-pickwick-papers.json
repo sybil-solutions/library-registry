@@ -1,0 +1,37 @@
+{
+  "id": "the-pickwick-papers",
+  "book": "the-pickwick-papers",
+  "title": "The Pickwick Papers",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1837",
+  "pages": 880,
+  "parts": 57,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 88,
+  "cover": "assets/covers/the-pickwick-papers.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/580",
+  "license": "Public domain in the USA · Project Gutenberg #580",
+  "description": "Charles Dickens's first novel, the Posthumous Papers of the Pickwick Club, following Mr. Pickwick, Sam Weller and the club's members across England, complete in all fifty-seven chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "4ee234eb0472b2985028464fcf38f189d970599553a13a90e25219bd5994b5df",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #580. Charles Dickens (1812–1870) published The Pickwick Papers in 1836–1837; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens's first novel, the Posthumous Papers of the Pickwick Club, following Mr. Pickwick, Sam Weller and the club's members across England, complete in all fifty-seven chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #580",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #580. Charles Dickens (1812–1870) published The Pickwick Papers in 1836–1837; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/580",
+  "artifactSha256": "c0f37abd3ea90d18b178147cf858c9e0ee48df28cbe6a2fb12ccf5ecd30fd3cb",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/580",
+    "revision": "",
+    "sha256": "4ee234eb0472b2985028464fcf38f189d970599553a13a90e25219bd5994b5df"
+  }
+}

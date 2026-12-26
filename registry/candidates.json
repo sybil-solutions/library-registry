@@ -2426,6 +2426,25 @@
         "Chapter I",
         "Chapter XLVI"
       ]
+    },
+    {
+      "id": "the-pickwick-papers",
+      "title": "The Pickwick Papers",
+      "author": "Charles Dickens",
+      "pages": 880,
+      "written": "1837",
+      "group": "classics",
+      "rank": 88,
+      "translator": "",
+      "profile": "registry-v88-custom",
+      "description": "Charles Dickens’s first novel, the Posthumous Papers of the Pickwick Club, complete in all fifty-seven chapters.",
+      "reason": "Dickens’s first and longest novel absent beside Bleak House, David Copperfield, Oliver Twist, Great Expectations, A Tale of Two Cities and A Christmas Carol.",
+      "status": "accepted",
+      "expect": [
+        57,
+        "Chapter I — The Pickwickians",
+        "Chapter LVII — In Which the Pickwick Club Is Finally Dissolved, and Everything Concluded to the Satisfaction of Everybody"
+      ]
     }
   ],
   "accepted": [],

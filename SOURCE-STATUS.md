@@ -192,6 +192,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Oliver Twist** — Charles Dickens: Public domain in the USA · Project Gutenberg #730; [Project Gutenberg #730](https://www.gutenberg.org/ebooks/730).
 - **Barchester Towers** — Anthony Trollope: Public domain in the USA · Project Gutenberg #3409; [Project Gutenberg #3409](https://www.gutenberg.org/ebooks/3409).
 - **Vanity Fair** — William Makepeace Thackeray: Public domain in the USA · Project Gutenberg #599; [Project Gutenberg #599](https://www.gutenberg.org/ebooks/599).
+- **The Pickwick Papers** — Charles Dickens: Public domain in the USA · Project Gutenberg #580; [Project Gutenberg #580](https://www.gutenberg.org/ebooks/580).
 - **David Copperfield** — Charles Dickens: Public domain in the USA · Project Gutenberg #766; [Project Gutenberg #766](https://www.gutenberg.org/ebooks/766).
 - **Bleak House** — Charles Dickens: Public domain in the USA · Project Gutenberg #1023; [Project Gutenberg #1023](https://www.gutenberg.org/ebooks/1023).
 - **Adam Bede** — George Eliot: Public domain in the USA · Project Gutenberg #507; [Project Gutenberg #507](https://www.gutenberg.org/ebooks/507).
