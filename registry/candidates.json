@@ -9,10 +9,10 @@
       "written": "c. 3rd century BCE",
       "group": "ancient",
       "rank": 23,
-      "translator": "F. Max Müller",
+      "translator": "F. Max M\u00fcller",
       "profile": "numbered-h2",
-      "description": "The complete twenty-six chapters of the Pali Buddhist classic in F. Max Müller’s public-domain translation.",
-      "reason": "Ancient sacred wisdom shared with the library’s mystical and religious shelf.",
+      "description": "The complete twenty-six chapters of the Pali Buddhist classic in F. Max M\u00fcller\u2019s public-domain translation.",
+      "reason": "Ancient sacred wisdom shared with the library\u2019s mystical and religious shelf.",
       "status": "accepted",
       "expect": [
         26,
@@ -27,13 +27,13 @@
       "title": "The Confessions of Saint Augustine",
       "author": "Saint Augustine",
       "pages": 420,
-      "written": "c. 397–400",
+      "written": "c. 397\u2013400",
       "group": "ancient",
       "rank": 24,
       "translator": "E. B. Pusey",
       "profile": "books-roman",
-      "description": "All thirteen books of Augustine’s spiritual autobiography in E. B. Pusey’s public-domain translation.",
-      "reason": "Foundational inner-life classic beside Boethius, Teresa of Ávila and La Vita Nuova.",
+      "description": "All thirteen books of Augustine\u2019s spiritual autobiography in E. B. Pusey\u2019s public-domain translation.",
+      "reason": "Foundational inner-life classic beside Boethius, Teresa of \u00c1vila and La Vita Nuova.",
       "status": "accepted",
       "expect": [
         13,
@@ -53,12 +53,12 @@
       "rank": 35,
       "translator": "",
       "profile": "roman-titled",
-      "description": "Hodgson’s complete cosmic-horror novel, including the author’s introduction and manuscript fragments.",
+      "description": "Hodgson\u2019s complete cosmic-horror novel, including the author\u2019s introduction and manuscript fragments.",
       "reason": "A landmark weird-fiction novel beside Machen, Blackwood and Lovecraft.",
       "status": "accepted",
       "expect": [
         27,
-        "I ·",
+        "I \u00b7",
         "Right away in the west of Ireland",
         "hangs the eternal shroud of spray"
       ]
@@ -74,7 +74,7 @@
       "rank": 36,
       "translator": "",
       "profile": "roman-titled-prologue",
-      "description": "Le Fanu’s complete Gothic vampire novella with prologue and sixteen chapters.",
+      "description": "Le Fanu\u2019s complete Gothic vampire novella with prologue and sixteen chapters.",
       "reason": "A foundational Gothic novella close to Dracula and The Turn of the Screw.",
       "status": "accepted",
       "expect": [
@@ -95,7 +95,7 @@
       "rank": 37,
       "translator": "",
       "profile": "named-h2",
-      "description": "All eight stories of M. R. James’s first collection, including Lost Hearts and Oh, Whistle, and I’ll Come to You, My Lad.",
+      "description": "All eight stories of M. R. James\u2019s first collection, including Lost Hearts and Oh, Whistle, and I\u2019ll Come to You, My Lad.",
       "reason": "Definitive antiquarian ghost stories beside The Willows and The Great God Pan.",
       "status": "accepted",
       "expect": [
@@ -108,16 +108,16 @@
     {
       "id": "petrarch-secret",
       "pg": 49450,
-      "title": "Petrarch’s Secret",
+      "title": "Petrarch\u2019s Secret",
       "author": "Francesco Petrarca",
       "pages": 240,
-      "written": "1342–1353",
+      "written": "1342\u20131353",
       "group": "existential",
       "rank": 30,
       "translator": "William H. Draper",
       "profile": "dialogues",
-      "description": "Three dialogues between Petrarch and Augustine, with introduction and author’s preface, in William H. Draper’s public-domain translation.",
-      "reason": "Direct companion to La Vita Nuova and Dante’s inner-life dialogues.",
+      "description": "Three dialogues between Petrarch and Augustine, with introduction and author\u2019s preface, in William H. Draper\u2019s public-domain translation.",
+      "reason": "Direct companion to La Vita Nuova and Dante\u2019s inner-life dialogues.",
       "status": "accepted",
       "expect": [
         5,
@@ -132,12 +132,12 @@
       "title": "The Decameron",
       "author": "Giovanni Boccaccio",
       "pages": 840,
-      "written": "1348–1353",
+      "written": "1348\u20131353",
       "group": "classics",
       "rank": 29,
       "translator": "John Payne",
       "profile": "decameron",
-      "description": "The complete one hundred stories, framed by the ten days, in John Payne’s public-domain translation.",
+      "description": "The complete one hundred stories, framed by the ten days, in John Payne\u2019s public-domain translation.",
       "reason": "The great Italian prose masterpiece beside Dante and Petrarch.",
       "status": "accepted",
       "expect": [
@@ -158,7 +158,7 @@
       "rank": 25,
       "translator": "James Legge",
       "profile": "tao",
-      "description": "Laozi’s complete eighty-one chapters in James Legge’s public-domain translation.",
+      "description": "Laozi\u2019s complete eighty-one chapters in James Legge\u2019s public-domain translation.",
       "reason": "Core classical wisdom beside the Bhagavad-Gita, Dhammapada and Analects.",
       "status": "accepted",
       "expect": [
@@ -179,7 +179,7 @@
       "rank": 26,
       "translator": "James Legge",
       "profile": "analects",
-      "description": "Confucius’s complete twenty books in James Legge’s public-domain translation.",
+      "description": "Confucius\u2019s complete twenty books in James Legge\u2019s public-domain translation.",
       "reason": "Core Chinese philosophical classic matching the Tao Te Ching and Dhammapada.",
       "status": "accepted",
       "expect": [
@@ -195,12 +195,12 @@
       "title": "Paradise Lost",
       "author": "John Milton",
       "pages": 300,
-      "written": "1667–1674",
+      "written": "1667\u20131674",
       "group": "classics",
       "rank": 30,
       "translator": "",
       "profile": "books-numeral",
-      "description": "Milton’s complete epic in ten books from the 1674 edition, from the Fall of Man through the expulsion from Eden.",
+      "description": "Milton\u2019s complete epic in ten books from the 1674 edition, from the Fall of Man through the expulsion from Eden.",
       "reason": "Canonical companion to Paradise Regained beside Dante and Milton.",
       "status": "accepted",
       "expect": [
@@ -230,7 +230,7 @@
       "rank": 31,
       "translator": "T. Bailey Saunders",
       "profile": "named-h2",
-      "description": "All nine essays of Schopenhauer’s Studies in Pessimism, with the translator’s note, in T. Bailey Saunders’s public-domain English translation.",
+      "description": "All nine essays of Schopenhauer\u2019s Studies in Pessimism, with the translator\u2019s note, in T. Bailey Saunders\u2019s public-domain English translation.",
       "reason": "Canonical pessimistic philosophy on suffering and inner life, balancing the existential shelf beside Kierkegaard, Boethius and Nietzsche.",
       "status": "accepted",
       "expect": [
@@ -261,7 +261,7 @@
       "rank": 38,
       "translator": "",
       "profile": "roman-chapters",
-      "description": "Matthew Lewis’s complete Gothic novel in twelve chapters, with the author’s preface and advertisement.",
+      "description": "Matthew Lewis\u2019s complete Gothic novel in twelve chapters, with the author\u2019s preface and advertisement.",
       "reason": "A foundational Gothic romance beside The Castle of Otranto and Melmoth the Wanderer, strengthening the dark shelf.",
       "status": "accepted",
       "expect": [
@@ -287,13 +287,13 @@
       "title": "The Aeneid",
       "author": "Virgil",
       "pages": 400,
-      "written": "29–19 BCE",
+      "written": "29\u201319 BCE",
       "group": "classics",
       "rank": 31,
       "translator": "John Dryden",
       "profile": "named-h2",
-      "description": "Virgil’s complete twelve-book epic in John Dryden’s public-domain verse translation.",
-      "reason": "Rome’s foundational epic and Dante’s guide, pairing naturally with Homer’s Iliad and the Divine Comedy.",
+      "description": "Virgil\u2019s complete twelve-book epic in John Dryden\u2019s public-domain verse translation.",
+      "reason": "Rome\u2019s foundational epic and Dante\u2019s guide, pairing naturally with Homer\u2019s Iliad and the Divine Comedy.",
       "status": "accepted",
       "expect": [
         12,
@@ -318,13 +318,13 @@
       "title": "Essays and Dialogues",
       "author": "Giacomo Leopardi",
       "pages": 216,
-      "written": "1824–1834",
+      "written": "1824\u20131834",
       "group": "existential",
       "rank": 32,
       "translator": "Charles Edwardes",
       "profile": "dialogues-h4",
-      "description": "All twenty-four Operette morali and the Biographical Sketch in Charles Edwardes’s 1882 public-domain English translation.",
-      "reason": "Leopardi’s foundational existential dialogues and essays stand beside Schopenhauer on the library’s existential shelf.",
+      "description": "All twenty-four Operette morali and the Biographical Sketch in Charles Edwardes\u2019s 1882 public-domain English translation.",
+      "reason": "Leopardi\u2019s foundational existential dialogues and essays stand beside Schopenhauer on the library\u2019s existential shelf.",
       "status": "accepted",
       "expect": [
         25,
@@ -353,7 +353,7 @@
       "rank": 39,
       "translator": "",
       "profile": "roman-chapters-preface",
-      "description": "Horace Walpole’s complete Gothic novel in five chapters, with Henry Morley’s introduction, the preface to the first edition, and the dedication sonnet.",
+      "description": "Horace Walpole\u2019s complete Gothic novel in five chapters, with Henry Morley\u2019s introduction, the preface to the first edition, and the dedication sonnet.",
       "reason": "The first Gothic novel, cited beside The Monk and foundational to the dark shelf.",
       "status": "accepted",
       "expect": [
@@ -383,7 +383,7 @@
       "rank": 33,
       "translator": "R. Dillon Boylan",
       "profile": "named-h2",
-      "description": "Goethe’s complete epistolary novel in R. Dillon Boylan’s public-domain English translation, with the editor’s preface.",
+      "description": "Goethe\u2019s complete epistolary novel in R. Dillon Boylan\u2019s public-domain English translation, with the editor\u2019s preface.",
       "reason": "Foundational novel of sensibility and inner turmoil, standing beside Kierkegaard, Dostoevsky and Leopardi on the existential shelf.",
       "status": "accepted",
       "expect": [
@@ -408,13 +408,13 @@
       "title": "The Oedipus Trilogy",
       "author": "Sophocles",
       "pages": 150,
-      "written": "c. 441–401 BCE",
+      "written": "c. 441\u2013401 BCE",
       "group": "ancient",
       "rank": 27,
       "translator": "Francis Storr",
       "profile": "drama-h2",
-      "description": "The complete texts of Oedipus the King, Oedipus at Colonus, and Antigone in Francis Storr’s public-domain verse translation.",
-      "reason": "Canonical Greek tragedy for the ancient shelf, pairing with Homer and Virgil and extending the library’s classical drama.",
+      "description": "The complete texts of Oedipus the King, Oedipus at Colonus, and Antigone in Francis Storr\u2019s public-domain verse translation.",
+      "reason": "Canonical Greek tragedy for the ancient shelf, pairing with Homer and Virgil and extending the library\u2019s classical drama.",
       "status": "accepted",
       "expect": [
         3,
@@ -443,8 +443,8 @@
       "rank": 32,
       "translator": "Samuel Butler",
       "profile": "books-numeral-preface",
-      "description": "Homer’s complete twenty-four books in Samuel Butler’s public-domain English prose translation, with both of the translator’s prefaces.",
-      "reason": "Homer’s Odyssey completes the epic pair beside the library’s Iliad and Virgil’s Aeneid, strengthening the public-domain classics shelf.",
+      "description": "Homer\u2019s complete twenty-four books in Samuel Butler\u2019s public-domain English prose translation, with both of the translator\u2019s prefaces.",
+      "reason": "Homer\u2019s Odyssey completes the epic pair beside the library\u2019s Iliad and Virgil\u2019s Aeneid, strengthening the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         26,
@@ -473,7 +473,7 @@
       "rank": 34,
       "translator": "Helen Zimmern",
       "profile": "named-h2",
-      "description": "Nietzsche’s complete prelude to a philosophy of the future in nine chapters, with his preface and the closing poem From the Heights, in Helen Zimmern’s public-domain English translation.",
+      "description": "Nietzsche\u2019s complete prelude to a philosophy of the future in nine chapters, with his preface and the closing poem From the Heights, in Helen Zimmern\u2019s public-domain English translation.",
       "reason": "Canonical Nietzsche companion to Thus Spake Zarathustra, standing beside Schopenhauer, Kierkegaard and Leopardi on the existential shelf.",
       "status": "accepted",
       "expect": [
@@ -498,19 +498,19 @@
       "title": "The Witch and Other Stories",
       "author": "Anton Chekhov",
       "pages": 250,
-      "written": "1885–1900",
+      "written": "1885\u20131900",
       "group": "existential",
       "rank": 35,
       "translator": "Constance Garnett",
       "profile": "named-h2",
-      "description": "Fifteen complete stories in Constance Garnett’s public-domain English translation, including The Witch, Gusev, The Student, In the Ravine, and Peasants.",
-      "reason": "Canonical Chekhov short fiction for the existential shelf, pairing with the library’s Chekhov editions and Russian psychological realism.",
+      "description": "Fifteen complete stories in Constance Garnett\u2019s public-domain English translation, including The Witch, Gusev, The Student, In the Ravine, and Peasants.",
+      "reason": "Canonical Chekhov short fiction for the existential shelf, pairing with the library\u2019s Chekhov editions and Russian psychological realism.",
       "status": "accepted",
       "expect": [
         15,
         "THE WITCH",
         "IT was approaching nightfall.",
-        "give, for Christ’s sake, that God’s blessing, the Heavenly Kingdom"
+        "give, for Christ\u2019s sake, that God\u2019s blessing, the Heavenly Kingdom"
       ],
       "source_sha256": "04cba52154f84b3eadef6fa1bc66d3cdf28217f5bd12caabbe118aeb0a640d2d",
       "cover_sha256": "89e17ff305f3c7d0623b6c10c782245bccd31cf32084c5711c72682d9dbd1841",
@@ -534,7 +534,7 @@
       "rank": 40,
       "translator": "",
       "profile": "preface-numeral-chapters",
-      "description": "Nathaniel Hawthorne’s complete novel of guilt, secrecy, and Puritan judgment, including The Custom-House and all twenty-four chapters.",
+      "description": "Nathaniel Hawthorne\u2019s complete novel of guilt, secrecy, and Puritan judgment, including The Custom-House and all twenty-four chapters.",
       "reason": "Canonical American psychological novel of conscience and punishment, standing beside Dracula, Frankenstein, and The Monk on the dark shelf.",
       "status": "accepted",
       "expect": [
@@ -564,12 +564,12 @@
       "rank": 36,
       "translator": "Louise Maude",
       "profile": "chapters-books",
-      "description": "Leo Tolstoy’s final great novel, in Louise Maude’s public-domain English translation: Prince Nekhludoff’s moral awakening after he serves on the jury that condemns Katusha Maslova.",
-      "reason": "Tolstoy’s last major novel belongs beside Anna Karenina, War and Peace and A Confession on the Russian and existential shelves.",
+      "description": "Leo Tolstoy\u2019s final great novel, in Louise Maude\u2019s public-domain English translation: Prince Nekhludoff\u2019s moral awakening after he serves on the jury that condemns Katusha Maslova.",
+      "reason": "Tolstoy\u2019s last major novel belongs beside Anna Karenina, War and Peace and A Confession on the Russian and existential shelves.",
       "status": "accepted",
       "expect": [
         130,
-        "Translator’s Preface",
+        "Translator\u2019s Preface",
         "Opinions about Tolstoy",
         "time alone will prove"
       ]
@@ -585,7 +585,7 @@
       "rank": 33,
       "translator": "",
       "profile": "registry-v2-custom",
-      "description": "Jane Austen’s comic novel of Emma Woodhouse, whose matchmaking schemes unsettle Highbury until Mr. Knightley challenges her judgment.",
+      "description": "Jane Austen\u2019s comic novel of Emma Woodhouse, whose matchmaking schemes unsettle Highbury until Mr. Knightley challenges her judgment.",
       "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
       "status": "accepted",
       "expect": [
@@ -605,13 +605,13 @@
       "rank": 34,
       "translator": "",
       "profile": "registry-v2-custom",
-      "description": "Louisa May Alcott’s complete four-part novel of Meg, Jo, Beth and Amy March growing up during and after the American Civil War.",
+      "description": "Louisa May Alcott\u2019s complete four-part novel of Meg, Jo, Beth and Amy March growing up during and after the American Civil War.",
       "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
       "status": "accepted",
       "expect": [
         47,
-        "Chapter One · Playing Pilgrims",
-        "Chapter One · Playing Pilgrims"
+        "Chapter One \u00b7 Playing Pilgrims",
+        "Chapter One \u00b7 Playing Pilgrims"
       ]
     },
     {
@@ -625,13 +625,13 @@
       "rank": 35,
       "translator": "",
       "profile": "registry-v2-custom",
-      "description": "Robert Louis Stevenson’s complete pirate adventure, from Billy Bones at the Admiral Benbow to Jim Hawkins’s voyage for Flint’s treasure.",
+      "description": "Robert Louis Stevenson\u2019s complete pirate adventure, from Billy Bones at the Admiral Benbow to Jim Hawkins\u2019s voyage for Flint\u2019s treasure.",
       "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
       "status": "accepted",
       "expect": [
         34,
-        "I · The Old Sea-dog at the “Admiral Benbow”",
-        "I · The Old Sea-dog at the “Admiral Benbow”"
+        "I \u00b7 The Old Sea-dog at the \u201cAdmiral Benbow\u201d",
+        "I \u00b7 The Old Sea-dog at the \u201cAdmiral Benbow\u201d"
       ]
     },
     {
@@ -645,13 +645,13 @@
       "rank": 41,
       "translator": "",
       "profile": "registry-v2-custom",
-      "description": "Arthur Conan Doyle’s complete Sherlock Holmes novel of the spectral hound haunting the Baskerville family on Dartmoor.",
+      "description": "Arthur Conan Doyle\u2019s complete Sherlock Holmes novel of the spectral hound haunting the Baskerville family on Dartmoor.",
       "reason": "Complete public-domain English edition from Project Gutenberg, adjacent to existing shelf.",
       "status": "accepted",
       "expect": [
         15,
-        "Chapter 1 · Mr. Sherlock Holmes",
-        "Chapter 1 · Mr. Sherlock Holmes"
+        "Chapter 1 \u00b7 Mr. Sherlock Holmes",
+        "Chapter 1 \u00b7 Mr. Sherlock Holmes"
       ]
     },
     {
@@ -665,12 +665,12 @@
       "rank": 37,
       "translator": "Benjamin Ricketson Tucker",
       "profile": "registry-v4-custom",
-      "description": "Five complete Tolstoy stories in Benjamin R. Tucker’s public-domain English translation: the novella The Kreutzer Sonata, its authorial afterword, Ivan the Fool, A Lost Opportunity, Polikushka, and The Candle.",
-      "reason": "Adds Tolstoy’s late novella and four short stories beside the library’s Tolstoy shelf.",
+      "description": "Five complete Tolstoy stories in Benjamin R. Tucker\u2019s public-domain English translation: the novella The Kreutzer Sonata, its authorial afterword, Ivan the Fool, A Lost Opportunity, Polikushka, and The Candle.",
+      "reason": "Adds Tolstoy\u2019s late novella and four short stories beside the library\u2019s Tolstoy shelf.",
       "status": "accepted",
       "expect": [
         50,
-        "Translator’s Preface",
+        "Translator\u2019s Preface",
         "On comparing with the original Russian",
         "not in evil, but in goodness"
       ]
@@ -681,13 +681,13 @@
       "title": "The Mantle, and Other Stories",
       "author": "Nikolai Gogol",
       "pages": 220,
-      "written": "1831–1842",
+      "written": "1831\u20131842",
       "group": "classics",
       "rank": 36,
       "translator": "Claud Field",
       "profile": "registry-v5-custom",
-      "description": "Five complete Gogol stories in Claud Field’s public-domain English translation, with Prosper Mérimée’s preface: The Mantle, The Nose, Memoirs of a Madman, A May Night, and The Viy.",
-      "reason": "Adds Gogol’s landmark short fiction beside Dead Souls on the Russian and classic fiction shelf.",
+      "description": "Five complete Gogol stories in Claud Field\u2019s public-domain English translation, with Prosper M\u00e9rim\u00e9e\u2019s preface: The Mantle, The Nose, Memoirs of a Madman, A May Night, and The Viy.",
+      "reason": "Adds Gogol\u2019s landmark short fiction beside Dead Souls on the Russian and classic fiction shelf.",
       "status": "accepted",
       "expect": [
         15,
@@ -707,7 +707,7 @@
       "rank": 28,
       "translator": "Benjamin Jowett",
       "profile": "registry-v6-custom",
-      "description": "Plato’s complete dialogue on justice and the ideal city in Benjamin Jowett’s public-domain English translation, with the full introduction and analysis and all ten books.",
+      "description": "Plato\u2019s complete dialogue on justice and the ideal city in Benjamin Jowett\u2019s public-domain English translation, with the full introduction and analysis and all ten books.",
       "reason": "Completes the core Plato shelf beside Symposium and Phaedo on the ancient philosophy shelf.",
       "status": "accepted",
       "expect": [
@@ -723,18 +723,18 @@
       "title": "The Woman in White",
       "author": "Wilkie Collins",
       "pages": 600,
-      "written": "1859–1860",
+      "written": "1859\u20131860",
       "group": "dark",
       "rank": 42,
       "translator": "",
       "profile": "registry-v7-custom",
-      "description": "Wilkie Collins’s complete Gothic sensation novel, told through the interlocking narratives of Walter Hartright, Marian Halcombe, and their witnesses as they uncover the conspiracy surrounding the woman in white.",
-      "reason": "A landmark English sensation novel beside the library’s Gothic and psychological fiction shelf.",
+      "description": "Wilkie Collins\u2019s complete Gothic sensation novel, told through the interlocking narratives of Walter Hartright, Marian Halcombe, and their witnesses as they uncover the conspiracy surrounding the woman in white.",
+      "reason": "A landmark English sensation novel beside the library\u2019s Gothic and psychological fiction shelf.",
       "status": "accepted",
       "expect": [
         63,
         "The Story Begun by Walter Hartright",
-        "This is the story of what a Woman’s patience can endure",
+        "This is the story of what a Woman\u2019s patience can endure",
         "let Marian end our Story"
       ]
     },
@@ -749,12 +749,12 @@
       "rank": 37,
       "translator": "",
       "profile": "registry-v8-custom",
-      "description": "Alexandre Dumas’s complete historical adventure novel, following d’Artagnan, Athos, Porthos, and Aramis through their service to Louis XIII and their struggle against Cardinal Richelieu.",
-      "reason": "A landmark public-domain adventure classic beside the library’s Dumas-era novel shelf.",
+      "description": "Alexandre Dumas\u2019s complete historical adventure novel, following d\u2019Artagnan, Athos, Porthos, and Aramis through their service to Louis XIII and their struggle against Cardinal Richelieu.",
+      "reason": "A landmark public-domain adventure classic beside the library\u2019s Dumas-era novel shelf.",
       "status": "accepted",
       "expect": [
         69,
-        "Author’s Preface",
+        "Author\u2019s Preface",
         "In which it is proved",
         "at the expense of his generous Eminence"
       ]
@@ -770,7 +770,7 @@
       "rank": 38,
       "translator": "",
       "profile": "registry-v9-custom",
-      "description": "Dorothy Stimson’s complete 1917 study of how Copernicus’s heliocentric theory was received, defended, and gradually accepted, with contemporary documents, appendices, bibliography, and source notes.",
+      "description": "Dorothy Stimson\u2019s complete 1917 study of how Copernicus\u2019s heliocentric theory was received, defended, and gradually accepted, with contemporary documents, appendices, bibliography, and source notes.",
       "reason": "Public-domain history of Copernicus and the Copernican revolution for the library shelf.",
       "status": "accepted",
       "expect": [
@@ -791,12 +791,12 @@
       "rank": 39,
       "translator": "",
       "profile": "registry-v9-custom",
-      "description": "Sir Thomas Heath’s complete 1920 study of Aristarchus of Samos, the ancient Greek astronomer who first proposed a heliocentric universe, with the history of Greek astronomy before him, bibliography, and chronology.",
+      "description": "Sir Thomas Heath\u2019s complete 1920 study of Aristarchus of Samos, the ancient Greek astronomer who first proposed a heliocentric universe, with the history of Greek astronomy before him, bibliography, and chronology.",
       "reason": "Public-domain companion to the Copernicus study on the history-of-science shelf.",
       "status": "accepted",
       "expect": [
         21,
-        "Part I · Greek Astronomy to Aristarchus",
+        "Part I \u00b7 Greek Astronomy to Aristarchus",
         "Bibliography",
         "Chronology"
       ]
@@ -812,14 +812,14 @@
       "rank": 43,
       "translator": "",
       "profile": "registry-v10-custom",
-      "description": "Wilkie Collins’s complete epistolary detective novel, told through the linked narratives of the Moonstone’s theft, its investigation, and the unraveling of the mystery.",
+      "description": "Wilkie Collins\u2019s complete epistolary detective novel, told through the linked narratives of the Moonstone\u2019s theft, its investigation, and the unraveling of the mystery.",
       "reason": "Foundational English detective novel beside The Woman in White on the Gothic and mystery shelf.",
       "status": "accepted",
       "expect": [
         66,
-        "Prologue · I",
-        "First Period · Chapter I",
-        "Epilogue · III · The Statement of Mr. Murthwaite (1850)"
+        "Prologue \u00b7 I",
+        "First Period \u00b7 Chapter I",
+        "Epilogue \u00b7 III \u00b7 The Statement of Mr. Murthwaite (1850)"
       ]
     },
     {
@@ -828,17 +828,17 @@
       "title": "The Count of Monte Cristo",
       "author": "Alexandre Dumas",
       "pages": 900,
-      "written": "1844–1845",
+      "written": "1844\u20131845",
       "group": "classics",
       "rank": 40,
       "translator": "",
       "profile": "registry-v11-custom",
-      "description": "Alexandre Dumas’s complete novel of Edmond Dantès’s imprisonment, escape, and vast revenge, across all five volumes and 117 chapters, with the translator’s notes.",
+      "description": "Alexandre Dumas\u2019s complete novel of Edmond Dant\u00e8s\u2019s imprisonment, escape, and vast revenge, across all five volumes and 117 chapters, with the translator\u2019s notes.",
       "reason": "A landmark public-domain adventure novel beside The Three Musketeers on the classic-fiction shelf.",
       "status": "accepted",
       "expect": [
         118,
-        "Chapter 1. Marseilles—The Arrival",
+        "Chapter 1. Marseilles\u2014The Arrival",
         "On the 24th of February, 1815",
         "Wait and hope"
       ]
@@ -854,12 +854,12 @@
       "rank": 44,
       "translator": "",
       "profile": "registry-v12-custom",
-      "description": "Ann Radcliffe’s complete Gothic romance of Emily St. Aubert, her imprisonment in the castle of Udolpho, and the mysteries surrounding her family, across all four volumes.",
-      "reason": "Foundational Gothic romance beside the library’s Radcliffe-influenced dark fiction shelf.",
+      "description": "Ann Radcliffe\u2019s complete Gothic romance of Emily St. Aubert, her imprisonment in the castle of Udolpho, and the mysteries surrounding her family, across all four volumes.",
+      "reason": "Foundational Gothic romance beside the library\u2019s Radcliffe-influenced dark fiction shelf.",
       "status": "accepted",
       "expect": [
         57,
-        "Volume 1 · Chapter I",
+        "Volume 1 \u00b7 Chapter I",
         "On the pleasant banks of the Garonne",
         "nor is the writer unrewarded"
       ]
@@ -875,14 +875,14 @@
       "rank": 29,
       "translator": "",
       "profile": "registry-v13-custom",
-      "description": "Aristotle’s complete ethics in a public-domain English translation, with J. A. Smith’s introduction, all ten books and their chapters, appendices, and full notes.",
+      "description": "Aristotle\u2019s complete ethics in a public-domain English translation, with J. A. Smith\u2019s introduction, all ten books and their chapters, appendices, and full notes.",
       "reason": "Core ancient philosophy text alongside Plato and the Stoics on the ancient shelf.",
       "status": "accepted",
       "expect": [
         121,
         "Introduction",
-        "BOOK I · Chapter I",
-        "BOOK X · Chapter VIII",
+        "BOOK I \u00b7 Chapter I",
+        "BOOK X \u00b7 Chapter VIII",
         "Notes",
         "Every art, and every science reduced to a teachable form",
         "See note, page 146"
@@ -899,14 +899,14 @@
       "rank": 45,
       "translator": "",
       "profile": "registry-v14-custom",
-      "description": "Fyodor Dostoevsky’s semi-autobiographical novel of prison life in Siberia, complete in both parts and all twenty-two chapters, in a public-domain English translation.",
-      "reason": "Major Dostoevsky novel missing from the library’s extensive Dostoevsky shelf.",
+      "description": "Fyodor Dostoevsky\u2019s semi-autobiographical novel of prison life in Siberia, complete in both parts and all twenty-two chapters, in a public-domain English translation.",
+      "reason": "Major Dostoevsky novel missing from the library\u2019s extensive Dostoevsky shelf.",
       "status": "accepted",
       "expect": [
         22,
-        "Part I · Chapter I · Ten Years a Convict",
-        "Part II · Chapter I · The Hospital",
-        "Part II · Chapter X · Freedom!",
+        "Part I \u00b7 Chapter I \u00b7 Ten Years a Convict",
+        "Part II \u00b7 Chapter I \u00b7 The Hospital",
+        "Part II \u00b7 Chapter X \u00b7 Freedom!",
         "In the midst of the steppes of the mountains",
         "the public shall judge for itself"
       ]
@@ -922,7 +922,7 @@
       "rank": 41,
       "translator": "Constance Garnett",
       "profile": "registry-v15-custom",
-      "description": "Ivan Turgenev’s novel of Elena, the artist Shubin, the student Bersenyev, and the Bulgarian revolutionary Insarov, complete in thirty-five chapters in Constance Garnett’s public-domain English translation.",
+      "description": "Ivan Turgenev\u2019s novel of Elena, the artist Shubin, the student Bersenyev, and the Bulgarian revolutionary Insarov, complete in thirty-five chapters in Constance Garnett\u2019s public-domain English translation.",
       "reason": "Classic Russian novel in a clearly credited public-domain Constance Garnett translation beside Fathers and Sons and the Russian shelf.",
       "status": "accepted",
       "expect": [
@@ -944,7 +944,7 @@
       "rank": 42,
       "translator": "Constance Garnett",
       "profile": "registry-v16-custom",
-      "description": "Ivan Turgenev’s novel of Dmitri Rudin, an eloquent idealist whose brilliance and weakness are tested among the provincial gentry, complete in twelve chapters and an epilogue in Constance Garnett’s public-domain English translation.",
+      "description": "Ivan Turgenev\u2019s novel of Dmitri Rudin, an eloquent idealist whose brilliance and weakness are tested among the provincial gentry, complete in twelve chapters and an epilogue in Constance Garnett\u2019s public-domain English translation.",
       "reason": "Classic Russian novel in a clearly credited public-domain Constance Garnett translation beside Fathers and Sons and On the Eve.",
       "status": "accepted",
       "expect": [
@@ -966,7 +966,7 @@
       "rank": 43,
       "translator": "Constance Garnett",
       "profile": "registry-v17-custom",
-      "description": "Ivan Turgenev’s novel of Fedor Lavretsky and Lisa Kalitin, returning home to the Russian countryside and confronting love, duty and the passing of generations, complete in forty-five chapters and an epilogue in Constance Garnett’s public-domain English translation.",
+      "description": "Ivan Turgenev\u2019s novel of Fedor Lavretsky and Lisa Kalitin, returning home to the Russian countryside and confronting love, duty and the passing of generations, complete in forty-five chapters and an epilogue in Constance Garnett\u2019s public-domain English translation.",
       "reason": "Classic Russian novel in a clearly credited public-domain Constance Garnett translation beside Fathers and Sons, On the Eve and Rudin.",
       "status": "accepted",
       "expect": [
@@ -988,7 +988,7 @@
       "rank": 44,
       "translator": "Constance Garnett",
       "profile": "registry-v18-custom",
-      "description": "Ivan Turgenev’s novel of Grigory Litvinov and Irina in Baden-Baden, setting personal love against the illusions and false enthusiasms of Russian society abroad, complete in twenty-eight chapters in Constance Garnett’s public-domain English translation.",
+      "description": "Ivan Turgenev\u2019s novel of Grigory Litvinov and Irina in Baden-Baden, setting personal love against the illusions and false enthusiasms of Russian society abroad, complete in twenty-eight chapters in Constance Garnett\u2019s public-domain English translation.",
       "reason": "Complete Turgenev novel in a clearly credited public-domain Constance Garnett translation beside the growing Russian shelf.",
       "status": "accepted",
       "expect": [
@@ -1010,21 +1010,21 @@
       "rank": 45,
       "translator": "R. S. Townsend",
       "profile": "registry-v19-custom",
-      "description": "Ivan Turgenev’s final novel, following the young idealist Nejdanov and the ‘going to the people’ movement among reformers, peasants and revolutionaries in provincial Russia, complete in thirty-eight chapters in R. S. Townsend’s public-domain English translation.",
+      "description": "Ivan Turgenev\u2019s final novel, following the young idealist Nejdanov and the \u2018going to the people\u2019 movement among reformers, peasants and revolutionaries in provincial Russia, complete in thirty-eight chapters in R. S. Townsend\u2019s public-domain English translation.",
       "reason": "Complete late Turgenev novel in a clearly credited public-domain English translation beside Fathers and Sons, Rudin, On the Eve, Smoke and A House of Gentlefolk.",
       "status": "accepted",
       "expect": [
         38,
         "Chapter I",
         "Chapter XXXVIII",
-        "At one o’clock in the afternoon of a spring day in the year 1868",
+        "At one o\u2019clock in the afternoon of a spring day in the year 1868",
         "Anonymous Russia!"
       ]
     },
     {
       "id": "les-miserables",
       "pg": 135,
-      "title": "Les Misérables",
+      "title": "Les Mis\u00e9rables",
       "author": "Victor Hugo",
       "pages": 1488,
       "written": "1862",
@@ -1032,15 +1032,15 @@
       "rank": 46,
       "translator": "Isabel Florence Hapgood",
       "profile": "registry-v20-custom",
-      "description": "Victor Hugo’s complete Les Misérables—all five volumes, every book and all 365 chapters, with the author’s preface and letter to his Italian publisher—in Isabel Florence Hapgood’s classic public-domain English translation.",
+      "description": "Victor Hugo\u2019s complete Les Mis\u00e9rables\u2014all five volumes, every book and all 365 chapters, with the author\u2019s preface and letter to his Italian publisher\u2014in Isabel Florence Hapgood\u2019s classic public-domain English translation.",
       "reason": "Landmark nineteenth-century novel absent from the public-domain classics shelf, in the complete public-domain Hapgood translation.",
       "status": "accepted",
       "expect": [
         367,
         "Preface",
-        "Volume I — Fantine · Book First — A Just Man · Chapter I — M. Myriel",
+        "Volume I \u2014 Fantine \u00b7 Book First \u2014 A Just Man \u00b7 Chapter I \u2014 M. Myriel",
         "Letter to M. Daelli",
-        "In 1815, M. Charles-François-Bienvenu Myriel was Bishop",
+        "In 1815, M. Charles-Fran\u00e7ois-Bienvenu Myriel was Bishop",
         "as the night comes when day is gone"
       ]
     },
@@ -1055,13 +1055,13 @@
       "rank": 47,
       "translator": "Isabel Florence Hapgood",
       "profile": "registry-v21-custom",
-      "description": "Victor Hugo’s Notre-Dame de Paris—also known as The Hunchback of Notre-Dame—complete in both volumes, all eleven books and fifty-nine chapters, with the author’s note added to the definitive edition, in Isabel Florence Hapgood’s public-domain English translation.",
-      "reason": "Major Hugo Gothic novel missing from the Gothic and public-domain classics shelves, in the complete public-domain Hapgood translation beside Les Misérables.",
+      "description": "Victor Hugo\u2019s Notre-Dame de Paris\u2014also known as The Hunchback of Notre-Dame\u2014complete in both volumes, all eleven books and fifty-nine chapters, with the author\u2019s note added to the definitive edition, in Isabel Florence Hapgood\u2019s public-domain English translation.",
+      "reason": "Major Hugo Gothic novel missing from the Gothic and public-domain classics shelves, in the complete public-domain Hapgood translation beside Les Mis\u00e9rables.",
       "status": "accepted",
       "expect": [
         60,
-        "Volume I · Book First · Chapter I — The Grand Hall",
-        "Volume II · Book Eleventh · Chapter IV — The Marriage of Quasimodo",
+        "Volume I \u00b7 Book First \u00b7 Chapter I \u2014 The Grand Hall",
+        "Volume II \u00b7 Book Eleventh \u00b7 Chapter IV \u2014 The Marriage of Quasimodo",
         "Note Added to the Definitive Edition",
         "Three hundred and forty-eight years, six months, and nineteen days ago",
         "he fell to dust"
@@ -1078,13 +1078,13 @@
       "rank": 48,
       "translator": "",
       "profile": "registry-v22-custom",
-      "description": "Nikolai Gogol’s heroic historical novella of the old Cossack Taras Bulba, his sons Ostap and Andrii, the Zaporozhian Sich and the Ukrainian steppe, complete in twelve chapters in a public-domain English translation.",
+      "description": "Nikolai Gogol\u2019s heroic historical novella of the old Cossack Taras Bulba, his sons Ostap and Andrii, the Zaporozhian Sich and the Ukrainian steppe, complete in twelve chapters in a public-domain English translation.",
       "reason": "Major Gogol novella missing from the Russian classics shelf beside Dead Souls and The Mantle, and foundational for Ukrainian/Cossack literary tradition.",
       "status": "accepted",
       "expect": [
         12,
-        "Taras Bulba · Chapter I",
-        "Taras Bulba · Chapter XII",
+        "Taras Bulba \u00b7 Chapter I",
+        "Taras Bulba \u00b7 Chapter XII",
         "Turn round, my boy",
         "Blessed be the father of such a son"
       ]
@@ -1100,13 +1100,13 @@
       "rank": 49,
       "translator": "Aline Delano",
       "profile": "registry-v23-custom",
-      "description": "Victor Hugo’s final novel, set in the counter-revolutionary Vendée of 1793, tracing the conflict between Cimourdain, Gauvain and the royalist Lantenac across three parts and eighteen books in Aline Delano’s public-domain English translation.",
-      "reason": "Victor Hugo’s final novel in a clearly credited 1889 public-domain translation beside Les Misérables and Notre-Dame de Paris.",
+      "description": "Victor Hugo\u2019s final novel, set in the counter-revolutionary Vend\u00e9e of 1793, tracing the conflict between Cimourdain, Gauvain and the royalist Lantenac across three parts and eighteen books in Aline Delano\u2019s public-domain English translation.",
+      "reason": "Victor Hugo\u2019s final novel in a clearly credited 1889 public-domain translation beside Les Mis\u00e9rables and Notre-Dame de Paris.",
       "status": "accepted",
       "expect": [
         77,
-        "Part I · Book I — The Forest of La Saudraie",
-        "Part III · Book VII — Feudality and Revolution · Chapter VI — Still the Sun Rises",
+        "Part I \u00b7 Book I \u2014 The Forest of La Saudraie",
+        "Part III \u00b7 Book VII \u2014 Feudality and Revolution \u00b7 Chapter VI \u2014 Still the Sun Rises",
         "During the last days of May, 1793",
         "one blending with the radiance of the other"
       ]
@@ -1122,13 +1122,13 @@
       "rank": 50,
       "translator": "W. Moy Thomas",
       "profile": "registry-v24-custom",
-      "description": "Victor Hugo’s Channel Islands novel of the fisherman Gilliatt, the shipwrecked steamship Durande, the Guernsey coast and the sea itself, complete across three parts, fourteen books and ninety-six chapters in W. Moy Thomas’s public-domain English translation.",
-      "reason": "Complete Victor Hugo sea novel in a clearly credited public-domain translation beside Les Misérables, Notre-Dame de Paris and Ninety-Three.",
+      "description": "Victor Hugo\u2019s Channel Islands novel of the fisherman Gilliatt, the shipwrecked steamship Durande, the Guernsey coast and the sea itself, complete across three parts, fourteen books and ninety-six chapters in W. Moy Thomas\u2019s public-domain English translation.",
+      "reason": "Complete Victor Hugo sea novel in a clearly credited public-domain translation beside Les Mis\u00e9rables, Notre-Dame de Paris and Ninety-Three.",
       "status": "accepted",
       "expect": [
         96,
-        "Part I — Sieur Clubin · Book I — The History of a Bad Reputation · Chapter I — A Word Written on a White Page",
-        "Part III — Déruchette · Book III — The Departure of the Cashmere · Chapter V — The Great Tomb",
+        "Part I \u2014 Sieur Clubin \u00b7 Book I \u2014 The History of a Bad Reputation \u00b7 Chapter I \u2014 A Word Written on a White Page",
+        "Part III \u2014 D\u00e9ruchette \u00b7 Book III \u2014 The Departure of the Cashmere \u00b7 Chapter V \u2014 The Great Tomb",
         "Christmas Day in the year 182",
         "Nothing was visible now but the sea"
       ]
@@ -1144,29 +1144,29 @@
       "rank": 51,
       "translator": "",
       "profile": "registry-v25-custom",
-      "description": "Victor Hugo’s historical romance of Gwynplaine, Dea, Ursus and the Comprachicos in seventeenth-century England, subtitled A Romance of English History, complete with both preliminary chapters, both parts, every book and all one hundred and one chapters.",
-      "reason": "Complete Victor Hugo novel in a public-domain English translation beside Les Misérables, Notre-Dame de Paris, Toilers of the Sea and Ninety-Three.",
+      "description": "Victor Hugo\u2019s historical romance of Gwynplaine, Dea, Ursus and the Comprachicos in seventeenth-century England, subtitled A Romance of English History, complete with both preliminary chapters, both parts, every book and all one hundred and one chapters.",
+      "reason": "Complete Victor Hugo novel in a public-domain English translation beside Les Mis\u00e9rables, Notre-Dame de Paris, Toilers of the Sea and Ninety-Three.",
       "status": "accepted",
       "expect": [
         103,
-        "Preliminary Chapter — Ursus",
-        "Another Preliminary Chapter — The Comprachicos",
-        "Conclusion · Chapter IV — Nay; on High!",
+        "Preliminary Chapter \u2014 Ursus",
+        "Another Preliminary Chapter \u2014 The Comprachicos",
+        "Conclusion \u00b7 Chapter IV \u2014 Nay; on High!",
         "Ursus and Homo were fast friends",
         "Nay; on High!"
       ]
     },
     {
       "id": "when-demons-surface-preview",
-      "title": "When Demons Surface — Chapter One Preview",
+      "title": "When Demons Surface \u2014 Chapter One Preview",
       "author": "Steve Dabbs",
       "pages": 24,
       "written": "2024",
       "group": "ancient",
       "rank": 90,
       "profile": "registry-v26-permission-preview",
-      "description": "Author-hosted Baker Books preview PDF (pp. 11–25), included used by permission of Baker Books as a clearly labelled preview; full book remains protected.",
-      "rights": "Used by permission of Baker Books · promotional preview PDF from stevedabbs.org"
+      "description": "Author-hosted Baker Books preview PDF (pp. 11\u201325), included used by permission of Baker Books as a clearly labelled preview; full book remains protected.",
+      "rights": "Used by permission of Baker Books \u00b7 promotional preview PDF from stevedabbs.org"
     },
     {
       "id": "uncles-dream-and-the-permanent-husband",
@@ -1179,15 +1179,15 @@
       "rank": 46,
       "translator": "Frederick Whishaw",
       "profile": "registry-v30-custom",
-      "description": "Two complete Dostoevsky novellas in Frederick Whishaw’s public-domain English translation: Uncle’s Dream, a comic intrigue of provincial society and a deluded prince, and The Permanent Husband, a dark drama of jealousy, marriage and confrontation.",
-      "reason": "Two missing Dostoevsky novellas in a clearly credited nineteenth-century public-domain English translation beside the library’s Dostoevsky shelf.",
+      "description": "Two complete Dostoevsky novellas in Frederick Whishaw\u2019s public-domain English translation: Uncle\u2019s Dream, a comic intrigue of provincial society and a deluded prince, and The Permanent Husband, a dark drama of jealousy, marriage and confrontation.",
+      "reason": "Two missing Dostoevsky novellas in a clearly credited nineteenth-century public-domain English translation beside the library\u2019s Dostoevsky shelf.",
       "status": "accepted",
       "expect": [
         32,
-        "Uncle’s Dream · Chapter I",
-        "Uncle’s Dream · Chapter XV",
-        "The Permanent Husband · Chapter I",
-        "The Permanent Husband · Chapter XVII",
+        "Uncle\u2019s Dream \u00b7 Chapter I",
+        "Uncle\u2019s Dream \u00b7 Chapter XV",
+        "The Permanent Husband \u00b7 Chapter I",
+        "The Permanent Husband \u00b7 Chapter XVII",
         "Maria Alexandrovna Moskaleva",
         "Short for Alexander and Nadejda"
       ]
@@ -1198,18 +1198,18 @@
       "title": "The Analects of Confucius (from the Chinese Classics)",
       "author": "Confucius",
       "pages": 160,
-      "written": "c. 5th–3rd century BC",
+      "written": "c. 5th\u20133rd century BC",
       "group": "ancient",
       "rank": 91,
       "translator": "James Legge",
       "profile": "registry-v31-custom",
-      "description": "Confucius’s Analects, the foundational collection of sayings and dialogues on learning, virtue, ritual and government, complete in all twenty books in James Legge’s classic public-domain English translation from The Chinese Classics.",
+      "description": "Confucius\u2019s Analects, the foundational collection of sayings and dialogues on learning, virtue, ritual and government, complete in all twenty books in James Legge\u2019s classic public-domain English translation from The Chinese Classics.",
       "reason": "Foundational ancient wisdom text absent from the ancient and religious shelf, in a clearly credited public-domain translation by James Legge.",
       "status": "accepted",
       "expect": [
         20,
-        "Book I — Hsio R",
-        "Book XX — Yao Yueh",
+        "Book I \u2014 Hsio R",
+        "Book XX \u2014 Yao Yueh",
         "CHAPTER I. 1. The Master said",
         "not knowing the force of words"
       ]
@@ -1225,15 +1225,15 @@
       "rank": 92,
       "translator": "Lionel Giles",
       "profile": "registry-v32-custom",
-      "description": "Sun Tzu’s classic treatise on strategy, leadership and the conduct of war, complete in all thirteen chapters with Lionel Giles’s public-domain English translation and his critical notes.",
-      "reason": "Foundational ancient strategic text missing from the ancient classics shelf, in Lionel Giles’s clearly credited 1910 public-domain translation beside the Analects.",
+      "description": "Sun Tzu\u2019s classic treatise on strategy, leadership and the conduct of war, complete in all thirteen chapters with Lionel Giles\u2019s public-domain English translation and his critical notes.",
+      "reason": "Foundational ancient strategic text missing from the ancient classics shelf, in Lionel Giles\u2019s clearly credited 1910 public-domain translation beside the Analects.",
       "status": "accepted",
       "expect": [
         13,
-        "Chapter I — Laying Plans",
-        "Chapter VII — Manœuvering",
-        "Chapter XIII — The Use of Spies",
-        "Sun Tzŭ said: Raising a host of a hundred thousand men",
+        "Chapter I \u2014 Laying Plans",
+        "Chapter VII \u2014 Man\u0153uvering",
+        "Chapter XIII \u2014 The Use of Spies",
+        "Sun Tz\u016d said: Raising a host of a hundred thousand men",
         "Marshal Turenne"
       ]
     },
@@ -1241,20 +1241,20 @@
       "id": "villette",
       "pg": 9182,
       "title": "Villette",
-      "author": "Charlotte Brontë",
+      "author": "Charlotte Bront\u00eb",
       "pages": 480,
       "written": "1853",
       "group": "classics",
       "rank": 52,
       "translator": "",
       "profile": "registry-v33-custom",
-      "description": "Charlotte Brontë’s final novel, following Lucy Snowe from England to the fictional continental city of Villette and Madame Beck’s school, complete in all forty-two chapters.",
-      "reason": "Major Brontë novel absent beside Jane Eyre and Wuthering Heights on the public-domain classics and Gothic shelves.",
+      "description": "Charlotte Bront\u00eb\u2019s final novel, following Lucy Snowe from England to the fictional continental city of Villette and Madame Beck\u2019s school, complete in all forty-two chapters.",
+      "reason": "Major Bront\u00eb novel absent beside Jane Eyre and Wuthering Heights on the public-domain classics and Gothic shelves.",
       "status": "accepted",
       "expect": [
         42,
-        "Chapter I — Bretton",
-        "Chapter XLII — Finis",
+        "Chapter I \u2014 Bretton",
+        "Chapter XLII \u2014 Finis",
         "My godmother lived in a handsome house",
         "Farewell"
       ]
@@ -1263,19 +1263,19 @@
       "id": "the-tenant-of-wildfell-hall",
       "pg": 969,
       "title": "The Tenant of Wildfell Hall",
-      "author": "Anne Brontë",
+      "author": "Anne Bront\u00eb",
       "pages": 528,
       "written": "1848",
       "group": "classics",
       "rank": 53,
       "translator": "",
       "profile": "registry-v34-custom",
-      "description": "Anne Brontë’s bold novel of Helen Graham, Gilbert Markham and the secrets of Wildfell Hall, told through letters and diaries, complete with the author’s preface to the second edition and all fifty-three chapters.",
-      "reason": "Anne Brontë’s major Gothic and public-domain novel absent from the Brontë shelf beside Jane Eyre, Wuthering Heights and Villette.",
+      "description": "Anne Bront\u00eb\u2019s bold novel of Helen Graham, Gilbert Markham and the secrets of Wildfell Hall, told through letters and diaries, complete with the author\u2019s preface to the second edition and all fifty-three chapters.",
+      "reason": "Anne Bront\u00eb\u2019s major Gothic and public-domain novel absent from the Bront\u00eb shelf beside Jane Eyre, Wuthering Heights and Villette.",
       "status": "accepted",
       "expect": [
         54,
-        "Author’s Preface to the Second Edition",
+        "Author\u2019s Preface to the Second Edition",
         "Chapter I",
         "Chapter LIII",
         "You must go back with me to the autumn of 1827",
@@ -1286,20 +1286,20 @@
       "id": "shirley",
       "pg": 30486,
       "title": "Shirley",
-      "author": "Charlotte Brontë",
+      "author": "Charlotte Bront\u00eb",
       "pages": 512,
       "written": "1849",
       "group": "classics",
       "rank": 54,
       "translator": "",
       "profile": "registry-v35-custom",
-      "description": "Charlotte Brontë’s novel of Shirley Keeldar, Caroline Helstone, Robert Moore and the mill town of Briarfield during the industrial troubles of the Napoleonic era, complete in all thirty-seven chapters.",
-      "reason": "Major Charlotte Brontë novel absent beside Jane Eyre, Villette and the Anne and Emily Brontë novels.",
+      "description": "Charlotte Bront\u00eb\u2019s novel of Shirley Keeldar, Caroline Helstone, Robert Moore and the mill town of Briarfield during the industrial troubles of the Napoleonic era, complete in all thirty-seven chapters.",
+      "reason": "Major Charlotte Bront\u00eb novel absent beside Jane Eyre, Villette and the Anne and Emily Bront\u00eb novels.",
       "status": "accepted",
       "expect": [
         37,
-        "Chapter I — Levitical",
-        "Chapter XXXVII — The Winding-Up",
+        "Chapter I \u2014 Levitical",
+        "Chapter XXXVII \u2014 The Winding-Up",
         "Of late years an abundant shower of curates",
         "God speed him in the quest"
       ]
@@ -1308,20 +1308,20 @@
       "id": "agnes-grey",
       "pg": 767,
       "title": "Agnes Grey",
-      "author": "Anne Brontë",
+      "author": "Anne Bront\u00eb",
       "pages": 272,
       "written": "1847",
       "group": "classics",
       "rank": 55,
       "translator": "",
       "profile": "registry-v36-custom",
-      "description": "Anne Brontë’s first novel, following Agnes Grey as a young governess in Victorian England and her experiences with the Bloomfield and Murray families, complete in all twenty-five chapters.",
-      "reason": "Anne Brontë’s first novel absent beside The Tenant of Wildfell Hall and the other Brontë novels.",
+      "description": "Anne Bront\u00eb\u2019s first novel, following Agnes Grey as a young governess in Victorian England and her experiences with the Bloomfield and Murray families, complete in all twenty-five chapters.",
+      "reason": "Anne Bront\u00eb\u2019s first novel absent beside The Tenant of Wildfell Hall and the other Bront\u00eb novels.",
       "status": "accepted",
       "expect": [
         25,
-        "Chapter I — The Parsonage",
-        "Chapter XXV — Conclusion",
+        "Chapter I \u2014 The Parsonage",
+        "Chapter XXV \u2014 Conclusion",
         "All true histories contain instruction",
         "Mr. Weston"
       ]
@@ -1330,20 +1330,20 @@
       "id": "the-professor",
       "pg": 1028,
       "title": "The Professor",
-      "author": "Charlotte Brontë",
+      "author": "Charlotte Bront\u00eb",
       "pages": 320,
       "written": "1857",
       "group": "classics",
       "rank": 56,
       "translator": "",
       "profile": "registry-v37-custom",
-      "description": "Charlotte Brontë’s first written novel, following William Crimsworth from England to a boys’ school and a girls’ school in Belgium, complete with the author’s preface and all twenty-five chapters.",
-      "reason": "Charlotte Brontë’s remaining novel absent from the Brontë shelf beside Jane Eyre, Shirley, Villette, Agnes Grey and The Tenant of Wildfell Hall.",
+      "description": "Charlotte Bront\u00eb\u2019s first written novel, following William Crimsworth from England to a boys\u2019 school and a girls\u2019 school in Belgium, complete with the author\u2019s preface and all twenty-five chapters.",
+      "reason": "Charlotte Bront\u00eb\u2019s remaining novel absent from the Bront\u00eb shelf beside Jane Eyre, Shirley, Villette, Agnes Grey and The Tenant of Wildfell Hall.",
       "status": "accepted",
       "expect": [
         26,
         "Preface",
-        "Chapter I — Introductory",
+        "Chapter I \u2014 Introductory",
         "Chapter XXV",
         "This little book was written before",
         "Papa, come!"
@@ -1360,8 +1360,8 @@
       "rank": 57,
       "translator": "",
       "profile": "registry-v38-custom",
-      "description": "Jane Austen’s playful Gothic novel following Catherine Morland from her ordinary English childhood to Bath, the Tilney family and Northanger Abbey, complete with the authoress’s advertisement and all thirty-one chapters.",
-      "reason": "Jane Austen’s Gothic novel absent beside Emma on the public-domain classics and Gothic shelves.",
+      "description": "Jane Austen\u2019s playful Gothic novel following Catherine Morland from her ordinary English childhood to Bath, the Tilney family and Northanger Abbey, complete with the authoress\u2019s advertisement and all thirty-one chapters.",
+      "reason": "Jane Austen\u2019s Gothic novel absent beside Emma on the public-domain classics and Gothic shelves.",
       "status": "accepted",
       "expect": [
         32,
@@ -1383,8 +1383,8 @@
       "rank": 58,
       "translator": "",
       "profile": "registry-v39-custom",
-      "description": "Jane Austen’s final novel, following Anne Elliot, Captain Frederick Wentworth and the quiet pressures of family, memory and second chances in Regency England, complete in all twenty-four chapters.",
-      "reason": "Jane Austen’s final novel absent beside Emma and Northanger Abbey on the public-domain classics shelf.",
+      "description": "Jane Austen\u2019s final novel, following Anne Elliot, Captain Frederick Wentworth and the quiet pressures of family, memory and second chances in Regency England, complete in all twenty-four chapters.",
+      "reason": "Jane Austen\u2019s final novel absent beside Emma and Northanger Abbey on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         24,
@@ -1405,15 +1405,15 @@
       "rank": 59,
       "translator": "",
       "profile": "registry-v40-custom",
-      "description": "Jane Austen’s first published novel, contrasting the sense of Elinor Dashwood with the sensibility of her sister Marianne amid inheritance, love and family fortune, complete in all fifty chapters.",
-      "reason": "Jane Austen’s first published novel absent beside Emma, Northanger Abbey and Persuasion on the public-domain classics shelf.",
+      "description": "Jane Austen\u2019s first published novel, contrasting the sense of Elinor Dashwood with the sensibility of her sister Marianne amid inheritance, love and family fortune, complete in all fifty chapters.",
+      "reason": "Jane Austen\u2019s first published novel absent beside Emma, Northanger Abbey and Persuasion on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         50,
         "Chapter I",
         "Chapter L",
         "The family of Dashwood had long been settled in Sussex",
-        "Marianne’s abilities were, in many respects"
+        "Marianne\u2019s abilities were, in many respects"
       ]
     },
     {
@@ -1427,8 +1427,8 @@
       "rank": 60,
       "translator": "",
       "profile": "registry-v41-custom",
-      "description": "Jane Austen’s novel of Fanny Price, her upbringing at Mansfield Park with the Bertram family, and the moral and romantic conflicts of her cousins and their circle, complete in all forty-eight chapters.",
-      "reason": "Jane Austen’s Mansfield Park absent; completes the six published Austen novels beside Emma, Sense and Sensibility, Northanger Abbey and Persuasion.",
+      "description": "Jane Austen\u2019s novel of Fanny Price, her upbringing at Mansfield Park with the Bertram family, and the moral and romantic conflicts of her cousins and their circle, complete in all forty-eight chapters.",
+      "reason": "Jane Austen\u2019s Mansfield Park absent; completes the six published Austen novels beside Emma, Sense and Sensibility, Northanger Abbey and Persuasion.",
       "status": "accepted",
       "expect": [
         48,
@@ -1449,14 +1449,14 @@
       "translator": "",
       "pg": 145,
       "profile": "registry-v42-custom",
-      "description": "George Eliot’s panoramic novel of provincial English life and interconnected destinies in Middlemarch, centred on Dorothea Brooke, Tertius Lydgate and Rosamond Vincy, complete with the Prelude, all eight books and eighty-six chapters, and the Finale.",
-      "reason": "Landmark public-domain English novel absent from the classics shelf beside George Eliot’s shorter works and the nineteenth-century novel collection.",
+      "description": "George Eliot\u2019s panoramic novel of provincial English life and interconnected destinies in Middlemarch, centred on Dorothea Brooke, Tertius Lydgate and Rosamond Vincy, complete with the Prelude, all eight books and eighty-six chapters, and the Finale.",
+      "reason": "Landmark public-domain English novel absent from the classics shelf beside George Eliot\u2019s shorter works and the nineteenth-century novel collection.",
       "status": "accepted",
       "expect": [
         88,
         "Prelude",
-        "Book I — Miss Brooke · Chapter I",
-        "Book VIII — Sunset and Sunrise · Chapter LXXXVI",
+        "Book I \u2014 Miss Brooke \u00b7 Chapter I",
+        "Book VIII \u2014 Sunset and Sunrise \u00b7 Chapter LXXXVI",
         "Finale",
         "Who that cares much to know the history of man",
         "rest in unvisited tombs"
@@ -1473,13 +1473,13 @@
       "rank": 62,
       "translator": "",
       "profile": "registry-v43-custom",
-      "description": "George Eliot’s novel of Maggie and Tom Tulliver, Dorlcote Mill, the Floss and the conflicts of family, desire and provincial judgement, complete across all seven books and their chapters through the Conclusion.",
-      "reason": "George Eliot’s major early novel absent beside Middlemarch on the public-domain classics shelf.",
+      "description": "George Eliot\u2019s novel of Maggie and Tom Tulliver, Dorlcote Mill, the Floss and the conflicts of family, desire and provincial judgement, complete across all seven books and their chapters through the Conclusion.",
+      "reason": "George Eliot\u2019s major early novel absent beside Middlemarch on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         59,
-        "Book First — Boy and Girl · Chapter I — Outside Dorlcote Mill",
-        "Book Seventh — The Final Rescue · Conclusion",
+        "Book First \u2014 Boy and Girl \u00b7 Chapter I \u2014 Outside Dorlcote Mill",
+        "Book Seventh \u2014 The Final Rescue \u00b7 Conclusion",
         "A wide plain, where the broadening Floss",
         "In their death they were not divided"
       ]
@@ -1495,14 +1495,14 @@
       "rank": 63,
       "translator": "",
       "profile": "registry-v44-custom",
-      "description": "George Eliot’s novel of Silas Marner, the weaver of Raveloe, his stolen gold and the child Eppie who transforms his solitary life, complete in both parts, all twenty-one chapters and the Conclusion.",
-      "reason": "George Eliot’s classic short novel absent beside Middlemarch and The Mill on the Floss on the public-domain classics shelf.",
+      "description": "George Eliot\u2019s novel of Silas Marner, the weaver of Raveloe, his stolen gold and the child Eppie who transforms his solitary life, complete in both parts, all twenty-one chapters and the Conclusion.",
+      "reason": "George Eliot\u2019s classic short novel absent beside Middlemarch and The Mill on the Floss on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         22,
-        "Part I · Chapter I",
-        "Part II · Chapter XVI",
-        "Part II · Conclusion",
+        "Part I \u00b7 Chapter I",
+        "Part II \u00b7 Chapter XVI",
+        "Part II \u00b7 Conclusion",
         "In the days when the spinning-wheels hummed",
         "In their death they were not divided"
       ]
@@ -1518,13 +1518,13 @@
       "rank": 64,
       "translator": "",
       "profile": "registry-v45-custom",
-      "description": "George Eliot’s first published novel, tracing Adam Bede, Hetty Sorrel, Dinah Morris and Arthur Donnithorne through love, work and moral crisis in the rural Midlands, complete across all six books, fifty-five chapters and the Epilogue.",
-      "reason": "George Eliot’s debut novel absent beside Middlemarch, The Mill on the Floss and Silas Marner on the public-domain classics shelf.",
+      "description": "George Eliot\u2019s first published novel, tracing Adam Bede, Hetty Sorrel, Dinah Morris and Arthur Donnithorne through love, work and moral crisis in the rural Midlands, complete across all six books, fifty-five chapters and the Epilogue.",
+      "reason": "George Eliot\u2019s debut novel absent beside Middlemarch, The Mill on the Floss and Silas Marner on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         56,
-        "Book First · Chapter I — The Workshop",
-        "Book Sixth · Chapter LV — Marriage Bells",
+        "Book First \u00b7 Chapter I \u2014 The Workshop",
+        "Book Sixth \u00b7 Chapter LV \u2014 Marriage Bells",
         "Epilogue",
         "With a single drop of ink for a mirror",
         "it has been a hard day for thee"
@@ -1541,14 +1541,14 @@
       "translator": "",
       "pg": 1023,
       "profile": "registry-v46-custom",
-      "description": "Charles Dickens’s novel of Jarndyce and Jarndyce, Esther Summerson, Lady Dedlock, Inspector Bucket and the fog-bound world of Chancery and Bleak House, complete with the author’s preface and all sixty-seven chapters.",
-      "reason": "Charless Dickens’s major Gothic-inflected novel absent beside Great Expectations and A Christmas Carol on the public-domain classics shelf.",
+      "description": "Charles Dickens\u2019s novel of Jarndyce and Jarndyce, Esther Summerson, Lady Dedlock, Inspector Bucket and the fog-bound world of Chancery and Bleak House, complete with the author\u2019s preface and all sixty-seven chapters.",
+      "reason": "Charless Dickens\u2019s major Gothic-inflected novel absent beside Great Expectations and A Christmas Carol on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         68,
         "Preface",
-        "Chapter I — In Chancery",
-        "Chapter LXVII — The Close of Esther’s Narrative",
+        "Chapter I \u2014 In Chancery",
+        "Chapter LXVII \u2014 The Close of Esther\u2019s Narrative",
         "London. Michaelmas term lately over",
         "do without much beauty in me"
       ]
@@ -1564,15 +1564,15 @@
       "translator": "",
       "pg": 766,
       "profile": "registry-v47-custom",
-      "description": "Charles Dickens’s novel of David Copperfield’s life from childhood through authorship, friendship, love and loss in Victorian England, complete with both author prefaces and all sixty-four chapters.",
-      "reason": "Charles Dickens’s major autobiographical novel absent beside Bleak House, Great Expectations and A Christmas Carol on the public-domain classics shelf.",
+      "description": "Charles Dickens\u2019s novel of David Copperfield\u2019s life from childhood through authorship, friendship, love and loss in Victorian England, complete with both author prefaces and all sixty-four chapters.",
+      "reason": "Charles Dickens\u2019s major autobiographical novel absent beside Bleak House, Great Expectations and A Christmas Carol on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         66,
         "Preface to 1850 Edition",
         "Preface to the Charles Dickens Edition",
-        "Chapter 1 — I Am Born",
-        "Chapter 64 — A Last Retrospect",
+        "Chapter 1 \u2014 I Am Born",
+        "Chapter 64 \u2014 A Last Retrospect",
         "Whether I shall turn out to be the hero of my own life",
         "pointing upward"
       ]
@@ -1588,13 +1588,13 @@
       "translator": "",
       "pg": 730,
       "profile": "registry-v48-custom",
-      "description": "Charles Dickens’s Oliver Twist; or, The Parish Boy’s Progress, following the orphan Oliver through the workhouse, London’s criminal underworld and the machinations of Fagin, Sikes and Monks, complete in all fifty-three chapters.",
-      "reason": "Charles Dickens’s early Gothic-inflected social novel absent beside Bleak House, David Copperfield, Great Expectations and A Christmas Carol.",
+      "description": "Charles Dickens\u2019s Oliver Twist; or, The Parish Boy\u2019s Progress, following the orphan Oliver through the workhouse, London\u2019s criminal underworld and the machinations of Fagin, Sikes and Monks, complete in all fifty-three chapters.",
+      "reason": "Charles Dickens\u2019s early Gothic-inflected social novel absent beside Bleak House, David Copperfield, Great Expectations and A Christmas Carol.",
       "status": "accepted",
       "expect": [
         53,
-        "Chapter I — Treats of the Place Where Oliver Twist Was Born and of the Circumstances Attending His Birth",
-        "Chapter LIII — And Last",
+        "Chapter I \u2014 Treats of the Place Where Oliver Twist Was Born and of the Circumstances Attending His Birth",
+        "Chapter LIII \u2014 And Last",
         "Among other public buildings",
         "she was weak and erring"
       ]
@@ -1609,13 +1609,13 @@
       "rank": 68,
       "translator": "",
       "profile": "registry-v49-custom",
-      "description": "Charles Dickens’s novel of London and Paris during the French Revolution, following Charles Darnay, Sydney Carton, Lucie Manette and Madame Defarge through sacrifice and terror, complete in all three books and forty-five chapters.",
-      "reason": "Charles Dickens’s major historical novel absent beside Bleak House, David Copperfield, Oliver Twist and Great Expectations on the public-domain classics shelf.",
+      "description": "Charles Dickens\u2019s novel of London and Paris during the French Revolution, following Charles Darnay, Sydney Carton, Lucie Manette and Madame Defarge through sacrifice and terror, complete in all three books and forty-five chapters.",
+      "reason": "Charles Dickens\u2019s major historical novel absent beside Bleak House, David Copperfield, Oliver Twist and Great Expectations on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         45,
-        "Book the First — Recalled to Life · Chapter I — The Period",
-        "Book the Third — The Track of a Storm · Chapter XV — The Footsteps Die Out for Ever",
+        "Book the First \u2014 Recalled to Life \u00b7 Chapter I \u2014 The Period",
+        "Book the Third \u2014 The Track of a Storm \u00b7 Chapter XV \u2014 The Footsteps Die Out for Ever",
         "It was the best of times",
         "it is a far, far better rest that I go to"
       ]
@@ -1630,13 +1630,13 @@
       "rank": 69,
       "translator": "",
       "profile": "registry-v50-custom",
-      "description": "George Eliot’s final novel, interweaving Gwendolen Harleth’s marriage and reckoning with Daniel Deronda’s discovery of his origins and commitment to Mordecai and Mirah, complete in all eight books and seventy chapters.",
-      "reason": "George Eliot’s final novel absent alongside Middlemarch, The Mill on the Floss, Silas Marner and Adam Bede on the public-domain classics shelf.",
+      "description": "George Eliot\u2019s final novel, interweaving Gwendolen Harleth\u2019s marriage and reckoning with Daniel Deronda\u2019s discovery of his origins and commitment to Mordecai and Mirah, complete in all eight books and seventy chapters.",
+      "reason": "George Eliot\u2019s final novel absent alongside Middlemarch, The Mill on the Floss, Silas Marner and Adam Bede on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         70,
-        "Book I — The Spoiled Child · Chapter I",
-        "Book VIII — Fruit and Seed · Chapter LXX",
+        "Book I \u2014 The Spoiled Child \u00b7 Chapter I",
+        "Book VIII \u2014 Fruit and Seed \u00b7 Chapter LXX",
         "Men can do nothing without the make-believe of a beginning",
         "And what may quiet us in a death so noble"
       ]
@@ -1651,13 +1651,13 @@
       "rank": 70,
       "translator": "",
       "profile": "registry-v51-custom",
-      "description": "William Makepeace Thackeray’s satirical novel A Novel without a Hero, following Becky Sharp and Amelia Sedley through Regency society, marriage, ambition and the Napoleonic Wars, complete in all sixty-seven chapters.",
-      "reason": "William Makepeace Thackeray’s central Victorian satirical novel absent beside Dickens, Eliot and the Brontës on the public-domain classics shelf.",
+      "description": "William Makepeace Thackeray\u2019s satirical novel A Novel without a Hero, following Becky Sharp and Amelia Sedley through Regency society, marriage, ambition and the Napoleonic Wars, complete in all sixty-seven chapters.",
+      "reason": "William Makepeace Thackeray\u2019s central Victorian satirical novel absent beside Dickens, Eliot and the Bront\u00ebs on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         67,
-        "Chapter I — Chiswick Mall",
-        "Chapter LXVII — Which Contains Births, Marriages, and Deaths",
+        "Chapter I \u2014 Chiswick Mall",
+        "Chapter LXVII \u2014 Which Contains Births, Marriages, and Deaths",
         "While the present century was in its teens",
         "for our play is played out"
       ]
@@ -1672,14 +1672,14 @@
       "rank": 71,
       "translator": "",
       "profile": "registry-v52-custom",
-      "description": "William S. Knickerbocker’s 1927 anthology of founding scientific writings from Copernicus to Pasteur, including an English translation of Copernicus’s own dedicatory letter and Book I argument for a moving earth, alongside Kepler, Galileo, Harvey, Newton, Darwin and others.",
-      "reason": "Contains Copernicus’s own words in a public-domain 1927 English translation, which the still-protected Wallis (1939) and Rosen (1978) translations cannot supply; sits beside the existing Copernicus studies.",
+      "description": "William S. Knickerbocker\u2019s 1927 anthology of founding scientific writings from Copernicus to Pasteur, including an English translation of Copernicus\u2019s own dedicatory letter and Book I argument for a moving earth, alongside Kepler, Galileo, Harvey, Newton, Darwin and others.",
+      "reason": "Contains Copernicus\u2019s own words in a public-domain 1927 English translation, which the still-protected Wallis (1939) and Rosen (1978) translations cannot supply; sits beside the existing Copernicus studies.",
       "status": "accepted",
       "expect": [
         37,
         "Preface",
-        "II · Nicolaus Copernicus (1473-1543)",
-        "XXXVI · Robert Koch (1843-1910)",
+        "II \u00b7 Nicolaus Copernicus (1473-1543)",
+        "XXXVI \u00b7 Robert Koch (1843-1910)",
         "I can well believe, most holy father"
       ]
     },
@@ -1693,7 +1693,7 @@
       "rank": 72,
       "translator": "",
       "profile": "registry-v53-custom",
-      "description": "Sir Robert Stawell Ball’s 1895 popular history of astronomy, with a full chapter on Copernicus and further chapters on Ptolemy, Tycho Brahe, Galileo, Kepler, Newton, Halley, the Herschels, Laplace, Le Verrier and Adams.",
+      "description": "Sir Robert Stawell Ball\u2019s 1895 popular history of astronomy, with a full chapter on Copernicus and further chapters on Ptolemy, Tycho Brahe, Galileo, Kepler, Newton, Halley, the Herschels, Laplace, Le Verrier and Adams.",
       "reason": "Public-domain English Copernicus chapter adjacent to the existing Copernicus studies and the Knickerbocker anthology.",
       "status": "accepted",
       "expect": [
@@ -1714,13 +1714,13 @@
       "rank": 73,
       "translator": "",
       "profile": "registry-v54-custom",
-      "description": "Alfred Noyes’s 1922 poem sequence The Torch-Bearers, Volume I, tracing the astronomers from Copernicus through Tycho Brahe, Kepler, Galileo, Newton and the Herschels, with a prologue and epilogue set in a modern observatory.",
-      "reason": "Public-domain English Copernicus book in verse, adjacent to the existing Copernicus studies, the Knickerbocker anthology and Ball’s Great Astronomers.",
+      "description": "Alfred Noyes\u2019s 1922 poem sequence The Torch-Bearers, Volume I, tracing the astronomers from Copernicus through Tycho Brahe, Kepler, Galileo, Newton and the Herschels, with a prologue and epilogue set in a modern observatory.",
+      "reason": "Public-domain English Copernicus book in verse, adjacent to the existing Copernicus studies, the Knickerbocker anthology and Ball\u2019s Great Astronomers.",
       "status": "accepted",
       "expect": [
         29,
         "Prefatory Note",
-        "Book I — Copernicus",
+        "Book I \u2014 Copernicus",
         "Epilogue",
         "The neighbours gossiped idly at the door"
       ]
@@ -1730,19 +1730,19 @@
       "title": "Plays by Anton Chekhov, Second Series",
       "author": "Anton Chekhov",
       "pages": 300,
-      "written": "1880–1904",
+      "written": "1880\u20131904",
       "group": "classics",
       "rank": 74,
       "translator": "Julius West",
       "profile": "registry-v55-custom",
-      "description": "Julius West’s English translation of eight Chekhov plays — On the High Road, The Proposal, The Wedding, The Bear, A Tragedian in Spite of Himself, The Anniversary, The Three Sisters and The Cherry Orchard — with West’s introduction, complete in all acts.",
-      "reason": "Chekhov’s major plays in a public-domain English translation absent beside The Duel, The Black Monk and The Witch and Other Stories.",
+      "description": "Julius West\u2019s English translation of eight Chekhov plays \u2014 On the High Road, The Proposal, The Wedding, The Bear, A Tragedian in Spite of Himself, The Anniversary, The Three Sisters and The Cherry Orchard \u2014 with West\u2019s introduction, complete in all acts.",
+      "reason": "Chekhov\u2019s major plays in a public-domain English translation absent beside The Duel, The Black Monk and The Witch and Other Stories.",
       "status": "accepted",
       "expect": [
         17,
         "Introduction",
         "The Three Sisters",
-        "The Cherry Orchard · Act Four",
+        "The Cherry Orchard \u00b7 Act Four",
         "DUNYASHA. It will soon be two."
       ]
     },
@@ -1756,8 +1756,8 @@
       "rank": 75,
       "translator": "Louise and Aylmer Maude",
       "profile": "registry-v56-custom",
-      "description": "Leo Tolstoy’s Caucasus novel of the young Muscovite Olénin, who leaves city society for a Cossack village and is caught between the mountain girl Maryanka and the old hunter Daddy Eroshka, complete in all forty-two chapters.",
-      "reason": "Tolstoy’s Caucasus novel absent beside War and Peace, Anna Karenina and Resurrection on the public-domain classics shelf.",
+      "description": "Leo Tolstoy\u2019s Caucasus novel of the young Muscovite Ol\u00e9nin, who leaves city society for a Cossack village and is caught between the mountain girl Maryanka and the old hunter Daddy Eroshka, complete in all forty-two chapters.",
+      "reason": "Tolstoy\u2019s Caucasus novel absent beside War and Peace, Anna Karenina and Resurrection on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         42,
@@ -1776,7 +1776,7 @@
       "rank": 47,
       "translator": "",
       "profile": "registry-v57-custom",
-      "description": "Horace Walpole’s 1764 founding Gothic novel, in which the giant helmet that falls from the sky onto Prince Manfred’s son sets off a struggle over the lordship of Otranto, complete with the 1901 Cassell introduction, Walpole’s preface and dedication sonnet.",
+      "description": "Horace Walpole\u2019s 1764 founding Gothic novel, in which the giant helmet that falls from the sky onto Prince Manfred\u2019s son sets off a struggle over the lordship of Otranto, complete with the 1901 Cassell introduction, Walpole\u2019s preface and dedication sonnet.",
       "reason": "The founding Gothic novel absent beside The Mysteries of Udolpho, Carmilla and Dracula on the dark literature shelf.",
       "status": "accepted",
       "expect": [
@@ -1797,13 +1797,13 @@
       "rank": 48,
       "translator": "",
       "profile": "registry-v58-custom",
-      "description": "J. Sheridan Le Fanu’s 1864 Gothic novel of Maud Ruthyn, sent to the remote Derbyshire estate of her sinister Uncle Silas, complete with the author’s preliminary word, all sixty-five chapters and the conclusion.",
-      "reason": "Le Fanu’s major Gothic novel absent beside Carmilla, The Mysteries of Udolpho and The Castle of Otranto on the dark literature shelf.",
+      "description": "J. Sheridan Le Fanu\u2019s 1864 Gothic novel of Maud Ruthyn, sent to the remote Derbyshire estate of her sinister Uncle Silas, complete with the author\u2019s preliminary word, all sixty-five chapters and the conclusion.",
+      "reason": "Le Fanu\u2019s major Gothic novel absent beside Carmilla, The Mysteries of Udolpho and The Castle of Otranto on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         67,
         "A Preliminary Word",
-        "Chapter I — Austin Ruthyn, of Knowl, and His Daughter",
+        "Chapter I \u2014 Austin Ruthyn, of Knowl, and His Daughter",
         "Conclusion",
         "It was winter"
       ]
@@ -1818,8 +1818,8 @@
       "rank": 49,
       "translator": "",
       "profile": "registry-v61-custom",
-      "description": "William Beckford’s Gothic-Oriental tale of the Caliph Vathek, who builds a tower of fifteen thousand steps to reach the palace of Eblis, in the 1849 George Slater edition with William North’s memoir, the 1786 preface, the complete tale and critical notes.",
-      "reason": "Beckford’s Gothic-Oriental classic absent beside The Castle of Otranto, The Monk and Uncle Silas on the dark literature shelf.",
+      "description": "William Beckford\u2019s Gothic-Oriental tale of the Caliph Vathek, who builds a tower of fifteen thousand steps to reach the palace of Eblis, in the 1849 George Slater edition with William North\u2019s memoir, the 1786 preface, the complete tale and critical notes.",
+      "reason": "Beckford\u2019s Gothic-Oriental classic absent beside The Castle of Otranto, The Monk and Uncle Silas on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         4,
@@ -1839,15 +1839,15 @@
       "rank": 50,
       "translator": "",
       "profile": "registry-v62-custom",
-      "description": "Nathaniel Hawthorne’s 1851 New England Gothic romance of the Pyncheon family, whose ancestral house is cursed by the wronged Matthew Maule, complete with George Parsons Lathrop’s introductory note, Hawthorne’s preface and all twenty-one chapters.",
+      "description": "Nathaniel Hawthorne\u2019s 1851 New England Gothic romance of the Pyncheon family, whose ancestral house is cursed by the wronged Matthew Maule, complete with George Parsons Lathrop\u2019s introductory note, Hawthorne\u2019s preface and all twenty-one chapters.",
       "reason": "New England Gothic romance absent beside The Castle of Otranto, The Monk, Uncle Silas and Vathek on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         23,
         "Introductory Note",
         "Preface",
-        "Chapter I — The Old Pyncheon Family",
-        "Chapter XXI — The Departure"
+        "Chapter I \u2014 The Old Pyncheon Family",
+        "Chapter XXI \u2014 The Departure"
       ]
     },
     {
@@ -1855,13 +1855,13 @@
       "title": "First Love, and Other Stories",
       "author": "Ivan Turgenev",
       "pages": 300,
-      "written": "1854–1866",
+      "written": "1854\u20131866",
       "group": "classics",
       "rank": 76,
       "translator": "Isabel Florence Hapgood",
       "profile": "registry-v63-custom",
-      "description": "Isabel Florence Hapgood’s English translation of five Turgenev stories — First Love, A Correspondence, The Region of Dead Calm, It Is Enough and The Dog — complete with the translator’s preface and every numbered section.",
-      "reason": "Turgenev’s best-known short works absent beside the five Turgenev novels already on the public-domain classics shelf.",
+      "description": "Isabel Florence Hapgood\u2019s English translation of five Turgenev stories \u2014 First Love, A Correspondence, The Region of Dead Calm, It Is Enough and The Dog \u2014 complete with the translator\u2019s preface and every numbered section.",
+      "reason": "Turgenev\u2019s best-known short works absent beside the five Turgenev novels already on the public-domain classics shelf.",
       "status": "accepted",
       "expect": [
         66,
@@ -1881,7 +1881,7 @@
       "rank": 51,
       "translator": "",
       "profile": "registry-v64-custom",
-      "description": "Clara Reeve’s 1778 Gothic novel, written as a corrective successor to Walpole’s The Castle of Otranto, following the fortunes of Edmund Lord Lovel and the haunted Castle of Lovel, complete with the author’s preface and the whole narrative.",
+      "description": "Clara Reeve\u2019s 1778 Gothic novel, written as a corrective successor to Walpole\u2019s The Castle of Otranto, following the fortunes of Edmund Lord Lovel and the haunted Castle of Lovel, complete with the author\u2019s preface and the whole narrative.",
       "reason": "The novel that followed and corrected The Castle of Otranto, absent beside Otranto, The Monk, Uncle Silas, Vathek and The House of the Seven Gables.",
       "status": "accepted",
       "expect": [
@@ -1901,8 +1901,8 @@
       "rank": 52,
       "translator": "",
       "profile": "registry-v65-custom",
-      "description": "Henry James’s 1888 novella of an editor who travels to Venice to pry the letters of the dead poet Jeffrey Aspern from his aged mistress and her niece, complete in all nine chapters, following the first American book edition of 1888.",
-      "reason": "Henry James’s Venice novella absent beside The Turn of the Screw on the dark literature shelf.",
+      "description": "Henry James\u2019s 1888 novella of an editor who travels to Venice to pry the letters of the dead poet Jeffrey Aspern from his aged mistress and her niece, complete in all nine chapters, following the first American book edition of 1888.",
+      "reason": "Henry James\u2019s Venice novella absent beside The Turn of the Screw on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         9,
@@ -1921,14 +1921,14 @@
       "rank": 77,
       "translator": "F. J. Church",
       "profile": "registry-v66-custom",
-      "description": "Richard William Church’s essay on Dante, with Francis J. Church’s English translation of Dante’s De Monarchia in three books, complete with the author’s notice, the essay, the translation, its contents and the footnotes.",
-      "reason": "Dante’s political treatise in English absent beside The Divine Comedy and La Vita Nuova.",
+      "description": "Richard William Church\u2019s essay on Dante, with Francis J. Church\u2019s English translation of Dante\u2019s De Monarchia in three books, complete with the author\u2019s notice, the essay, the translation, its contents and the footnotes.",
+      "reason": "Dante\u2019s political treatise in English absent beside The Divine Comedy and La Vita Nuova.",
       "status": "accepted",
       "expect": [
         7,
         "Notice",
         "Dante: An Essay",
-        "De Monarchia · Book I",
+        "De Monarchia \u00b7 Book I",
         "Footnotes"
       ]
     },
@@ -1942,13 +1942,13 @@
       "rank": 53,
       "translator": "",
       "profile": "registry-v67-custom",
-      "description": "Bram Stoker’s 1911 horror novel of the giant prehistoric worm that coils beneath Diana’s Grove in Derbyshire, and of Adam Salton’s attempt to destroy it, complete in all twenty-eight chapters.",
-      "reason": "Stoker’s late horror novel absent beside Dracula on the dark literature shelf.",
+      "description": "Bram Stoker\u2019s 1911 horror novel of the giant prehistoric worm that coils beneath Diana\u2019s Grove in Derbyshire, and of Adam Salton\u2019s attempt to destroy it, complete in all twenty-eight chapters.",
+      "reason": "Stoker\u2019s late horror novel absent beside Dracula on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         28,
-        "Chapter I — Adam Salton Arrives",
-        "Chapter XXVIII — The Breaking of the Storm",
+        "Chapter I \u2014 Adam Salton Arrives",
+        "Chapter XXVIII \u2014 The Breaking of the Storm",
         "Adam Salton sauntered into the Empire Club"
       ]
     },
@@ -1962,8 +1962,8 @@
       "rank": 78,
       "translator": "S. S. Koteliansky and Gilbert Cannan",
       "profile": "registry-v68-custom",
-      "description": "Seven Chekhov stories in the 1917 Koteliansky and Cannan translation — The House with the Mezzanine, Typhus, Gooseberries, In Exile, The Lady with the Toy Dog, Goussiev and My Life — complete as published by Charles Scribner’s Sons.",
-      "reason": "Chekhov’s late stories in a public-domain English translation absent beside The Duel, The Black Monk and The Witch and Other Stories.",
+      "description": "Seven Chekhov stories in the 1917 Koteliansky and Cannan translation \u2014 The House with the Mezzanine, Typhus, Gooseberries, In Exile, The Lady with the Toy Dog, Goussiev and My Life \u2014 complete as published by Charles Scribner\u2019s Sons.",
+      "reason": "Chekhov\u2019s late stories in a public-domain English translation absent beside The Duel, The Black Monk and The Witch and Other Stories.",
       "status": "accepted",
       "expect": [
         7,
@@ -1982,13 +1982,13 @@
       "rank": 54,
       "translator": "",
       "profile": "registry-v69-custom",
-      "description": "Bram Stoker’s 1903 horror novel of the Egyptologist Abel Trelawny and the mummified Queen Tera, whose seven-fingered ruby jewel holds the secret of her resurrection, complete in all nineteen chapters.",
-      "reason": "Stoker’s Egyptian horror novel absent beside Dracula and The Lair of the White Worm on the dark literature shelf.",
+      "description": "Bram Stoker\u2019s 1903 horror novel of the Egyptologist Abel Trelawny and the mummified Queen Tera, whose seven-fingered ruby jewel holds the secret of her resurrection, complete in all nineteen chapters.",
+      "reason": "Stoker\u2019s Egyptian horror novel absent beside Dracula and The Lair of the White Worm on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         19,
-        "Chapter I — A Summons in the Night",
-        "Chapter XIX — The Great Experiment",
+        "Chapter I \u2014 A Summons in the Night",
+        "Chapter XIX \u2014 The Great Experiment",
         "It all seemed so real"
       ]
     },
@@ -1997,20 +1997,20 @@
       "title": "The Diary of a Superfluous Man, and Other Stories",
       "author": "Ivan Turgenev",
       "pages": 320,
-      "written": "1850–1852",
+      "written": "1850\u20131852",
       "group": "classics",
       "rank": 79,
       "translator": "Isabel Florence Hapgood",
       "profile": "registry-v70-custom",
-      "description": "Isabel Florence Hapgood’s English translation of five Turgenev stories — The Diary of a Superfluous Man, Three Portraits, Three Meetings, Mumú and The Inn — complete with the translator’s preface and each story’s notes.",
-      "reason": "Turgenev’s early stories absent beside the five Turgenev novels and First Love, and Other Stories; the Hapgood volume shares no story with the First Love volume already on the shelf.",
+      "description": "Isabel Florence Hapgood\u2019s English translation of five Turgenev stories \u2014 The Diary of a Superfluous Man, Three Portraits, Three Meetings, Mum\u00fa and The Inn \u2014 complete with the translator\u2019s preface and each story\u2019s notes.",
+      "reason": "Turgenev\u2019s early stories absent beside the five Turgenev novels and First Love, and Other Stories; the Hapgood volume shares no story with the First Love volume already on the shelf.",
       "status": "accepted",
       "expect": [
         6,
         "Preface",
         "The Diary of a Superfluous Man",
         "The Inn",
-        "Hamlet of Ovétchi-Vódy"
+        "Hamlet of Ov\u00e9tchi-V\u00f3dy"
       ]
     },
     {
@@ -2023,8 +2023,8 @@
       "rank": 93,
       "translator": "P. Le Page Renouf",
       "profile": "registry-v71-custom",
-      "description": "Peter Le Page Renouf’s 1904 translation and commentary on the Egyptian Book of the Dead for the Society of Biblical Archaeology, with the index to the chapters, the introduction, all one hundred and eighty-six chapters and the list of plates.",
-      "reason": "The standard scholarly English translation of the Egyptian Book of the Dead, absent beside The Epic of Gilgamesh, 1 Enoch and Budge’s Desert Fathers on the ancient and religious shelf.",
+      "description": "Peter Le Page Renouf\u2019s 1904 translation and commentary on the Egyptian Book of the Dead for the Society of Biblical Archaeology, with the index to the chapters, the introduction, all one hundred and eighty-six chapters and the list of plates.",
+      "reason": "The standard scholarly English translation of the Egyptian Book of the Dead, absent beside The Epic of Gilgamesh, 1 Enoch and Budge\u2019s Desert Fathers on the ancient and religious shelf.",
       "status": "accepted",
       "expect": [
         184,
@@ -2044,13 +2044,13 @@
       "rank": 80,
       "translator": "",
       "profile": "registry-v72-custom",
-      "description": "Anthony Trollope’s 1857 Barsetshire novel of the fight over the vacant bishopric of Barchester, with Mrs. Proudie, Mr. Slope, the Archdeacon Grantly and Mr. Harding, complete in all fifty-three chapters.",
+      "description": "Anthony Trollope\u2019s 1857 Barsetshire novel of the fight over the vacant bishopric of Barchester, with Mrs. Proudie, Mr. Slope, the Archdeacon Grantly and Mr. Harding, complete in all fifty-three chapters.",
       "reason": "The central Barsetshire novel absent beside the Victorian shelf of Dickens, Eliot, Thackeray, Collins and James.",
       "status": "accepted",
       "expect": [
         53,
-        "Chapter I — Who Will Be the New Bishop?",
-        "Chapter LIII — Conclusion",
+        "Chapter I \u2014 Who Will Be the New Bishop?",
+        "Chapter LIII \u2014 Conclusion",
         "In the latter days of July"
       ]
     },
@@ -2064,8 +2064,8 @@
       "rank": 81,
       "translator": "Various hands, with a Life of the Poet by Thomas Campbell",
       "profile": "registry-v73-custom",
-      "description": "The 1879 George Bell and Sons edition of Petrarch’s sonnets, canzoni, sestinas, ballatas, madrigals and the Triumphs, translated into English verse by various hands, with Thomas Campbell’s life of the poet, the preface, the chronological summary, the list of plates, the index and the footnotes.",
-      "reason": "Petrarch in English absent beside Dante’s Divine Comedy and La Vita Nuova and Boccaccio’s Decameron.",
+      "description": "The 1879 George Bell and Sons edition of Petrarch\u2019s sonnets, canzoni, sestinas, ballatas, madrigals and the Triumphs, translated into English verse by various hands, with Thomas Campbell\u2019s life of the poet, the preface, the chronological summary, the list of plates, the index and the footnotes.",
+      "reason": "Petrarch in English absent beside Dante\u2019s Divine Comedy and La Vita Nuova and Boccaccio\u2019s Decameron.",
       "status": "accepted",
       "expect": [
         381,
@@ -2085,13 +2085,13 @@
       "rank": 94,
       "translator": "William Wake and other learned divines",
       "profile": "registry-v74-custom",
-      "description": "The apocryphal Gospel of the Birth of Mary in Archbishop William Wake’s English translation, complete with the preface and the editor’s references.",
+      "description": "The apocryphal Gospel of the Birth of Mary in Archbishop William Wake\u2019s English translation, complete with the preface and the editor\u2019s references.",
       "reason": "Short apocryphal gospel requested alongside The Hymn of the Pearl.",
       "status": "accepted",
       "expect": [
         10,
         "Preface",
-        "The Gospel of the Birth of Mary · Chapter VIII"
+        "The Gospel of the Birth of Mary \u00b7 Chapter VIII"
       ]
     },
     {
@@ -2104,13 +2104,13 @@
       "rank": 95,
       "translator": "William Wake and other learned divines",
       "profile": "registry-v74-custom",
-      "description": "The apocryphal Gospel of Nicodemus, formerly called the Acts of Pontius Pilate, in Archbishop William Wake’s English translation, complete in all twenty-two chapters.",
+      "description": "The apocryphal Gospel of Nicodemus, formerly called the Acts of Pontius Pilate, in Archbishop William Wake\u2019s English translation, complete in all twenty-two chapters.",
       "reason": "Short apocryphal gospel requested alongside The Hymn of the Pearl.",
       "status": "accepted",
       "expect": [
         23,
-        "The Gospel of Nicodemus · Chapter I",
-        "The Gospel of Nicodemus · Chapter XXII"
+        "The Gospel of Nicodemus \u00b7 Chapter I",
+        "The Gospel of Nicodemus \u00b7 Chapter XXII"
       ]
     },
     {
@@ -2123,7 +2123,7 @@
       "rank": 96,
       "translator": "G. Horner, with an introduction by Francis Legge",
       "profile": "registry-v74-custom",
-      "description": "The Gnostic Pistis Sophia in G. Horner’s literal English translation (SPCK, 1924) with Francis Legge’s introduction, complete with all five documents and both indexes.",
+      "description": "The Gnostic Pistis Sophia in G. Horner\u2019s literal English translation (SPCK, 1924) with Francis Legge\u2019s introduction, complete with all five documents and both indexes.",
       "reason": "The closest companion to The Hymn of the Pearl, in the same Gnostic tradition.",
       "status": "accepted",
       "expect": [
@@ -2143,7 +2143,7 @@
       "rank": 97,
       "translator": "Frederick Crombie",
       "profile": "registry-v74-custom",
-      "description": "The 1870 T. & T. Clark edition of the Apostolic Fathers in Frederick Crombie’s translation, including the Shepherd of Hermas.",
+      "description": "The 1870 T. & T. Clark edition of the Apostolic Fathers in Frederick Crombie\u2019s translation, including the Shepherd of Hermas.",
       "reason": "The earliest Christian writings outside the New Testament, including the Shepherd of Hermas.",
       "status": "accepted",
       "expect": [
@@ -2157,18 +2157,18 @@
       "title": "Poems of William Blake",
       "author": "William Blake",
       "pages": 120,
-      "written": "1789–1794",
+      "written": "1789\u20131794",
       "group": "classics",
       "rank": 82,
       "translator": "",
       "profile": "registry-v74-custom",
-      "description": "William Blake’s Songs of Innocence and of Experience, the appendix poem A Divine Image and The Book of Thel, with every poem as its own reading part.",
-      "reason": "Blake’s lyric poems requested; the library already holds The Marriage of Heaven and Hell and The Book of Job illustrations.",
+      "description": "William Blake\u2019s Songs of Innocence and of Experience, the appendix poem A Divine Image and The Book of Thel, with every poem as its own reading part.",
+      "reason": "Blake\u2019s lyric poems requested; the library already holds The Marriage of Heaven and Hell and The Book of Job illustrations.",
       "status": "accepted",
       "expect": [
         50,
-        "Songs of Innocence · Introduction",
-        "Thel · IV"
+        "Songs of Innocence \u00b7 Introduction",
+        "Thel \u00b7 IV"
       ]
     },
     {
@@ -2181,8 +2181,8 @@
       "rank": 55,
       "translator": "",
       "profile": "registry-v75-custom",
-      "description": "Arthur Machen’s 1907 novel of Lucian Taylor, the young writer who withdraws to an ancient hill in Wales and is drawn into a dream-world of the old gods, complete in all seven chapters.",
-      "reason": "Machen’s central novel absent beside The Great God Pan and The White People on the dark literature shelf.",
+      "description": "Arthur Machen\u2019s 1907 novel of Lucian Taylor, the young writer who withdraws to an ancient hill in Wales and is drawn into a dream-world of the old gods, complete in all seven chapters.",
+      "reason": "Machen\u2019s central novel absent beside The Great God Pan and The White People on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         7,
@@ -2201,14 +2201,14 @@
       "rank": 56,
       "translator": "",
       "profile": "registry-v76-custom",
-      "description": "William Hope Hodgson’s 1912 vision of the Last Redoubt and of X’s long journey through the Night Land to find Mirdath, complete in all seventeen chapters.",
-      "reason": "Hodgson’s great weird novel absent beside The House on the Borderland.",
+      "description": "William Hope Hodgson\u2019s 1912 vision of the Last Redoubt and of X\u2019s long journey through the Night Land to find Mirdath, complete in all seventeen chapters.",
+      "reason": "Hodgson\u2019s great weird novel absent beside The House on the Borderland.",
       "status": "accepted",
       "expect": [
         18,
         "The Dreams That Are Only Dreams",
-        "Chapter I — Mirdath the Beautiful",
-        "Chapter XVII — The Love Days"
+        "Chapter I \u2014 Mirdath the Beautiful",
+        "Chapter XVII \u2014 The Love Days"
       ]
     },
     {
@@ -2221,8 +2221,8 @@
       "rank": 57,
       "translator": "",
       "profile": "registry-v77-custom",
-      "description": "William Hope Hodgson’s 1907 novel, the narrative of John Harden, sole survivor of the wrecked Glen Carrig, complete with the dedication poem and all seventeen chapters.",
-      "reason": "Hodgson’s first novel absent beside The House on the Borderland and The Night Land.",
+      "description": "William Hope Hodgson\u2019s 1907 novel, the narrative of John Harden, sole survivor of the wrecked Glen Carrig, complete with the dedication poem and all seventeen chapters.",
+      "reason": "Hodgson\u2019s first novel absent beside The House on the Borderland and The Night Land.",
       "status": "accepted",
       "expect": [
         18,
@@ -2241,13 +2241,13 @@
       "rank": 58,
       "translator": "",
       "profile": "registry-v78-custom",
-      "description": "William Hope Hodgson’s six Carnacki stories, told by his friend Dodgson, complete as collected.",
-      "reason": "Hodgson’s ghost-investigator stories absent beside his three novels already on the dark shelf.",
+      "description": "William Hope Hodgson\u2019s six Carnacki stories, told by his friend Dodgson, complete as collected.",
+      "reason": "Hodgson\u2019s ghost-investigator stories absent beside his three novels already on the dark shelf.",
       "status": "accepted",
       "expect": [
         6,
-        "No. 1 — The Gateway of the Monster",
-        "No. 6 — The Thing Invisible"
+        "No. 1 \u2014 The Gateway of the Monster",
+        "No. 6 \u2014 The Thing Invisible"
       ]
     },
     {
@@ -2260,8 +2260,8 @@
       "rank": 83,
       "translator": "Aylmer Maude",
       "profile": "registry-v79-custom",
-      "description": "Leo Tolstoy’s 1897 essay on the nature and purpose of art, in Aylmer Maude’s English translation, complete with the introduction, preface, twenty chapters, appendices and footnotes.",
-      "reason": "Tolstoy’s major theoretical work absent beside A Confession and the novels.",
+      "description": "Leo Tolstoy\u2019s 1897 essay on the nature and purpose of art, in Aylmer Maude\u2019s English translation, complete with the introduction, preface, twenty chapters, appendices and footnotes.",
+      "reason": "Tolstoy\u2019s major theoretical work absent beside A Confession and the novels.",
       "status": "accepted",
       "expect": [
         28,
@@ -2275,17 +2275,17 @@
       "title": "The Cook's Wedding and Other Stories",
       "author": "Anton Chekhov",
       "pages": 300,
-      "written": "1885–1887",
+      "written": "1885\u20131887",
       "group": "classics",
       "rank": 84,
       "translator": "Constance Garnett",
       "profile": "registry-v80-custom",
-      "description": "Twenty-two early Chekhov stories in Constance Garnett’s translation (The Tales of Chekhov, Volume 12), including The Cook’s Wedding, Sleepy, Vanka, Kashtanka, A Chameleon and The Swedish Match.",
-      "reason": "Chekhov’s early stories in Garnett’s translation absent beside The Witch and Other Stories, The Duel and The Black Monk; no story overlaps an existing entry.",
+      "description": "Twenty-two early Chekhov stories in Constance Garnett\u2019s translation (The Tales of Chekhov, Volume 12), including The Cook\u2019s Wedding, Sleepy, Vanka, Kashtanka, A Chameleon and The Swedish Match.",
+      "reason": "Chekhov\u2019s early stories in Garnett\u2019s translation absent beside The Witch and Other Stories, The Duel and The Black Monk; no story overlaps an existing entry.",
       "status": "accepted",
       "expect": [
         25,
-        "The Cook’s Wedding",
+        "The Cook\u2019s Wedding",
         "The Swedish Match"
       ]
     },
@@ -2299,14 +2299,14 @@
       "rank": 85,
       "translator": "Louise and Aylmer Maude",
       "profile": "registry-v81-custom",
-      "description": "Leo Tolstoy’s 1895 story of the merchant Vasili Andreevich and his servant Nikita, caught in a blizzard, in Louise and Aylmer Maude’s translation, complete in all ten chapters.",
-      "reason": "Tolstoy’s late story absent beside The Death of Ivan Ilyich and the novels.",
+      "description": "Leo Tolstoy\u2019s 1895 story of the merchant Vasili Andreevich and his servant Nikita, caught in a blizzard, in Louise and Aylmer Maude\u2019s translation, complete in all ten chapters.",
+      "reason": "Tolstoy\u2019s late story absent beside The Death of Ivan Ilyich and the novels.",
       "status": "accepted",
       "expect": [
         10,
         "Chapter I",
         "Chapter X",
-        "It happened in the ‘seventies in winter"
+        "It happened in the \u2018seventies in winter"
       ]
     },
     {
@@ -2314,18 +2314,18 @@
       "title": "What Men Live By, and Other Tales",
       "author": "Leo Tolstoy",
       "pages": 140,
-      "written": "1885–1895",
+      "written": "1885\u20131895",
       "group": "classics",
       "rank": 86,
       "translator": "Aylmer Maude",
       "profile": "registry-v82-custom",
-      "description": "Four Tolstoy tales in Aylmer Maude’s translation — What Men Live By, Three Questions, The Coffee-House of Surat and How Much Land Does a Man Need? — complete with every numbered section and the closing notes.",
-      "reason": "Tolstoy’s short parables absent beside the Maude translations already on the shelf; no tale overlaps an existing entry.",
+      "description": "Four Tolstoy tales in Aylmer Maude\u2019s translation \u2014 What Men Live By, Three Questions, The Coffee-House of Surat and How Much Land Does a Man Need? \u2014 complete with every numbered section and the closing notes.",
+      "reason": "Tolstoy\u2019s short parables absent beside the Maude translations already on the shelf; no tale overlaps an existing entry.",
       "status": "accepted",
       "expect": [
         24,
-        "What Men Live By · I",
-        "How Much Land Does a Man Need? · IX",
+        "What Men Live By \u00b7 I",
+        "How Much Land Does a Man Need? \u00b7 IX",
         "Notes"
       ]
     },
@@ -2334,18 +2334,18 @@
       "title": "The Bet, and Other Stories",
       "author": "Anton Chekhov",
       "pages": 280,
-      "written": "1889–1902",
+      "written": "1889\u20131902",
       "group": "classics",
       "rank": 87,
       "translator": "S. S. Koteliansky and J. M. Murry",
       "profile": "registry-v83-custom",
-      "description": "Thirteen Chekhov stories in the 1915 Koteliansky and Murry translation, with the translators’ note and every numbered section.",
-      "reason": "Chekhov’s later stories absent beside the Garnett and Koteliansky volumes already on the shelf; no story overlaps an existing entry.",
+      "description": "Thirteen Chekhov stories in the 1915 Koteliansky and Murry translation, with the translators\u2019 note and every numbered section.",
+      "reason": "Chekhov\u2019s later stories absent beside the Garnett and Koteliansky volumes already on the shelf; no story overlaps an existing entry.",
       "status": "accepted",
       "expect": [
         26,
         "Translators' Note",
-        "The Bet · I",
+        "The Bet \u00b7 I",
         "Old Age"
       ]
     },
@@ -2359,8 +2359,8 @@
       "rank": 59,
       "translator": "",
       "profile": "registry-v84-custom",
-      "description": "William Hope Hodgson’s 1909 novel of the schooner Mary Dearborn and the phantom vessels that shadow her, complete with the dedication, all sixteen chapters and the appendix.",
-      "reason": "The last of Hodgson’s major works absent from the dark shelf.",
+      "description": "William Hope Hodgson\u2019s 1909 novel of the schooner Mary Dearborn and the phantom vessels that shadow her, complete with the dedication, all sixteen chapters and the appendix.",
+      "reason": "The last of Hodgson\u2019s major works absent from the dark shelf.",
       "status": "accepted",
       "expect": [
         18,
@@ -2379,8 +2379,8 @@
       "rank": 60,
       "translator": "",
       "profile": "registry-v85-custom",
-      "description": "Algernon Blackwood’s ten ghost stories from the 1906 collection, complete with the three parts of The Strange Adventures of a Private Secretary in New York.",
-      "reason": "Blackwood’s classic ghost-story collection absent beside The Willows on the dark literature shelf.",
+      "description": "Algernon Blackwood\u2019s ten ghost stories from the 1906 collection, complete with the three parts of The Strange Adventures of a Private Secretary in New York.",
+      "reason": "Blackwood\u2019s classic ghost-story collection absent beside The Willows on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         12,
@@ -2398,13 +2398,13 @@
       "rank": 61,
       "translator": "",
       "profile": "registry-v86-custom",
-      "description": "Algernon Blackwood’s 1910 novel of Philip Skale and the lost language of creation, complete in all fourteen chapters.",
-      "reason": "Blackwood’s novel absent beside The Willows and The Empty House on the dark literature shelf.",
+      "description": "Algernon Blackwood\u2019s 1910 novel of Philip Skale and the lost language of creation, complete in all fourteen chapters.",
+      "reason": "Blackwood\u2019s novel absent beside The Willows and The Empty House on the dark literature shelf.",
       "status": "accepted",
       "expect": [
         51,
-        "Chapter I · I",
-        "Chapter XIV · II"
+        "Chapter I \u00b7 I",
+        "Chapter XIV \u00b7 II"
       ]
     },
     {
@@ -2417,8 +2417,8 @@
       "rank": 62,
       "translator": "",
       "profile": "registry-v87-custom",
-      "description": "Algernon Blackwood’s 1911 novel of Terence O’Malley and the elemental forces behind the world, complete with the epigraphs and all forty-six chapters.",
-      "reason": "Blackwood’s novel absent beside The Willows, The Empty House and The Human Chord.",
+      "description": "Algernon Blackwood\u2019s 1911 novel of Terence O\u2019Malley and the elemental forces behind the world, complete with the epigraphs and all forty-six chapters.",
+      "reason": "Blackwood\u2019s novel absent beside The Willows, The Empty House and The Human Chord.",
       "status": "accepted",
       "expect": [
         47,
@@ -2437,13 +2437,13 @@
       "rank": 88,
       "translator": "",
       "profile": "registry-v88-custom",
-      "description": "Charles Dickens’s first novel, the Posthumous Papers of the Pickwick Club, complete in all fifty-seven chapters.",
-      "reason": "Dickens’s first and longest novel absent beside Bleak House, David Copperfield, Oliver Twist, Great Expectations, A Tale of Two Cities and A Christmas Carol.",
+      "description": "Charles Dickens\u2019s first novel, the Posthumous Papers of the Pickwick Club, complete in all fifty-seven chapters.",
+      "reason": "Dickens\u2019s first and longest novel absent beside Bleak House, David Copperfield, Oliver Twist, Great Expectations, A Tale of Two Cities and A Christmas Carol.",
       "status": "accepted",
       "expect": [
         57,
-        "Chapter I — The Pickwickians",
-        "Chapter LVII — In Which the Pickwick Club Is Finally Dissolved, and Everything Concluded to the Satisfaction of Everybody"
+        "Chapter I \u2014 The Pickwickians",
+        "Chapter LVII \u2014 In Which the Pickwick Club Is Finally Dissolved, and Everything Concluded to the Satisfaction of Everybody"
       ]
     },
     {
@@ -2456,13 +2456,13 @@
       "rank": 89,
       "translator": "",
       "profile": "registry-v89-custom",
-      "description": "Anthony Trollope’s 1858 Barsetshire novel of Mary Thorne and the Greshams of Greshamsbury, complete in all forty-seven chapters.",
+      "description": "Anthony Trollope\u2019s 1858 Barsetshire novel of Mary Thorne and the Greshams of Greshamsbury, complete in all forty-seven chapters.",
       "reason": "The second Barsetshire novel absent beside Barchester Towers.",
       "status": "accepted",
       "expect": [
         47,
-        "Chapter I — The Greshams of Greshamsbury",
-        "Chapter XLVII — How the Bride Was Received, and Who Were Asked to the Wedding"
+        "Chapter I \u2014 The Greshams of Greshamsbury",
+        "Chapter XLVII \u2014 How the Bride Was Received, and Who Were Asked to the Wedding"
       ]
     },
     {
@@ -2475,13 +2475,13 @@
       "rank": 90,
       "translator": "",
       "profile": "registry-v90-custom",
-      "description": "Anthony Trollope’s 1861 Barsetshire novel of Mark Robarts, Lucy Robarts and Lady Lufton, complete in all forty-eight chapters.",
+      "description": "Anthony Trollope\u2019s 1861 Barsetshire novel of Mark Robarts, Lucy Robarts and Lady Lufton, complete in all forty-eight chapters.",
       "reason": "The next Barsetshire novel absent beside Barchester Towers and Doctor Thorne.",
       "status": "accepted",
       "expect": [
         48,
-        "Chapter I — “Omnes Omnia Bona Dicere.”",
-        "Chapter XLVIII — How They Were All Married, Had Two Children, and Lived Happy Ever After"
+        "Chapter I \u2014 \u201cOmnes Omnia Bona Dicere.\u201d",
+        "Chapter XLVIII \u2014 How They Were All Married, Had Two Children, and Lived Happy Ever After"
       ]
     },
     {
@@ -2494,13 +2494,32 @@
       "rank": 91,
       "translator": "",
       "profile": "registry-v93-custom",
-      "description": "Anthony Trollope’s 1864 Barsetshire novel of Lily Dale, John Eames and the Small House at Allington, complete with the preliminary editorial note and all sixty chapters.",
+      "description": "Anthony Trollope\u2019s 1864 Barsetshire novel of Lily Dale, John Eames and the Small House at Allington, complete with the preliminary editorial note and all sixty chapters.",
       "reason": "The next Barsetshire novel absent beside Barchester Towers, Doctor Thorne and Framley Parsonage.",
       "status": "accepted",
       "expect": [
         61,
         "Editorial Note",
-        "Chapter LX — Conclusion"
+        "Chapter LX \u2014 Conclusion"
+      ]
+    },
+    {
+      "id": "far-from-madding-crowd",
+      "title": "Far from the Madding Crowd",
+      "author": "Thomas Hardy",
+      "pages": 432,
+      "written": "1874",
+      "group": "classics",
+      "rank": 92,
+      "translator": "",
+      "profile": "registry-v94-custom",
+      "description": "Thomas Hardy\u2019s 1895 revised Wessex edition of Gabriel Oak and Bathsheba Everdene, complete with the author\u2019s preface, all fifty-seven chapters, and textual notes.",
+      "reason": "Hardy\u2019s first major chronicle absent beside the growing Victorian novel shelf.",
+      "status": "accepted",
+      "expect": [
+        59,
+        "Preface",
+        "Notes"
       ]
     }
   ],

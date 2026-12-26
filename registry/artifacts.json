@@ -1554,6 +1554,31 @@
       }
     ]
   },
+  "far-from-madding-crowd": {
+    "artifactSha256": "af0e52ffcca10e065a2673896276e3826e29916c4029c73edc7ce9a341d0d448",
+    "files": [
+      {
+        "path": "data/far-from-madding-crowd/all.json",
+        "bytes": 843714,
+        "sha256": "2e785ad58693e1105bd1d69c8555f1c2b53a374a76a88b7659df143ac8e805fd"
+      },
+      {
+        "path": "data/far-from-madding-crowd/far-from-madding-crowd.json",
+        "bytes": 839838,
+        "sha256": "cd98f1a30dce3fb8a53a67625e945c08bd9d480f6768de10e4aef74af122ed13"
+      },
+      {
+        "path": "data/far-from-madding-crowd/meta.json",
+        "bytes": 3906,
+        "sha256": "b6ee6993f29822165597b030bb02bb684014de3bb5d7f05bfbe9a910fd13c3ac"
+      },
+      {
+        "path": "assets/covers/far-from-madding-crowd.jpg",
+        "bytes": 18391,
+        "sha256": "55cdb960903475a03b1cc867e1367c6b00d98ece169ba037eea3c897865be66f"
+      }
+    ]
+  },
   "fathers-sons": {
     "artifactSha256": "2663f2a1689e505284690247a4218b1829fbac3c8d86782856b5aa01482581cb",
     "files": [

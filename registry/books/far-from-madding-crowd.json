@@ -1,0 +1,37 @@
+{
+  "id": "far-from-madding-crowd",
+  "book": "far-from-madding-crowd",
+  "title": "Far from the Madding Crowd",
+  "author": "Thomas Hardy",
+  "translator": "",
+  "written": "1874",
+  "pages": 432,
+  "parts": 59,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 92,
+  "cover": "assets/covers/far-from-madding-crowd.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/107",
+  "license": "Public domain in the USA · Project Gutenberg #107",
+  "description": "Thomas Hardy's 1895 revised Wessex edition of Gabriel Oak and Bathsheba Everdene, complete with the author's preface, all fifty-seven chapters, and textual notes.",
+  "downloadUrl": "",
+  "sourceSha256": "f78b6a85c6fe4636664c7933e36628f51f9cd96c74d3447da7bdefa4e0ee9627",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #107. Thomas Hardy (1840–1928) published Far from the Madding Crowd in 1874; this public-domain Project Gutenberg edition includes the author’s preface and notes. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Thomas Hardy's 1895 revised Wessex edition of Gabriel Oak and Bathsheba Everdene, complete with the author's preface, all fifty-seven chapters, and textual notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #107",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #107. Thomas Hardy (1840–1928) published Far from the Madding Crowd in 1874; this public-domain Project Gutenberg edition includes the author’s preface and notes. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/107",
+  "artifactSha256": "af0e52ffcca10e065a2673896276e3826e29916c4029c73edc7ce9a341d0d448",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/107",
+    "revision": "",
+    "sha256": "f78b6a85c6fe4636664c7933e36628f51f9cd96c74d3447da7bdefa4e0ee9627"
+  }
+}
