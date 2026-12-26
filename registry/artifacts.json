@@ -5633,5 +5633,30 @@
         "sha256": "3eba4a5c89f8255387064b5130d15ef31424b20c8e9d180a400d1e7e41fd3e4d"
       }
     ]
+  },
+  "the-schoolmistress-and-other-stories": {
+    "artifactSha256": "f9456f53a6710b9a446cc2424fe79f839e32124a86876d3e08ab568f49308d0d",
+    "files": [
+      {
+        "path": "data/the-schoolmistress-and-other-stories/all.json",
+        "bytes": 376307,
+        "sha256": "99c92753a57a432763b37b1d299b31c9d19459cbfe52ee78f7e3972b62810fab"
+      },
+      {
+        "path": "data/the-schoolmistress-and-other-stories/meta.json",
+        "bytes": 2024,
+        "sha256": "7d21229ba6d1fb928ad811076e1d184fa45e618bf6ad1bb746adace17e182cae"
+      },
+      {
+        "path": "data/the-schoolmistress-and-other-stories/the-schoolmistress-and-other-stories.json",
+        "bytes": 374313,
+        "sha256": "5ce1a6bd22e71db32038327fefb8d64b8523d8b059157dc34bc5dda3536936ef"
+      },
+      {
+        "path": "assets/covers/the-schoolmistress-and-other-stories.jpg",
+        "bytes": 15929,
+        "sha256": "44f57e1e4763e4181c37be20d1ce54904799972b9f02fea94fca6f4e850f5906"
+      }
+    ]
   }
 }

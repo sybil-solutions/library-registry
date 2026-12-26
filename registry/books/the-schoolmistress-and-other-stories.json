@@ -1,0 +1,37 @@
+{
+  "id": "the-schoolmistress-and-other-stories",
+  "book": "the-schoolmistress-and-other-stories",
+  "title": "The Schoolmistress and Other Stories",
+  "author": "Anton Chekhov",
+  "translator": "Constance Garnett",
+  "written": "1892–1903",
+  "pages": 320,
+  "parts": 21,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 94,
+  "cover": "assets/covers/the-schoolmistress-and-other-stories.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1732",
+  "license": "Public domain in the USA · Project Gutenberg #1732",
+  "description": "Twenty-one stories from The Tales of Chekhov, Volume 9, in Constance Garnett's translation — The Schoolmistress, A Nervous Breakdown, Misery, Champagne, The Bet, The Beauties and others — each complete as its own reading part.",
+  "downloadUrl": "",
+  "sourceSha256": "f162b600036fdc0f753a7efaa38695919ecfcfe3fd067f55db47896cf3c15fc7",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1732. Chekhov (1860–1904) and his translator Constance Garnett (1861–1946) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Twenty-one stories from The Tales of Chekhov, Volume 9, in Constance Garnett's translation — The Schoolmistress, A Nervous Breakdown, Misery, Champagne, The Bet, The Beauties and others — each complete as its own reading part.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1732",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1732. Chekhov (1860–1904) and his translator Constance Garnett (1861–1946) are out of copyright; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-26"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1732",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1732",
+    "revision": "",
+    "sha256": "f162b600036fdc0f753a7efaa38695919ecfcfe3fd067f55db47896cf3c15fc7"
+  },
+  "artifactSha256": "f9456f53a6710b9a446cc2424fe79f839e32124a86876d3e08ab568f49308d0d"
+}

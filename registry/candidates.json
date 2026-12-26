@@ -2540,6 +2540,25 @@
         "Chapter I \u2014 Hiram's Hospital",
         "Chapter XXI \u2014 Conclusion"
       ]
+    },
+    {
+      "id": "the-schoolmistress-and-other-stories",
+      "title": "The Schoolmistress and Other Stories",
+      "author": "Anton Chekhov",
+      "pages": 320,
+      "written": "1892\u20131903",
+      "group": "classics",
+      "rank": 94,
+      "translator": "Constance Garnett",
+      "profile": "registry-v96-custom",
+      "description": "Twenty-one stories from The Tales of Chekhov, Volume 9, in Constance Garnett's translation \u2014 The Schoolmistress, A Nervous Breakdown, Misery, Champagne, The Bet, The Beauties and others \u2014 each complete as its own reading part.",
+      "reason": "A further Constance Garnett Chekhov collection absent beside The Cook\u2019s Wedding, The Witch, The Duel and Plays.",
+      "status": "accepted",
+      "expect": [
+        21,
+        "The Schoolmistress",
+        "The Shoemaker and the Devil"
+      ]
     }
   ],
   "accepted": [],
