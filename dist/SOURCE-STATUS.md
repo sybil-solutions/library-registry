@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **230 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **231 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -26,6 +26,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Old English Baron: A Gothic Story** — Clara Reeve: Public domain in the USA · Project Gutenberg #5182; [Project Gutenberg #5182](https://www.gutenberg.org/ebooks/5182).
 - **The House of the Seven Gables** — Nathaniel Hawthorne: Public domain in the USA · Project Gutenberg #77; [Project Gutenberg #77](https://www.gutenberg.org/ebooks/77).
 - **Vathek; An Arabian Tale** — William Beckford: Public domain in the USA · Project Gutenberg #42401; [Project Gutenberg #42401](https://www.gutenberg.org/ebooks/42401).
+- **Wylder’s Hand** — Joseph Sheridan Le Fanu: Public domain in the USA · Project Gutenberg #9983; [Project Gutenberg #9983](https://www.gutenberg.org/ebooks/9983).
 - **Uncle Silas: A Tale of Bartram-Haugh** — J. Sheridan Le Fanu: Public domain in the USA · Project Gutenberg #14851; [Project Gutenberg #14851](https://www.gutenberg.org/ebooks/14851).
 - **Carmilla** — Joseph Sheridan Le Fanu: Public domain in the USA · Project Gutenberg #10007; [Project Gutenberg #10007](https://www.gutenberg.org/ebooks/10007).
 - **The Castle of Otranto** — Horace Walpole: Public domain in the USA · Project Gutenberg #696; [Project Gutenberg #696](https://www.gutenberg.org/ebooks/696).
