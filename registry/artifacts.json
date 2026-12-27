@@ -6208,5 +6208,30 @@
         "sha256": "8b48063b24238f2f8b0de7d2db14e7ca2df26fa4dd0c69ce98894cdce3a94fdc"
       }
     ]
+  },
+  "the-invisible-man": {
+    "artifactSha256": "5c13c3172752adeaf2703d2f363653419a1216d0365088a3156e64ed47c732e7",
+    "files": [
+      {
+        "path": "data/the-invisible-man/all.json",
+        "bytes": 298106,
+        "sha256": "e52976d1950750610860281330fc9e1e23f6f063203c7729580b4e68ca1d9d1f"
+      },
+      {
+        "path": "data/the-invisible-man/meta.json",
+        "bytes": 2567,
+        "sha256": "682f0ac499a503b8f2b3b3a2e5d65257206d6cae9189e17476cc6caafe3aa43a"
+      },
+      {
+        "path": "data/the-invisible-man/the-invisible-man.json",
+        "bytes": 295569,
+        "sha256": "6be917e049b3eec73c7e8ad580b14f1cfa8c1fdb53fcca3da62008b8a7c6a133"
+      },
+      {
+        "path": "assets/covers/the-invisible-man.jpg",
+        "bytes": 14388,
+        "sha256": "39152c891ebce14e1cc8f4c721991088e6dc6dbd9df164f8ae574e078453e12d"
+      }
+    ]
   }
 }

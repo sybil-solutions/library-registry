@@ -2989,6 +2989,25 @@
         "Chapter I \u2014 In the Dingey of the \u201cLady Vain.\u201d",
         "Chapter XXII \u2014 The Man Alone"
       ]
+    },
+    {
+      "id": "the-invisible-man",
+      "title": "The Invisible Man",
+      "author": "H. G. Wells",
+      "pages": 200,
+      "written": "1897",
+      "group": "dark",
+      "rank": 68,
+      "translator": "",
+      "profile": "registry-v119-custom",
+      "description": "H. G. Wells\u2019s 1897 grotesque romance of Griffin, the invisible scientist, and his reign of terror in Iping and London, complete in all twenty-eight chapters with the epilogue.",
+      "reason": "H. G. Wells\u2019s invisible-man romance absent beside The Time Machine, The Island of Doctor Moreau and The War of the Worlds.",
+      "status": "accepted",
+      "expect": [
+        29,
+        "Chapter I \u2014 The Strange Man\u2019s Arrival",
+        "Epilogue"
+      ]
     }
   ],
   "accepted": [],

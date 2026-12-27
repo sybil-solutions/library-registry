@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **238 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **239 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1666,6 +1666,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #159](https://www.gutenberg.org/ebooks/159)
 - **Licence:** Public domain in the USA · Project Gutenberg #159
 - **Coverage:** Introduction, all twenty-two chapters and author’s note (23 reading parts); 43,291 words.
+
+### The Invisible Man — H. G. Wells
+
+- **Edition/translation:** English original (1897)
+- **Source:** [Project Gutenberg #5230](https://www.gutenberg.org/ebooks/5230)
+- **Licence:** Public domain in the USA · Project Gutenberg #5230
+- **Coverage:** All twenty-eight chapters and the epilogue (29 reading parts); 48,162 words.
 
 ## Typefaces
 
