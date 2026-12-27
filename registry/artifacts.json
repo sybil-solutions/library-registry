@@ -5783,5 +5783,30 @@
         "sha256": "039e6f238eae182e679b08f13e45883875b5ad0155cda671b50a8a757c8c38f2"
       }
     ]
+  },
+  "north-and-south": {
+    "artifactSha256": "6a820ebcc7d17c4f5b886c21a9d7dc8c10c7eab027dda247ecc5d838f3c5f48f",
+    "files": [
+      {
+        "path": "data/north-and-south/all.json",
+        "bytes": 1063865,
+        "sha256": "ca8dd5003e95dec41a300d837915746a87e8dc602fe7f82baf0943505ddc276a"
+      },
+      {
+        "path": "data/north-and-south/meta.json",
+        "bytes": 3188,
+        "sha256": "5d6ba154069bb0581febcb1413d403dca4e3f42210449e51722dff4f5d075818"
+      },
+      {
+        "path": "data/north-and-south/north-and-south.json",
+        "bytes": 1060708,
+        "sha256": "05e5fc174d83009076540ccfa45ecfea2ddaa07effdab4f4d91c84ec463a7d62"
+      },
+      {
+        "path": "assets/covers/north-and-south.jpg",
+        "bytes": 11307,
+        "sha256": "4d579369fddc84286be634b2c7ff6e68a6c8ab2ffd3f8f9a30e4748dee1bd929"
+      }
+    ]
   }
 }

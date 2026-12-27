@@ -2656,6 +2656,25 @@
         "Chapter 1 \u2014 Introduces all the Rest",
         "Chapter 65 \u2014 Conclusion"
       ]
+    },
+    {
+      "id": "north-and-south",
+      "title": "North and South",
+      "author": "Elizabeth Gaskell",
+      "pages": 560,
+      "written": "1855",
+      "group": "classics",
+      "rank": 100,
+      "translator": "",
+      "profile": "registry-v102-custom",
+      "description": "Elizabeth Gaskell\u2019s 1855 novel of Margaret Hale, the industrial town of Milton and the mill-owner John Thornton, complete in all fifty-two chapters.",
+      "reason": "Elizabeth Gaskell\u2019s industrial novel absent beside the Victorian novel shelf.",
+      "status": "accepted",
+      "expect": [
+        52,
+        "Chapter I \u2014 \u201cHaste to the Wedding.\u201d",
+        "Chapter LII \u2014 \u201cPack Clouds Away.\u201d"
+      ]
     }
   ],
   "accepted": [],
