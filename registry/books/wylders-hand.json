@@ -1,0 +1,37 @@
+{
+  "id": "wylders-hand",
+  "book": "wylders-hand",
+  "title": "Wylder's Hand",
+  "author": "Joseph Sheridan Le Fanu",
+  "translator": "",
+  "written": "1864",
+  "pages": 560,
+  "parts": 74,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 63,
+  "cover": "assets/covers/wylders-hand.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/9983",
+  "license": "Public domain in the USA · Project Gutenberg #9983",
+  "description": "Joseph Sheridan Le Fanu’s 1864 sensation novel of Mark Wylder’s disappearance, Captain Stanley Lake, Dorcas Brandon and the mystery of Gylingden, complete in all seventy-four chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "fb5fa96e84e9dd1a122b0d1d916ad559b81393ee57fb13aa7a5a1e6582e231f8",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #9983. Joseph Sheridan Le Fanu (1814–1873) published Wylder’s Hand in 1864; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Joseph Sheridan Le Fanu’s 1864 sensation novel of Mark Wylder’s disappearance, Captain Stanley Lake, Dorcas Brandon and the mystery of Gylingden, complete in all seventy-four chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #9983",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #9983. Joseph Sheridan Le Fanu (1814–1873) published Wylder’s Hand in 1864; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/9983",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9983",
+    "revision": "",
+    "sha256": "fb5fa96e84e9dd1a122b0d1d916ad559b81393ee57fb13aa7a5a1e6582e231f8"
+  },
+  "artifactSha256": "6cdeb5a9d40b788cd72f8fee45f6c45bf2ac1dadbdb78005e935e428395e4941"
+}

@@ -6008,5 +6008,30 @@
         "sha256": "213d6b2019dd4082f40977c7c5d65fe8916bd274fc4b3d22f89f5b2822b353d4"
       }
     ]
+  },
+  "wylders-hand": {
+    "artifactSha256": "6cdeb5a9d40b788cd72f8fee45f6c45bf2ac1dadbdb78005e935e428395e4941",
+    "files": [
+      {
+        "path": "data/wylders-hand/all.json",
+        "bytes": 1033564,
+        "sha256": "59dbde21834f518706e5f03c71ce3dcd5c04c5ee0a2f6ddb8748cea9c2d58f56"
+      },
+      {
+        "path": "data/wylders-hand/meta.json",
+        "bytes": 5402,
+        "sha256": "e273d20d271809d96b1ded2780b25c4faf4ec2d1c989a24fb78779e12195e92b"
+      },
+      {
+        "path": "data/wylders-hand/wylders-hand.json",
+        "bytes": 1028193,
+        "sha256": "9edb1302a92cd70038ac58dd3c9a3cf2561ca7d7f231d8bd0dcde321d28cd338"
+      },
+      {
+        "path": "assets/covers/wylders-hand.jpg",
+        "bytes": 12190,
+        "sha256": "090df63119ad3acd5b40a7f31f600b2cb4da017390c48f1ba61f41e773278a96"
+      }
+    ]
   }
 }

@@ -2832,6 +2832,25 @@
         "Chapter 1 \u2014 Introductory, Concerning the Pedigree of the Chuzzlewit Family",
         "Chapter 54 \u2014 Gives the Author Great Concern. For It Is the Last in the Book"
       ]
+    },
+    {
+      "id": "wylders-hand",
+      "title": "Wylder's Hand",
+      "author": "Joseph Sheridan Le Fanu",
+      "pages": 560,
+      "written": "1864",
+      "group": "dark",
+      "rank": 63,
+      "translator": "",
+      "profile": "registry-v111-custom",
+      "description": "Joseph Sheridan Le Fanu\u2019s 1864 sensation novel of Mark Wylder\u2019s disappearance, Captain Stanley Lake, Dorcas Brandon and the mystery of Gylingden, complete in all seventy-four chapters.",
+      "reason": "Sheridan Le Fanu\u2019s mystery novel absent beside Uncle Silas and Carmilla on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        74,
+        "Chapter I \u2014 Relating How I Drove Through the Village of Gylingden with Mark Wylder's Letter in My Valise",
+        "Chapter LXXIV \u2014 We Take Leave of Our Friends"
+      ]
     }
   ],
   "accepted": [],
