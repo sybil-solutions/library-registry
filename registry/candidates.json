@@ -2969,6 +2969,26 @@
         "Chapter XII \u2014 The Journey in the Wilderness (Continued)",
         "Footnotes"
       ]
+    },
+    {
+      "id": "the-island-of-doctor-moreau",
+      "title": "The Island of Doctor Moreau",
+      "author": "H. G. Wells",
+      "pages": 180,
+      "written": "1896",
+      "group": "dark",
+      "rank": 67,
+      "translator": "",
+      "profile": "registry-v118-custom",
+      "description": "H. G. Wells\u2019s 1896 grotesque romance of Edward Prendick, Doctor Moreau and the Beast Folk of his island laboratory, complete with the introduction, all twenty-two chapters and the author\u2019s note.",
+      "reason": "H. G. Wells\u2019s island romance absent beside The Time Machine, The War of the Worlds, and the Gothic fiction shelf.",
+      "status": "accepted",
+      "expect": [
+        23,
+        "Introduction",
+        "Chapter I \u2014 In the Dingey of the \u201cLady Vain.\u201d",
+        "Chapter XXII \u2014 The Man Alone"
+      ]
     }
   ],
   "accepted": [],

@@ -1,0 +1,37 @@
+{
+  "id": "the-island-of-doctor-moreau",
+  "book": "the-island-of-doctor-moreau",
+  "title": "The Island of Doctor Moreau",
+  "author": "H. G. Wells",
+  "translator": "",
+  "written": "1896",
+  "pages": 180,
+  "parts": 23,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 67,
+  "cover": "assets/covers/the-island-of-doctor-moreau.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/159",
+  "license": "Public domain in the USA · Project Gutenberg #159",
+  "description": "H. G. Wells’s 1896 grotesque romance of Edward Prendick, Doctor Moreau and the Beast Folk of his island laboratory, complete with the introduction, all twenty-two chapters and the author’s note.",
+  "downloadUrl": "",
+  "sourceSha256": "2fbf0f1ab15f9de007bdb19cbebdeb67128ef1237ac5309819258224e370a528",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #159. H. G. Wells (1866–1946) published The Island of Doctor Moreau in 1896; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "H. G. Wells’s 1896 grotesque romance of Edward Prendick, Doctor Moreau and the Beast Folk of his island laboratory, complete with the introduction, all twenty-two chapters and the author’s note.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #159",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #159. H. G. Wells (1866–1946) published The Island of Doctor Moreau in 1896; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/159",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/159",
+    "revision": "",
+    "sha256": "2fbf0f1ab15f9de007bdb19cbebdeb67128ef1237ac5309819258224e370a528"
+  },
+  "artifactSha256": "53917dbbef0e092d9c5648b52405a8c04ddecf0ee857b3e1ed61ab044eeffc3a"
+}

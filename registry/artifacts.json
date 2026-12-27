@@ -6183,5 +6183,30 @@
         "sha256": "a6a947e3a89af060a809518f1d451170eaae1a194ac5e9bfb8d03cbe1b4b6e20"
       }
     ]
+  },
+  "the-island-of-doctor-moreau": {
+    "artifactSha256": "53917dbbef0e092d9c5648b52405a8c04ddecf0ee857b3e1ed61ab044eeffc3a",
+    "files": [
+      {
+        "path": "data/the-island-of-doctor-moreau/all.json",
+        "bytes": 257008,
+        "sha256": "33248e9608bd733c4c7ff85a7fc602fb73c95db11c5255a977e4b9dae0e38573"
+      },
+      {
+        "path": "data/the-island-of-doctor-moreau/meta.json",
+        "bytes": 2375,
+        "sha256": "1e6f87906db6612afce03a88055ee23d5e684025327282cfaca107dbd49a545f"
+      },
+      {
+        "path": "data/the-island-of-doctor-moreau/the-island-of-doctor-moreau.json",
+        "bytes": 254663,
+        "sha256": "518281f5135bef566ee46b22be69c364d0007072b74efce9aa3d759e1298bbf2"
+      },
+      {
+        "path": "assets/covers/the-island-of-doctor-moreau.jpg",
+        "bytes": 21145,
+        "sha256": "8b48063b24238f2f8b0de7d2db14e7ca2df26fa4dd0c69ce98894cdce3a94fdc"
+      }
+    ]
   }
 }
