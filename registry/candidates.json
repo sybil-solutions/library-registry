@@ -3047,6 +3047,26 @@
         "Chapter I \u2014 Mr. Bedford Meets Mr. Cavor at Lympne",
         "Chapter XXVI \u2014 The Last Message Cavor sent to the Earth"
       ]
+    },
+    {
+      "id": "draculas-guest",
+      "title": "Dracula\u2019s Guest",
+      "author": "Bram Stoker",
+      "pages": 200,
+      "written": "1914",
+      "group": "dark",
+      "rank": 70,
+      "translator": "",
+      "profile": "registry-v122-custom",
+      "description": "Bram Stoker\u2019s posthumously published collection Dracula\u2019s Guest, with the author\u2019s widow\u2019s preface and all nine stories including Dracula\u2019s Guest, The Judge\u2019s House, The Squaw and Crooken Sands.",
+      "reason": "Bram Stoker\u2019s story collection absent beside Dracula, The Mystery of the Sea, The Jewel of Seven Stars and The Lair of the White Worm.",
+      "status": "accepted",
+      "expect": [
+        10,
+        "Preface",
+        "Dracula\u2019s Guest",
+        "Crooken Sands"
+      ]
     }
   ],
   "accepted": [],

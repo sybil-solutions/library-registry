@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **241 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **242 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -129,6 +129,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The First Men in the Moon** — H. G. Wells: Public domain in the USA · Project Gutenberg #1013; [Project Gutenberg #1013](https://www.gutenberg.org/ebooks/1013).
 - **The Invisible Man** — H. G. Wells: Public domain in the USA · Project Gutenberg #5230; [Project Gutenberg #5230](https://www.gutenberg.org/ebooks/5230).
 - **The Island of Doctor Moreau** — H. G. Wells: Public domain in the USA · Project Gutenberg #159; [Project Gutenberg #159](https://www.gutenberg.org/ebooks/159).
+- **Dracula’s Guest** — Bram Stoker: Public domain in the USA · Project Gutenberg #10150; [Project Gutenberg #10150](https://www.gutenberg.org/ebooks/10150).
 - **The Mystery of the Sea** — Bram Stoker: Public domain in the USA · Project Gutenberg #42455; [Project Gutenberg #42455](https://www.gutenberg.org/ebooks/42455).
 - **The Three Impostors** — Arthur Machen: Public domain in the USA · Project Gutenberg #35517; [Project Gutenberg #35517](https://www.gutenberg.org/ebooks/35517).
 - **The Master of Ballantrae** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #864; [Project Gutenberg #864](https://www.gutenberg.org/ebooks/864).

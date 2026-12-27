@@ -1,0 +1,37 @@
+{
+  "id": "draculas-guest",
+  "book": "draculas-guest",
+  "title": "Dracula’s Guest",
+  "author": "Bram Stoker",
+  "translator": "",
+  "written": "1914",
+  "pages": 200,
+  "parts": 10,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 70,
+  "cover": "assets/covers/draculas-guest.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/10150",
+  "license": "Public domain in the USA · Project Gutenberg #10150",
+  "description": "Bram Stoker’s posthumously published collection Dracula’s Guest, with the author’s widow’s preface and all nine stories including Dracula’s Guest, The Judge’s House, The Squaw and Crooken Sands.",
+  "downloadUrl": "",
+  "sourceSha256": "4d8e144e138bd636ad2b57410d81b9714be17784fed1fd5376450d887e9ca9d1",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #10150. Bram Stoker (1847–1912) died in 1912 and this collection appeared in 1914; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Bram Stoker’s posthumously published collection Dracula’s Guest, with the author’s widow’s preface and all nine stories including Dracula’s Guest, The Judge’s House, The Squaw and Crooken Sands.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #10150",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #10150. Bram Stoker (1847–1912) died in 1912 and this collection appeared in 1914; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/10150",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10150",
+    "revision": "",
+    "sha256": "4d8e144e138bd636ad2b57410d81b9714be17784fed1fd5376450d887e9ca9d1"
+  },
+  "artifactSha256": "7481a96c3449f6deadee16c3d41449fb1b431e5945716b96d6076742148a018d"
+}

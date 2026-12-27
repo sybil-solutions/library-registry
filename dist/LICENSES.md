@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **241 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **242 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1687,6 +1687,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #1013](https://www.gutenberg.org/ebooks/1013)
 - **Licence:** Public domain in the USA · Project Gutenberg #1013
 - **Coverage:** All twenty-six chapters (26 reading parts); 68,080 words.
+
+### Dracula’s Guest — Bram Stoker
+
+- **Edition/translation:** English original (1914)
+- **Source:** [Project Gutenberg #10150](https://www.gutenberg.org/ebooks/10150)
+- **Licence:** Public domain in the USA · Project Gutenberg #10150
+- **Coverage:** Preface and all nine stories (10 reading parts); 57,151 words.
 
 ## Typefaces
 

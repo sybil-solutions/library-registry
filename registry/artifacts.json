@@ -6283,5 +6283,30 @@
         "sha256": "eac8533f49f10f13190ff8859fd3bc3a68e7376a5bc9b7fc9fcfc5f58f8ff218"
       }
     ]
+  },
+  "draculas-guest": {
+    "artifactSha256": "7481a96c3449f6deadee16c3d41449fb1b431e5945716b96d6076742148a018d",
+    "files": [
+      {
+        "path": "data/draculas-guest/all.json",
+        "bytes": 322860,
+        "sha256": "f37d35ff35993f2117e0b50652f321ea28ae0594f916a8098b53f43c07efe77b"
+      },
+      {
+        "path": "data/draculas-guest/draculas-guest.json",
+        "bytes": 321287,
+        "sha256": "f0f26295ebbf6b7cdc8c25303d30924aab8f0f3bc7c4a2e1e42ebdc72c8dcf28"
+      },
+      {
+        "path": "data/draculas-guest/meta.json",
+        "bytes": 1603,
+        "sha256": "6f43c5b4a4d7eca1125bba18f549dbb28c1d5ef37927a2ff8dfefbf3df3930ed"
+      },
+      {
+        "path": "assets/covers/draculas-guest.jpg",
+        "bytes": 12940,
+        "sha256": "d5490408e711567e176a6e5871d98402557c0fb59af2b73f5452b7105a1d3279"
+      }
+    ]
   }
 }
