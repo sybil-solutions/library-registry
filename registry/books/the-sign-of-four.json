@@ -1,0 +1,37 @@
+{
+  "id": "the-sign-of-four",
+  "book": "the-sign-of-four",
+  "title": "The Sign of the Four",
+  "author": "Arthur Conan Doyle",
+  "translator": "",
+  "written": "1890",
+  "pages": 130,
+  "parts": 12,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 109,
+  "cover": "assets/covers/the-sign-of-four.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2097",
+  "license": "Public domain in the USA · Project Gutenberg #2097",
+  "description": "Arthur Conan Doyle’s second Sherlock Holmes novel, of the Agra treasure, Mary Morstan and Jonathan Small, complete in all twelve chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "f039848fb7196dc54db16b63588fdbd8b9c782d0431f255b4ca292ce394cb509",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2097. Arthur Conan Doyle (1859–1930) published The Sign of the Four in 1890; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Arthur Conan Doyle’s second Sherlock Holmes novel, of the Agra treasure, Mary Morstan and Jonathan Small, complete in all twelve chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2097",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2097. Arthur Conan Doyle (1859–1930) published The Sign of the Four in 1890; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2097",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2097",
+    "revision": "",
+    "sha256": "f039848fb7196dc54db16b63588fdbd8b9c782d0431f255b4ca292ce394cb509"
+  },
+  "artifactSha256": "b19598ded822c2d4e810c2eeff19fe27c8de4a5dc612f2ca831610bd6b6562ef"
+}

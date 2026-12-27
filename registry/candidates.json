@@ -2851,6 +2851,25 @@
         "Chapter I \u2014 Relating How I Drove Through the Village of Gylingden with Mark Wylder's Letter in My Valise",
         "Chapter LXXIV \u2014 We Take Leave of Our Friends"
       ]
+    },
+    {
+      "id": "the-sign-of-four",
+      "title": "The Sign of the Four",
+      "author": "Arthur Conan Doyle",
+      "pages": 130,
+      "written": "1890",
+      "group": "classics",
+      "rank": 109,
+      "translator": "",
+      "profile": "registry-v112-custom",
+      "description": "Arthur Conan Doyle\u2019s second Sherlock Holmes novel, of the Agra treasure, Mary Morstan and Jonathan Small, complete in all twelve chapters.",
+      "reason": "Arthur Conan Doyle\u2019s second Sherlock Holmes novel absent beside The Adventures of Sherlock Holmes and The Hound of the Baskervilles.",
+      "status": "accepted",
+      "expect": [
+        12,
+        "Chapter I \u2014 The Science of Deduction",
+        "Chapter XII \u2014 The Strange Story of Jonathan Small"
+      ]
     }
   ],
   "accepted": [],

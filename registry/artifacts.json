@@ -6033,5 +6033,30 @@
         "sha256": "090df63119ad3acd5b40a7f31f600b2cb4da017390c48f1ba61f41e773278a96"
       }
     ]
+  },
+  "the-sign-of-four": {
+    "artifactSha256": "b19598ded822c2d4e810c2eeff19fe27c8de4a5dc612f2ca831610bd6b6562ef",
+    "files": [
+      {
+        "path": "data/the-sign-of-four/all.json",
+        "bytes": 249455,
+        "sha256": "f99d695985891afb70a30a70941e6d698b45ccaf721ace1f450104657c56bef9"
+      },
+      {
+        "path": "data/the-sign-of-four/meta.json",
+        "bytes": 1826,
+        "sha256": "0b91e15a2efb1969e11821dc54b2f1931c121f20aa4090ba210cb836a0a31f52"
+      },
+      {
+        "path": "data/the-sign-of-four/the-sign-of-four.json",
+        "bytes": 247659,
+        "sha256": "8f5958d5a3d130ed5b690d73230091d982d7dac414a6705bf8fab9fa02753398"
+      },
+      {
+        "path": "assets/covers/the-sign-of-four.jpg",
+        "bytes": 24069,
+        "sha256": "a2eaa80db45efd8ea80395fd45f2ad54eb7a02e4a86cd8d71287c46157b71c4d"
+      }
+    ]
   }
 }
