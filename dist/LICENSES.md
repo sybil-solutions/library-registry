@@ -1637,7 +1637,7 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Edition/translation:** English original (1886)
 - **Source:** [Project Gutenberg #421](https://www.gutenberg.org/ebooks/421)
 - **Licence:** Public domain in the USA · Project Gutenberg #421
-- **Coverage:** Biographical preface, dedication and all thirty chapters (32 reading parts); 81,383 words.
+- **Coverage:** Biographical preface, dedication and all thirty chapters (32 reading parts); 81,355 words.
 
 ## Typefaces
 
