@@ -1,0 +1,37 @@
+{
+  "id": "the-three-impostors",
+  "book": "the-three-impostors",
+  "title": "The Three Impostors",
+  "author": "Arthur Machen",
+  "translator": "",
+  "written": "1895",
+  "pages": 200,
+  "parts": 14,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 64,
+  "cover": "assets/covers/the-three-impostors.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/35517",
+  "license": "Public domain in the USA · Project Gutenberg #35517",
+  "description": "Arthur Machen’s 1895 mosaic of terror, following Dyson, Phillipps and the three impostors through the Gold Tiberius, the Black Seal, the White Powder and the young man with spectacles, complete in all fourteen linked sections.",
+  "downloadUrl": "",
+  "sourceSha256": "6f85dfa0acd289733de69597c6fc6088e44d93f0a75872c089950c567fea4804",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #35517. Arthur Machen (1863–1947) published The Three Impostors in 1895; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Arthur Machen’s 1895 mosaic of terror, following Dyson, Phillipps and the three impostors through the Gold Tiberius, the Black Seal, the White Powder and the young man with spectacles, complete in all fourteen linked sections.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #35517",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #35517. Arthur Machen (1863–1947) published The Three Impostors in 1895; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/35517",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35517",
+    "revision": "",
+    "sha256": "6f85dfa0acd289733de69597c6fc6088e44d93f0a75872c089950c567fea4804"
+  },
+  "artifactSha256": "38f0f29af5c5a6b9ac25554cee9dfca9cb4ca4e390be1f9b062985121e1a3b52"
+}

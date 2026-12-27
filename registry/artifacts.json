@@ -6108,5 +6108,30 @@
         "sha256": "8d196d23eab952a2ae87eb80b933a86ae9e5d5d65556f9566f19b5be79f5c7b2"
       }
     ]
+  },
+  "the-three-impostors": {
+    "artifactSha256": "38f0f29af5c5a6b9ac25554cee9dfca9cb4ca4e390be1f9b062985121e1a3b52",
+    "files": [
+      {
+        "path": "data/the-three-impostors/all.json",
+        "bytes": 329661,
+        "sha256": "2d1436ac7dc7981139fa492c8a87d7adbc887b6185d1eedaa8444b0744a6b49f"
+      },
+      {
+        "path": "data/the-three-impostors/meta.json",
+        "bytes": 1874,
+        "sha256": "873325de6ca80bc9db9f523ee7cec16d35b77bd17ae3749b4643e453b0ea732e"
+      },
+      {
+        "path": "data/the-three-impostors/the-three-impostors.json",
+        "bytes": 327817,
+        "sha256": "98914f631825750b93d473704d2353b32d83624c805ad4c61e9ddc88633bd239"
+      },
+      {
+        "path": "assets/covers/the-three-impostors.jpg",
+        "bytes": 21501,
+        "sha256": "836c89bc9ca75f06cf501f37408fa61a307b03782eebee05d36818b368d24886"
+      }
+    ]
   }
 }

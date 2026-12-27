@@ -2910,6 +2910,25 @@
         "Chapter I \u2014 I Set Off Upon My Journey to the House of Shaws",
         "Chapter XXX \u2014 Good-Bye"
       ]
+    },
+    {
+      "id": "the-three-impostors",
+      "title": "The Three Impostors",
+      "author": "Arthur Machen",
+      "pages": 200,
+      "written": "1895",
+      "group": "dark",
+      "rank": 64,
+      "translator": "",
+      "profile": "registry-v115-custom",
+      "description": "Arthur Machen\u2019s 1895 mosaic of terror, following Dyson, Phillipps and the three impostors through the Gold Tiberius, the Black Seal, the White Powder and the young man with spectacles, complete in all fourteen linked sections.",
+      "reason": "Arthur Machen\u2019s linked weird-fiction collection absent beside The Great God Pan, The Hill of Dreams and The White People.",
+      "status": "accepted",
+      "expect": [
+        14,
+        "Prologue",
+        "Adventure of the Deserted Residence"
+      ]
     }
   ],
   "accepted": [],
