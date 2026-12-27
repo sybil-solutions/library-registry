@@ -5933,5 +5933,30 @@
         "sha256": "b33e558f0555dc5c6b9d09a083008a406a086a6c2e3977e3e23dbd7e26a4d93b"
       }
     ]
+  },
+  "the-old-curiosity-shop": {
+    "artifactSha256": "f7eabeb28af2b304652c37d96e6657400c81b5297c108dfbdeb3888d3b67c310",
+    "files": [
+      {
+        "path": "data/the-old-curiosity-shop/all.json",
+        "bytes": 1297171,
+        "sha256": "15ca2a6c57faf72686c0a0e0cf55bb594a4e0e591982cbcd2995545419f509e6"
+      },
+      {
+        "path": "data/the-old-curiosity-shop/meta.json",
+        "bytes": 2295,
+        "sha256": "35306b1f9a650917123d06c2ec85fa2f3823da972cb7a260b3e2255575174a4b"
+      },
+      {
+        "path": "data/the-old-curiosity-shop/the-old-curiosity-shop.json",
+        "bytes": 1294907,
+        "sha256": "59a45fd95f1b7d6b3043a4c8691815469d5071cdcc3ea262a7c5c6b8163ab95a"
+      },
+      {
+        "path": "assets/covers/the-old-curiosity-shop.jpg",
+        "bytes": 13043,
+        "sha256": "8accd46f33820d8e6daa8670d1a7b36925371f6afca5f9a5bc0d072dae3e7e87"
+      }
+    ]
   }
 }

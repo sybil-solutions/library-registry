@@ -1,0 +1,37 @@
+{
+  "id": "the-old-curiosity-shop",
+  "book": "the-old-curiosity-shop",
+  "title": "The Old Curiosity Shop",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1840–1841",
+  "pages": 640,
+  "parts": 73,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 106,
+  "cover": "assets/covers/the-old-curiosity-shop.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/700",
+  "license": "Public domain in the USA · Project Gutenberg #700",
+  "description": "Charles Dickens’s novel of Nell Trent and her grandfather, the eerie curiosity shop and their flight across England, complete in all seventy-three chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "fcc8d60e6be9a474c128f25f3d9a5dea05886ed8a3ea884bb10b0ff452228e26",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #700. Charles Dickens (1812–1870) published The Old Curiosity Shop in 1840–1841; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s novel of Nell Trent and her grandfather, the eerie curiosity shop and their flight across England, complete in all seventy-three chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #700",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #700. Charles Dickens (1812–1870) published The Old Curiosity Shop in 1840–1841; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/700",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/700",
+    "revision": "",
+    "sha256": "fcc8d60e6be9a474c128f25f3d9a5dea05886ed8a3ea884bb10b0ff452228e26"
+  },
+  "artifactSha256": "f7eabeb28af2b304652c37d96e6657400c81b5297c108dfbdeb3888d3b67c310"
+}

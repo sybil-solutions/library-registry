@@ -2772,6 +2772,25 @@
         "Chapter I \u2014 Temptation",
         "Chapter LXXX \u2014 Conclusion"
       ]
+    },
+    {
+      "id": "the-old-curiosity-shop",
+      "title": "The Old Curiosity Shop",
+      "author": "Charles Dickens",
+      "pages": 640,
+      "written": "1840\u20131841",
+      "group": "classics",
+      "rank": 106,
+      "translator": "",
+      "profile": "registry-v108-custom",
+      "description": "Charles Dickens\u2019s novel of Nell Trent and her grandfather, the eerie curiosity shop and their flight across England, complete in all seventy-three chapters.",
+      "reason": "Dickens\u2019s Old Curiosity Shop absent beside Oliver Twist, Nicholas Nickleby, Hard Times, Bleak House and Great Expectations.",
+      "status": "accepted",
+      "expect": [
+        73,
+        "Chapter 1",
+        "Chapter 73"
+      ]
     }
   ],
   "accepted": [],
