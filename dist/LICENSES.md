@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **235 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **236 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1645,6 +1645,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #35517](https://www.gutenberg.org/ebooks/35517)
 - **Licence:** Public domain in the USA · Project Gutenberg #35517
 - **Coverage:** All fourteen linked sections including Prologue and the young man with spectacles (14 reading parts); 58,648 words.
+
+### The Mystery of the Sea — Bram Stoker
+
+- **Edition/translation:** English original (1902)
+- **Source:** [Project Gutenberg #42455](https://www.gutenberg.org/ebooks/42455)
+- **Licence:** Public domain in the USA · Project Gutenberg #42455
+- **Coverage:** All fifty-three chapters and five appendices (58 reading parts); 156,050 words.
 
 ## Typefaces
 

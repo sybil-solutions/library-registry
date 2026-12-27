@@ -2929,6 +2929,25 @@
         "Prologue",
         "Adventure of the Deserted Residence"
       ]
+    },
+    {
+      "id": "the-mystery-of-the-sea",
+      "title": "The Mystery of the Sea",
+      "author": "Bram Stoker",
+      "pages": 560,
+      "written": "1902",
+      "group": "dark",
+      "rank": 65,
+      "translator": "",
+      "profile": "registry-v116-custom",
+      "description": "Bram Stoker\u2019s 1902 novel of second sight, the cipher of the sea and the treasure of the Spanish ship, following Archibald Hunter, Marjory Drake and Gormala across all fifty-three chapters and five appendices.",
+      "reason": "Bram Stoker\u2019s cipher-and-treasure novel absent beside Dracula, The Jewel of Seven Stars and The Lair of the White Worm.",
+      "status": "accepted",
+      "expect": [
+        58,
+        "Chapter I \u2014 Second Sight",
+        "Appendix E"
+      ]
     }
   ],
   "accepted": [],

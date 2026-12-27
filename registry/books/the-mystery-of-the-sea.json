@@ -1,0 +1,37 @@
+{
+  "id": "the-mystery-of-the-sea",
+  "book": "the-mystery-of-the-sea",
+  "title": "The Mystery of the Sea",
+  "author": "Bram Stoker",
+  "translator": "",
+  "written": "1902",
+  "pages": 560,
+  "parts": 58,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 65,
+  "cover": "assets/covers/the-mystery-of-the-sea.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/42455",
+  "license": "Public domain in the USA · Project Gutenberg #42455",
+  "description": "Bram Stoker’s 1902 novel of second sight, the cipher of the sea and the treasure of the Spanish ship, following Archibald Hunter, Marjory Drake and Gormala across all fifty-three chapters and five appendices.",
+  "downloadUrl": "",
+  "sourceSha256": "c5b8c1f282bd7c4119b052156d22bb1f25d9cea8d2d114fe54af464eed10112d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #42455. Bram Stoker (1847–1912) published The Mystery of the Sea in 1902; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Bram Stoker’s 1902 novel of second sight, the cipher of the sea and the treasure of the Spanish ship, following Archibald Hunter, Marjory Drake and Gormala across all fifty-three chapters and five appendices.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #42455",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #42455. Bram Stoker (1847–1912) published The Mystery of the Sea in 1902; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/42455",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/42455",
+    "revision": "",
+    "sha256": "c5b8c1f282bd7c4119b052156d22bb1f25d9cea8d2d114fe54af464eed10112d"
+  },
+  "artifactSha256": "1ea5da4c6c27737e9bcb9170d45f091a13c2ca8c7301d90c9b99f6459d9ce6e8"
+}

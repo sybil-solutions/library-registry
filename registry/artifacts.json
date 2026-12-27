@@ -6133,5 +6133,30 @@
         "sha256": "836c89bc9ca75f06cf501f37408fa61a307b03782eebee05d36818b368d24886"
       }
     ]
+  },
+  "the-mystery-of-the-sea": {
+    "artifactSha256": "1ea5da4c6c27737e9bcb9170d45f091a13c2ca8c7301d90c9b99f6459d9ce6e8",
+    "files": [
+      {
+        "path": "data/the-mystery-of-the-sea/all.json",
+        "bytes": 857661,
+        "sha256": "9c6198ea5b51d86e535a3ca40dfd586e60c2968d427da2ec86fe54974413dd97"
+      },
+      {
+        "path": "data/the-mystery-of-the-sea/meta.json",
+        "bytes": 3472,
+        "sha256": "2819596db11cbcd6a2df4361ce7a847558fe3986513a6a93516bb11af4757d9b"
+      },
+      {
+        "path": "data/the-mystery-of-the-sea/the-mystery-of-the-sea.json",
+        "bytes": 854219,
+        "sha256": "72e4a540ca8288d789cc711b308fa2b92746f96b44275e4db5746efc95d31d22"
+      },
+      {
+        "path": "assets/covers/the-mystery-of-the-sea.jpg",
+        "bytes": 14866,
+        "sha256": "73634659b2e9636b1b190dbdb52b07b737781936970f47e82e668816c2f11bf6"
+      }
+    ]
   }
 }
