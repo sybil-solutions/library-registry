@@ -6258,5 +6258,30 @@
         "sha256": "97c0edc7502577975b5aa7bece41311c9e2102f81a8788e231f686f7cff051e9"
       }
     ]
+  },
+  "the-first-men-in-the-moon": {
+    "artifactSha256": "d29e93621432d3e9eeccaadf983510752edb0d0d921f4fc24f07062a67e30934",
+    "files": [
+      {
+        "path": "data/the-first-men-in-the-moon/all.json",
+        "bytes": 408578,
+        "sha256": "76e8d4518b2212ac32fdae0419353fd81d783deb40d6398ebf9f795aab5d7a5a"
+      },
+      {
+        "path": "data/the-first-men-in-the-moon/meta.json",
+        "bytes": 2569,
+        "sha256": "ed2199242849b05484801490f015b73febb7e329f2c98ed755c347fe97c9e5f7"
+      },
+      {
+        "path": "data/the-first-men-in-the-moon/the-first-men-in-the-moon.json",
+        "bytes": 406039,
+        "sha256": "0f07a688b4a3103c00f4cacfb80dac50cbe2e4fa99204f73c9e3ee417782e06d"
+      },
+      {
+        "path": "assets/covers/the-first-men-in-the-moon.jpg",
+        "bytes": 14898,
+        "sha256": "eac8533f49f10f13190ff8859fd3bc3a68e7376a5bc9b7fc9fcfc5f58f8ff218"
+      }
+    ]
   }
 }

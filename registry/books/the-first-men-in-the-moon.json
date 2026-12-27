@@ -1,0 +1,37 @@
+{
+  "id": "the-first-men-in-the-moon",
+  "book": "the-first-men-in-the-moon",
+  "title": "The First Men in the Moon",
+  "author": "H. G. Wells",
+  "translator": "",
+  "written": "1901",
+  "pages": 280,
+  "parts": 26,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 69,
+  "cover": "assets/covers/the-first-men-in-the-moon.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1013",
+  "license": "Public domain in the USA · Project Gutenberg #1013",
+  "description": "H. G. Wells’s 1901 scientific romance of Mr Bedford, Mr Cavor, the gravity-defying sphere and the Selenite civilisation beneath the Moon, complete in all twenty-six chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "77a7a3e121564350d1ed240bff3174e38a8e78e9ccbea146f86b621d4850bfb3",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1013. H. G. Wells (1866–1946) published The First Men in the Moon in 1901; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "H. G. Wells’s 1901 scientific romance of Mr Bedford, Mr Cavor, the gravity-defying sphere and the Selenite civilisation beneath the Moon, complete in all twenty-six chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1013",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1013. H. G. Wells (1866–1946) published The First Men in the Moon in 1901; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1013",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1013",
+    "revision": "",
+    "sha256": "77a7a3e121564350d1ed240bff3174e38a8e78e9ccbea146f86b621d4850bfb3"
+  },
+  "artifactSha256": "d29e93621432d3e9eeccaadf983510752edb0d0d921f4fc24f07062a67e30934"
+}

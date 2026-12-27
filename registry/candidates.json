@@ -3028,6 +3028,25 @@
         "Chapter I \u2014 \"There Are Heroisms All Round Us\"",
         "Chapter XVI \u2014 \"A Procession! A Procession!\""
       ]
+    },
+    {
+      "id": "the-first-men-in-the-moon",
+      "title": "The First Men in the Moon",
+      "author": "H. G. Wells",
+      "pages": 280,
+      "written": "1901",
+      "group": "dark",
+      "rank": 69,
+      "translator": "",
+      "profile": "registry-v121-custom",
+      "description": "H. G. Wells\u2019s 1901 scientific romance of Mr Bedford, Mr Cavor, the gravity-defying sphere and the Selenite civilisation beneath the Moon, complete in all twenty-six chapters.",
+      "reason": "H. G. Wells\u2019s lunar romance absent beside The Time Machine, The Island of Doctor Moreau, The Invisible Man and The War of the Worlds.",
+      "status": "accepted",
+      "expect": [
+        26,
+        "Chapter I \u2014 Mr. Bedford Meets Mr. Cavor at Lympne",
+        "Chapter XXVI \u2014 The Last Message Cavor sent to the Earth"
+      ]
     }
   ],
   "accepted": [],
