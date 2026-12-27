@@ -4,12 +4,12 @@
   "repository": "sybil-solutions/library-registry",
   "assets": {
     "library-content.tar.gz": {
-      "bytes": 174044213,
-      "sha256": "c09988e0d51e6a8505ae4eaa35f0e38ae189097232f2e08f466de6ff757991b1"
+      "bytes": 174044216,
+      "sha256": "1b7da17e71c1f3bce1997ac96a93b652ba90d3d6a074edb8d43ca7a069e83773"
     },
     "manifest.json": {
       "bytes": 291817,
-      "sha256": "98dd2301c405b0af4849392b99dcca28a110b2158b690a7a8fd84a7cbc21c346"
+      "sha256": "f9560016478b25b1fdb01f74563ef1612df90e3a640a8cb31d60b799087dc832"
     },
     "library.json": {
       "bytes": 1257316,
@@ -25,7 +25,7 @@
     },
     "LICENSES.md": {
       "bytes": 79020,
-      "sha256": "06e26f05497a30936f503e5dfa60b7f4756632cb62813c79e9f819a8d33648e3"
+      "sha256": "173e5e2674d9313d9d9090108e97fea08607b43c6d7e0f204c3d85c7ba8bb0e7"
     },
     "SOURCE-STATUS.md": {
       "bytes": 46145,
