@@ -1,0 +1,37 @@
+{
+  "id": "kidnapped",
+  "book": "kidnapped",
+  "title": "Kidnapped",
+  "author": "Robert Louis Stevenson",
+  "translator": "",
+  "written": "1886",
+  "pages": 320,
+  "parts": 32,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 111,
+  "cover": "assets/covers/kidnapped.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/421",
+  "license": "Public domain in the USA · Project Gutenberg #421",
+  "description": "Robert Louis Stevenson’s 1886 adventure of David Balfour, his abduction, shipwreck and flight through the Highlands with Alan Breck Stewart, complete with the biographical preface, dedication and all thirty chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "b2efd98ceeb239e5241741764d6a5cf7a8fd1a97392add4381d652201f3f00f0",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #421. Robert Louis Stevenson (1850–1894) published Kidnapped in 1886; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Robert Louis Stevenson’s 1886 adventure of David Balfour, his abduction, shipwreck and flight through the Highlands with Alan Breck Stewart, complete with the biographical preface, dedication and all thirty chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #421",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #421. Robert Louis Stevenson (1850–1894) published Kidnapped in 1886; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/421",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/421",
+    "revision": "",
+    "sha256": "b2efd98ceeb239e5241741764d6a5cf7a8fd1a97392add4381d652201f3f00f0"
+  },
+  "artifactSha256": "52f3fbe3575725fac44785ab17b9130f5398319a0c376fffc1d6669724bc8bfa"
+}

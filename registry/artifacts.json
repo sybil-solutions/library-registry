@@ -6083,5 +6083,30 @@
         "sha256": "f19ccfeb61839329a867863df9836204dfd0be90baf0fb2fade9db751bb72445"
       }
     ]
+  },
+  "kidnapped": {
+    "artifactSha256": "52f3fbe3575725fac44785ab17b9130f5398319a0c376fffc1d6669724bc8bfa",
+    "files": [
+      {
+        "path": "data/kidnapped/all.json",
+        "bytes": 453413,
+        "sha256": "b48c2aae5921295586f29d26787c5013a520506d53a3f186aeaf63e4f624218a"
+      },
+      {
+        "path": "data/kidnapped/kidnapped.json",
+        "bytes": 450550,
+        "sha256": "d9810723e24266bbc3a7b9dc7980d5e92b13f87c0a60f20eb692b7fd596586c5"
+      },
+      {
+        "path": "data/kidnapped/meta.json",
+        "bytes": 2893,
+        "sha256": "372bcd541343b16273e7c8f039a990bca427cfcf83e3ade66572bc9310be4fea"
+      },
+      {
+        "path": "assets/covers/kidnapped.jpg",
+        "bytes": 25267,
+        "sha256": "8d196d23eab952a2ae87eb80b933a86ae9e5d5d65556f9566f19b5be79f5c7b2"
+      }
+    ]
   }
 }

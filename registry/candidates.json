@@ -2889,6 +2889,27 @@
         "Part I \u00b7 Chapter I \u2014 Mr. Sherlock Holmes",
         "Part II \u00b7 The Country of the Saints \u00b7 Chapter VII \u2014 The Conclusion"
       ]
+    },
+    {
+      "id": "kidnapped",
+      "title": "Kidnapped",
+      "author": "Robert Louis Stevenson",
+      "pages": 320,
+      "written": "1886",
+      "group": "classics",
+      "rank": 111,
+      "translator": "",
+      "profile": "registry-v114-custom",
+      "description": "Robert Louis Stevenson\u2019s 1886 adventure of David Balfour, his abduction, shipwreck and flight through the Highlands with Alan Breck Stewart, complete with the biographical preface, dedication and all thirty chapters.",
+      "reason": "Robert Louis Stevenson\u2019s Scottish adventure novel absent beside Treasure Island and Jekyll and Hyde.",
+      "status": "accepted",
+      "expect": [
+        32,
+        "Preface to the Biographical Edition",
+        "Dedication",
+        "Chapter I \u2014 I Set Off Upon My Journey to the House of Shaws",
+        "Chapter XXX \u2014 Good-Bye"
+      ]
     }
   ],
   "accepted": [],
