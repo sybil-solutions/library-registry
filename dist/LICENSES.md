@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **236 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **237 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1652,6 +1652,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #42455](https://www.gutenberg.org/ebooks/42455)
 - **Licence:** Public domain in the USA · Project Gutenberg #42455
 - **Coverage:** All fifty-three chapters and five appendices (58 reading parts); 156,050 words.
+
+### The Master of Ballantrae — Robert Louis Stevenson
+
+- **Edition/translation:** English original (1889)
+- **Source:** [Project Gutenberg #864](https://www.gutenberg.org/ebooks/864)
+- **Licence:** Public domain in the USA · Project Gutenberg #864
+- **Coverage:** Dedication, preface, all twelve chapters and the author’s notes (15 reading parts); 86,860 words.
 
 ## Typefaces
 

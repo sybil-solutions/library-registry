@@ -6158,5 +6158,30 @@
         "sha256": "73634659b2e9636b1b190dbdb52b07b737781936970f47e82e668816c2f11bf6"
       }
     ]
+  },
+  "the-master-of-ballantrae": {
+    "artifactSha256": "facfd9779e8e5e195dff9d076020967f24ba1005b55c1287c2db85de2c97a782",
+    "files": [
+      {
+        "path": "data/the-master-of-ballantrae/all.json",
+        "bytes": 494055,
+        "sha256": "46f02efcc50633b00d031241a0387e0e38b9ffffefbc4d59dbd94aa42483dd90"
+      },
+      {
+        "path": "data/the-master-of-ballantrae/meta.json",
+        "bytes": 2233,
+        "sha256": "93a91a7db2db35fb395e2eac4c37744ffc488640a7e3bd3373055956b5a31241"
+      },
+      {
+        "path": "data/the-master-of-ballantrae/the-master-of-ballantrae.json",
+        "bytes": 491852,
+        "sha256": "e0b74bc26d055ef5081384c00707be2e18f4bbc87d1c0ea76c2d29aaab1324ad"
+      },
+      {
+        "path": "assets/covers/the-master-of-ballantrae.jpg",
+        "bytes": 12044,
+        "sha256": "a6a947e3a89af060a809518f1d451170eaae1a194ac5e9bfb8d03cbe1b4b6e20"
+      }
+    ]
   }
 }

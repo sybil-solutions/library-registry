@@ -2948,6 +2948,27 @@
         "Chapter I \u2014 Second Sight",
         "Appendix E"
       ]
+    },
+    {
+      "id": "the-master-of-ballantrae",
+      "title": "The Master of Ballantrae",
+      "author": "Robert Louis Stevenson",
+      "pages": 320,
+      "written": "1889",
+      "group": "dark",
+      "rank": 66,
+      "translator": "",
+      "profile": "registry-v117-custom",
+      "description": "Robert Louis Stevenson\u2019s 1889 winter\u2019s tale of the brothers James and Henry Durie, the Master of Ballantrae and Mr Mackellar\u2019s narration, complete with dedication, preface, all twelve chapters and the author\u2019s notes.",
+      "reason": "Robert Louis Stevenson\u2019s Gothic winter\u2019s tale absent beside Kidnapped, Treasure Island and Jekyll and Hyde.",
+      "status": "accepted",
+      "expect": [
+        15,
+        "Dedication \u00b7 To Sir Percy Florence and Lady Shelley",
+        "Preface",
+        "Chapter XII \u2014 The Journey in the Wilderness (Continued)",
+        "Footnotes"
+      ]
     }
   ],
   "accepted": [],

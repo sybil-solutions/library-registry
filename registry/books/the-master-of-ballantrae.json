@@ -1,0 +1,37 @@
+{
+  "id": "the-master-of-ballantrae",
+  "book": "the-master-of-ballantrae",
+  "title": "The Master of Ballantrae",
+  "author": "Robert Louis Stevenson",
+  "translator": "",
+  "written": "1889",
+  "pages": 320,
+  "parts": 15,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 66,
+  "cover": "assets/covers/the-master-of-ballantrae.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/864",
+  "license": "Public domain in the USA · Project Gutenberg #864",
+  "description": "Robert Louis Stevenson’s 1889 winter’s tale of the brothers James and Henry Durie, the Master of Ballantrae and Mr Mackellar’s narration, complete with dedication, preface, all twelve chapters and the author’s notes.",
+  "downloadUrl": "",
+  "sourceSha256": "917a67a6e92561eede361eb56c502c7fdf17fba4a6ec8c1a814d33f93964ed1d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #864. Robert Louis Stevenson (1850–1894) published The Master of Ballantrae in 1889; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Robert Louis Stevenson’s 1889 winter’s tale of the brothers James and Henry Durie, the Master of Ballantrae and Mr Mackellar’s narration, complete with dedication, preface, all twelve chapters and the author’s notes.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #864",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #864. Robert Louis Stevenson (1850–1894) published The Master of Ballantrae in 1889; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/864",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/864",
+    "revision": "",
+    "sha256": "917a67a6e92561eede361eb56c502c7fdf17fba4a6ec8c1a814d33f93964ed1d"
+  },
+  "artifactSha256": "facfd9779e8e5e195dff9d076020967f24ba1005b55c1287c2db85de2c97a782"
+}
