@@ -5,11 +5,11 @@
   "assets": {
     "library-content.tar.gz": {
       "bytes": 178283250,
-      "sha256": "27cccb06b7d794892d88022bf90c74ef6fc899e6c80f3ec311458b92711ee093"
+      "sha256": "a82791038d3626380ea2bcda9f154094ec3f62ddeb4828956704600549e17228"
     },
     "manifest.json": {
       "bytes": 298962,
-      "sha256": "770b177b8f74d8dbeb90b2ef75779d082179dd8088843107c8cbd3c0ed1182b9"
+      "sha256": "814e3a51c87861bb5fbee4698429416557d2712123d78777ba710ec98bbdc922"
     },
     "library.json": {
       "bytes": 1302796,
@@ -25,7 +25,7 @@
     },
     "LICENSES.md": {
       "bytes": 81042,
-      "sha256": "d76e9f5c4c011fea800447f614a9f2248b0963faa809640953d3feee67fb3449"
+      "sha256": "b6b49a3f5eb7b1a57fc11164650c046286b709bffe8450a3a54e45694afe70cb"
     },
     "SOURCE-STATUS.md": {
       "bytes": 47128,
