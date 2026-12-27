@@ -1,0 +1,37 @@
+{
+  "id": "barnaby-rudge",
+  "book": "barnaby-rudge",
+  "title": "Barnaby Rudge",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1841",
+  "pages": 680,
+  "parts": 83,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 107,
+  "cover": "assets/covers/barnaby-rudge.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/917",
+  "license": "Public domain in the USA · Project Gutenberg #917",
+  "description": "Charles Dickens’s historical novel of the Gordon Riots of 1780, Barnaby Rudge, Grip the raven and the Maypole inn, complete with the author’s preface, all eighty-one numbered chapters and the final chapter.",
+  "downloadUrl": "",
+  "sourceSha256": "7ade803bccc3b73afa23e61197b2c25eca567821659543a9a0cbead67872988c",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #917. Charles Dickens (1812–1870) published Barnaby Rudge in 1841; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s historical novel of the Gordon Riots of 1780, Barnaby Rudge, Grip the raven and the Maypole inn, complete with the author’s preface, all eighty-one numbered chapters and the final chapter.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #917",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #917. Charles Dickens (1812–1870) published Barnaby Rudge in 1841; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/917",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/917",
+    "revision": "",
+    "sha256": "7ade803bccc3b73afa23e61197b2c25eca567821659543a9a0cbead67872988c"
+  },
+  "artifactSha256": "e30e0484ed1a88cf75b6971c272d419bcb1177715ce2b9c7c545b8906a73dc02"
+}

@@ -2791,6 +2791,26 @@
         "Chapter 1",
         "Chapter 73"
       ]
+    },
+    {
+      "id": "barnaby-rudge",
+      "title": "Barnaby Rudge",
+      "author": "Charles Dickens",
+      "pages": 680,
+      "written": "1841",
+      "group": "classics",
+      "rank": 107,
+      "translator": "",
+      "profile": "registry-v109-custom",
+      "description": "Charles Dickens\u2019s historical novel of the Gordon Riots of 1780, Barnaby Rudge, Grip the raven and the Maypole inn, complete with the author\u2019s preface, all eighty-one numbered chapters and the final chapter.",
+      "reason": "Dickens\u2019s historical novel of the Gordon Riots absent beside the other completed Dickens editions.",
+      "status": "accepted",
+      "expect": [
+        83,
+        "Preface",
+        "Chapter 1",
+        "Chapter the Last"
+      ]
     }
   ],
   "accepted": [],

@@ -5958,5 +5958,30 @@
         "sha256": "8accd46f33820d8e6daa8670d1a7b36925371f6afca5f9a5bc0d072dae3e7e87"
       }
     ]
+  },
+  "barnaby-rudge": {
+    "artifactSha256": "e30e0484ed1a88cf75b6971c272d419bcb1177715ce2b9c7c545b8906a73dc02",
+    "files": [
+      {
+        "path": "data/barnaby-rudge/all.json",
+        "bytes": 1516859,
+        "sha256": "a4cb57c8ea0293136c3eaa5eb6841fa0aaf0f526a5d20a93621c9b8bc4b9e28d"
+      },
+      {
+        "path": "data/barnaby-rudge/barnaby-rudge.json",
+        "bytes": 1514444,
+        "sha256": "e5e8ea95258fb012c31fa5120de34779c8e262490b7bbc010789f1aef6b166e2"
+      },
+      {
+        "path": "data/barnaby-rudge/meta.json",
+        "bytes": 2446,
+        "sha256": "08df21dd66a10a033262f84b123f1d878abfffbb17510398f29ba164cd6d8ccd"
+      },
+      {
+        "path": "assets/covers/barnaby-rudge.jpg",
+        "bytes": 15337,
+        "sha256": "cb1e853310c79b1832d3f7cdea6c542c2bbbd135e4d74bf55e46f202d5ffc9ea"
+      }
+    ]
   }
 }
