@@ -6233,5 +6233,30 @@
         "sha256": "39152c891ebce14e1cc8f4c721991088e6dc6dbd9df164f8ae574e078453e12d"
       }
     ]
+  },
+  "the-lost-world": {
+    "artifactSha256": "5170ae9a0d8e4a4620a7dd33e3016b878a6616689cc553b4156273bcb8a974b3",
+    "files": [
+      {
+        "path": "data/the-lost-world/all.json",
+        "bytes": 440826,
+        "sha256": "eda7a41695d38d5c5d0b0c0f6e88c18511a40af75e3cb99a50afc2b8b04cd1ee"
+      },
+      {
+        "path": "data/the-lost-world/meta.json",
+        "bytes": 2343,
+        "sha256": "50550cfe4474aecaf21f7c45825ca4876049d8465c0f68eb55fac6eeea93c349"
+      },
+      {
+        "path": "data/the-lost-world/the-lost-world.json",
+        "bytes": 438513,
+        "sha256": "5d83edcc6652613b02f72b3c86b6a33b16b8142276d6acd3503657513bbe3abf"
+      },
+      {
+        "path": "assets/covers/the-lost-world.jpg",
+        "bytes": 10502,
+        "sha256": "97c0edc7502577975b5aa7bece41311c9e2102f81a8788e231f686f7cff051e9"
+      }
+    ]
   }
 }

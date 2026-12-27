@@ -1,0 +1,37 @@
+{
+  "id": "the-lost-world",
+  "book": "the-lost-world",
+  "title": "The Lost World",
+  "author": "Arthur Conan Doyle",
+  "translator": "",
+  "written": "1912",
+  "pages": 320,
+  "parts": 17,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 112,
+  "cover": "assets/covers/the-lost-world.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/139",
+  "license": "Public domain in the USA · Project Gutenberg #139",
+  "description": "Arthur Conan Doyle’s 1912 Professor Challenger adventure, narrated by Edward Malone, with the expedition to the South American plateau and its living prehistoric creatures, complete with Foreword, all sixteen chapters and the closing newspaper report.",
+  "downloadUrl": "",
+  "sourceSha256": "5c00e94b910fd23c2866cc7199d19077a3c1e1f2a198eea1d0d3c0198242cc86",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #139. Arthur Conan Doyle (1859–1930) published The Lost World in 1912; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Arthur Conan Doyle’s 1912 Professor Challenger adventure, narrated by Edward Malone, with the expedition to the South American plateau and its living prehistoric creatures, complete with Foreword, all sixteen chapters and the closing newspaper report.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #139",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #139. Arthur Conan Doyle (1859–1930) published The Lost World in 1912; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/139",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/139",
+    "revision": "",
+    "sha256": "5c00e94b910fd23c2866cc7199d19077a3c1e1f2a198eea1d0d3c0198242cc86"
+  },
+  "artifactSha256": "5170ae9a0d8e4a4620a7dd33e3016b878a6616689cc553b4156273bcb8a974b3"
+}

@@ -3008,6 +3008,26 @@
         "Chapter I \u2014 The Strange Man\u2019s Arrival",
         "Epilogue"
       ]
+    },
+    {
+      "id": "the-lost-world",
+      "title": "The Lost World",
+      "author": "Arthur Conan Doyle",
+      "pages": 320,
+      "written": "1912",
+      "group": "classics",
+      "rank": 112,
+      "translator": "",
+      "profile": "registry-v120-custom",
+      "description": "Arthur Conan Doyle\u2019s 1912 Professor Challenger adventure, narrated by Edward Malone, with the expedition to the South American plateau and its living prehistoric creatures, complete with Foreword, all sixteen chapters and the closing newspaper report.",
+      "reason": "Arthur Conan Doyle\u2019s Professor Challenger adventure absent beside the Sherlock Holmes novels and stories.",
+      "status": "accepted",
+      "expect": [
+        17,
+        "Foreword",
+        "Chapter I \u2014 \"There Are Heroisms All Round Us\"",
+        "Chapter XVI \u2014 \"A Procession! A Procession!\""
+      ]
     }
   ],
   "accepted": [],
