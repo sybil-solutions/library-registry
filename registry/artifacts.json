@@ -5758,5 +5758,30 @@
         "sha256": "4e5ae142402b4b90dd7837e23fbbb81c0abfd6bb1f93b0167a1bdea13158689d"
       }
     ]
+  },
+  "nicholas-nickleby": {
+    "artifactSha256": "d7d0ded840837069f46bf58a9f0cdba029b21ee233c18b706a9cf426e5beddc3",
+    "files": [
+      {
+        "path": "data/nicholas-nickleby/all.json",
+        "bytes": 2012128,
+        "sha256": "46760cf520c895b89db96e44566397d46503f2873e719c69ff1724792cd9fcc1"
+      },
+      {
+        "path": "data/nicholas-nickleby/meta.json",
+        "bytes": 9673,
+        "sha256": "9f5c45e1b529f5b32b92285f8b6509df6fb7ad2aa86445006903930e10dc7962"
+      },
+      {
+        "path": "data/nicholas-nickleby/nicholas-nickleby.json",
+        "bytes": 2002486,
+        "sha256": "91827fd88bb0ecb87080b3630a144e11d65c2bc78201bff3ed115fd6b8eb50c1"
+      },
+      {
+        "path": "assets/covers/nicholas-nickleby.jpg",
+        "bytes": 31631,
+        "sha256": "039e6f238eae182e679b08f13e45883875b5ad0155cda671b50a8a757c8c38f2"
+      }
+    ]
   }
 }

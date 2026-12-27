@@ -1,0 +1,37 @@
+{
+  "id": "nicholas-nickleby",
+  "book": "nicholas-nickleby",
+  "title": "Nicholas Nickleby",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1838–1839",
+  "pages": 880,
+  "parts": 66,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 99,
+  "cover": "assets/covers/nicholas-nickleby.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/967",
+  "license": "Public domain in the USA · Project Gutenberg #967",
+  "description": "Charles Dickens’s third novel, The Life and Adventures of Nicholas Nickleby, complete with the author’s preface and all sixty-five chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "5f0c57275578849016241689cf6cecd16a324f9127dc8349d756d054bee818ea",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #967. Charles Dickens (1812–1870) published Nicholas Nickleby serially in 1838–1839; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s third novel, The Life and Adventures of Nicholas Nickleby, complete with the author’s preface and all sixty-five chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #967",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #967. Charles Dickens (1812–1870) published Nicholas Nickleby serially in 1838–1839; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/967",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/967",
+    "revision": "",
+    "sha256": "5f0c57275578849016241689cf6cecd16a324f9127dc8349d756d054bee818ea"
+  },
+  "artifactSha256": "d7d0ded840837069f46bf58a9f0cdba029b21ee233c18b706a9cf426e5beddc3"
+}

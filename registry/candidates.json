@@ -2636,6 +2636,26 @@
         "Preface",
         "Last Scene \u00b7 Aaron\u2019s Buildings \u00b7 Chapter IV"
       ]
+    },
+    {
+      "id": "nicholas-nickleby",
+      "title": "Nicholas Nickleby",
+      "author": "Charles Dickens",
+      "pages": 880,
+      "written": "1838\u20131839",
+      "group": "classics",
+      "rank": 99,
+      "translator": "",
+      "profile": "registry-v101-custom",
+      "description": "Charles Dickens\u2019s third novel, The Life and Adventures of Nicholas Nickleby, complete with the author\u2019s preface and all sixty-five chapters.",
+      "reason": "Dickens\u2019s third novel absent beside Pickwick, Oliver Twist, Bleak House, David Copperfield, Great Expectations, A Tale of Two Cities and A Christmas Carol.",
+      "status": "accepted",
+      "expect": [
+        66,
+        "Preface",
+        "Chapter 1 \u2014 Introduces all the Rest",
+        "Chapter 65 \u2014 Conclusion"
+      ]
     }
   ],
   "accepted": [],

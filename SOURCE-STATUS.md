@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **220 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **221 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -202,6 +202,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **Phineas Finn** — Anthony Trollope: Public domain in the USA · Project Gutenberg #18000; [Project Gutenberg #18000](https://www.gutenberg.org/ebooks/18000).
 - **The Warden** — Anthony Trollope: Public domain in the USA · Project Gutenberg #619; [Project Gutenberg #619](https://www.gutenberg.org/ebooks/619).
 - **Vanity Fair** — William Makepeace Thackeray: Public domain in the USA · Project Gutenberg #599; [Project Gutenberg #599](https://www.gutenberg.org/ebooks/599).
+- **Nicholas Nickleby** — Charles Dickens: Public domain in the USA · Project Gutenberg #967; [Project Gutenberg #967](https://www.gutenberg.org/ebooks/967).
 - **The Pickwick Papers** — Charles Dickens: Public domain in the USA · Project Gutenberg #580; [Project Gutenberg #580](https://www.gutenberg.org/ebooks/580).
 - **David Copperfield** — Charles Dickens: Public domain in the USA · Project Gutenberg #766; [Project Gutenberg #766](https://www.gutenberg.org/ebooks/766).
 - **Bleak House** — Charles Dickens: Public domain in the USA · Project Gutenberg #1023; [Project Gutenberg #1023](https://www.gutenberg.org/ebooks/1023).
