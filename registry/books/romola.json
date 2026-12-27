@@ -1,0 +1,37 @@
+{
+  "id": "romola",
+  "book": "romola",
+  "title": "Romola",
+  "author": "George Eliot",
+  "translator": "",
+  "written": "1862–1863",
+  "pages": 600,
+  "parts": 74,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 101,
+  "cover": "assets/covers/romola.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/24020",
+  "license": "Public domain in the USA · Project Gutenberg #24020",
+  "description": "George Eliot’s historical novel of Renaissance Florence, Romola de’ Bardi, Tito Melema and Savonarola, complete with the proem, all seventy-two chapters and the epilogue.",
+  "downloadUrl": "",
+  "sourceSha256": "100daec072041dbb66ff8b9222345aa549580454c15bc836d4fd9d1b01fe34fe",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #24020. George Eliot (1819–1880) published Romola in 1862–1863; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "George Eliot’s historical novel of Renaissance Florence, Romola de’ Bardi, Tito Melema and Savonarola, complete with the proem, all seventy-two chapters and the epilogue.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #24020",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #24020. George Eliot (1819–1880) published Romola in 1862–1863; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/24020",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/24020",
+    "revision": "",
+    "sha256": "100daec072041dbb66ff8b9222345aa549580454c15bc836d4fd9d1b01fe34fe"
+  },
+  "artifactSha256": "1f89a2b9d6a24936d0da21bc80f25d085b0ac18b2ed8e5f56dc63fbec9947ae2"
+}

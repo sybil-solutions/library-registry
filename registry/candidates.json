@@ -2675,6 +2675,26 @@
         "Chapter I \u2014 \u201cHaste to the Wedding.\u201d",
         "Chapter LII \u2014 \u201cPack Clouds Away.\u201d"
       ]
+    },
+    {
+      "id": "romola",
+      "title": "Romola",
+      "author": "George Eliot",
+      "pages": 600,
+      "written": "1862\u20131863",
+      "group": "classics",
+      "rank": 101,
+      "translator": "",
+      "profile": "registry-v103-custom",
+      "description": "George Eliot\u2019s historical novel of Renaissance Florence, Romola de\u2019 Bardi, Tito Melema and Savonarola, complete with the proem, all seventy-two chapters and the epilogue.",
+      "reason": "George Eliot\u2019s Renaissance historical novel absent beside Adam Bede, Silas Marner, The Mill on the Floss, Middlemarch and Daniel Deronda.",
+      "status": "accepted",
+      "expect": [
+        74,
+        "Proem",
+        "Chapter I \u2014 The Shipwrecked Stranger",
+        "Epilogue"
+      ]
     }
   ],
   "accepted": [],

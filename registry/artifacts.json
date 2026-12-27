@@ -5808,5 +5808,30 @@
         "sha256": "4d579369fddc84286be634b2c7ff6e68a6c8ab2ffd3f8f9a30e4748dee1bd929"
       }
     ]
+  },
+  "romola": {
+    "artifactSha256": "1f89a2b9d6a24936d0da21bc80f25d085b0ac18b2ed8e5f56dc63fbec9947ae2",
+    "files": [
+      {
+        "path": "data/romola/all.json",
+        "bytes": 1327828,
+        "sha256": "de5a848e463054d894e8302df8cff053dccbffa36c661f3e4467cca26a7136a6"
+      },
+      {
+        "path": "data/romola/meta.json",
+        "bytes": 4022,
+        "sha256": "7cad6a24c69c5fc963b087ec1ae1c7b2f7279aaea80cb0942fb8648990f0f814"
+      },
+      {
+        "path": "data/romola/romola.json",
+        "bytes": 1323837,
+        "sha256": "a4e35667ffa82028390325606105e7a8e87146bfc5a2739b600de7628ebcc5b1"
+      },
+      {
+        "path": "assets/covers/romola.jpg",
+        "bytes": 8534,
+        "sha256": "14678f256b1175c94a686fd7c773d2149e0dfa5a9edda4c3300762df72bff693"
+      }
+    ]
   }
 }
