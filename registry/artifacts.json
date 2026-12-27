@@ -5858,5 +5858,30 @@
         "sha256": "b5b3d9bf0332ed415c98e3909a42f457ec3c0e9303ece166eb41254c47b63056"
       }
     ]
+  },
+  "armadale": {
+    "artifactSha256": "1bc8fefe85601be2641ac7b3c94fd8d6608b75741524044c09da4e98ab573260",
+    "files": [
+      {
+        "path": "data/armadale/all.json",
+        "bytes": 1747247,
+        "sha256": "4ccfd2807ac7989391a17a70804348bc81913f9a6537b2f8df01838089a9cb1e"
+      },
+      {
+        "path": "data/armadale/armadale.json",
+        "bytes": 1743843,
+        "sha256": "de7e7acddbc3580c90a353c1073936583518c4fc6fb89eaef05f2497b9201a9b"
+      },
+      {
+        "path": "data/armadale/meta.json",
+        "bytes": 3435,
+        "sha256": "0a19f443cd7d5034da80c97fb38dda28a29cf9b18648188664c7ab625c8f5d28"
+      },
+      {
+        "path": "assets/covers/armadale.jpg",
+        "bytes": 36085,
+        "sha256": "1b8468bb95789dba126d5923255be98f47a621af2e680b2f8b166dc9146fd070"
+      }
+    ]
   }
 }

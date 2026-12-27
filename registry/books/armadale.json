@@ -1,0 +1,37 @@
+{
+  "id": "armadale",
+  "book": "armadale",
+  "title": "Armadale",
+  "author": "Wilkie Collins",
+  "translator": "",
+  "written": "1864–1866",
+  "pages": 800,
+  "parts": 45,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 103,
+  "cover": "assets/covers/armadale.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1895",
+  "license": "Public domain in the USA · Project Gutenberg #1895",
+  "description": "Wilkie Collins’s sensation novel of two Allan Armadales, Ozias Midwinter, Lydia Gwilt and a fatal family prophecy, complete with prologue, all four books and the last book, epilogue and author’s appendix.",
+  "downloadUrl": "",
+  "sourceSha256": "09436906f864b044ce579b6f2faf88a89d138cfb8185a6cc89a52c016f0ed900",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1895. Wilkie Collins (1824–1889) published Armadale in 1864–1866; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Wilkie Collins’s sensation novel of two Allan Armadales, Ozias Midwinter, Lydia Gwilt and a fatal family prophecy, complete with prologue, all four books and the last book, epilogue and author’s appendix.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1895",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1895. Wilkie Collins (1824–1889) published Armadale in 1864–1866; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1895",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1895",
+    "revision": "",
+    "sha256": "09436906f864b044ce579b6f2faf88a89d138cfb8185a6cc89a52c016f0ed900"
+  },
+  "artifactSha256": "1bc8fefe85601be2641ac7b3c94fd8d6608b75741524044c09da4e98ab573260"
+}

@@ -2714,6 +2714,26 @@
         "Book I \u00b7 Sowing \u00b7 Chapter I \u2014 The One Thing Needful",
         "Book III \u00b7 Garnering \u00b7 Chapter IX \u2014 Final"
       ]
+    },
+    {
+      "id": "armadale",
+      "title": "Armadale",
+      "author": "Wilkie Collins",
+      "pages": 800,
+      "written": "1864\u20131866",
+      "group": "classics",
+      "rank": 103,
+      "translator": "",
+      "profile": "registry-v105-custom",
+      "description": "Wilkie Collins\u2019s sensation novel of two Allan Armadales, Ozias Midwinter, Lydia Gwilt and a fatal family prophecy, complete with prologue, all four books and the last book, epilogue and author\u2019s appendix.",
+      "reason": "Wilkie Collins\u2019s other major sensation novel absent beside The Woman in White, No Name and The Moonstone.",
+      "status": "accepted",
+      "expect": [
+        45,
+        "Prologue \u00b7 I \u2014 The Travelers",
+        "Epilogue \u00b7 II \u2014 Midwinter",
+        "Appendix"
+      ]
     }
   ],
   "accepted": [],
