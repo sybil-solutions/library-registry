@@ -6058,5 +6058,30 @@
         "sha256": "a2eaa80db45efd8ea80395fd45f2ad54eb7a02e4a86cd8d71287c46157b71c4d"
       }
     ]
+  },
+  "a-study-in-scarlet": {
+    "artifactSha256": "007f5d54af98695bdddf333a7ba3951ddab79732c157b3eae634f30c41293a35",
+    "files": [
+      {
+        "path": "data/a-study-in-scarlet/a-study-in-scarlet.json",
+        "bytes": 254610,
+        "sha256": "525be7268422f5c153472ce284877d790ec1cfa0e2e140e4366899dd96660784"
+      },
+      {
+        "path": "data/a-study-in-scarlet/all.json",
+        "bytes": 256878,
+        "sha256": "f1cbcf13b3a9d71a538756bd994d763ead3115ad36724c756d0ea19e9e6b791a"
+      },
+      {
+        "path": "data/a-study-in-scarlet/meta.json",
+        "bytes": 2298,
+        "sha256": "66371cdaeb2eaef8e56d62f99f14654edad362c0abf37f73cbdbe5695193c025"
+      },
+      {
+        "path": "assets/covers/a-study-in-scarlet.jpg",
+        "bytes": 15696,
+        "sha256": "f19ccfeb61839329a867863df9836204dfd0be90baf0fb2fade9db751bb72445"
+      }
+    ]
   }
 }

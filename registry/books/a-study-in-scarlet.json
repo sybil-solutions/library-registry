@@ -1,0 +1,37 @@
+{
+  "id": "a-study-in-scarlet",
+  "book": "a-study-in-scarlet",
+  "title": "A Study in Scarlet",
+  "author": "Arthur Conan Doyle",
+  "translator": "",
+  "written": "1887",
+  "pages": 150,
+  "parts": 14,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 110,
+  "cover": "assets/covers/a-study-in-scarlet.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/244",
+  "license": "Public domain in the USA · Project Gutenberg #244",
+  "description": "Arthur Conan Doyle’s first Sherlock Holmes novel, introducing Dr John Watson and the Lauriston Gardens mystery, complete in both parts and all fourteen chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "8db0efe9bd9f7cb3fc2a6093c9d0a767b30c71f01f2df0190f2614baec96f8ba",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #244. Arthur Conan Doyle (1859–1930) published A Study in Scarlet in 1887; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Arthur Conan Doyle’s first Sherlock Holmes novel, introducing Dr John Watson and the Lauriston Gardens mystery, complete in both parts and all fourteen chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #244",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #244. Arthur Conan Doyle (1859–1930) published A Study in Scarlet in 1887; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/244",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/244",
+    "revision": "",
+    "sha256": "8db0efe9bd9f7cb3fc2a6093c9d0a767b30c71f01f2df0190f2614baec96f8ba"
+  },
+  "artifactSha256": "007f5d54af98695bdddf333a7ba3951ddab79732c157b3eae634f30c41293a35"
+}

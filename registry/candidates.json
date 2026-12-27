@@ -2870,6 +2870,25 @@
         "Chapter I \u2014 The Science of Deduction",
         "Chapter XII \u2014 The Strange Story of Jonathan Small"
       ]
+    },
+    {
+      "id": "a-study-in-scarlet",
+      "title": "A Study in Scarlet",
+      "author": "Arthur Conan Doyle",
+      "pages": 150,
+      "written": "1887",
+      "group": "classics",
+      "rank": 110,
+      "translator": "",
+      "profile": "registry-v113-custom",
+      "description": "Arthur Conan Doyle\u2019s first Sherlock Holmes novel, introducing Dr John Watson and the Lauriston Gardens mystery, complete in both parts and all fourteen chapters.",
+      "reason": "Arthur Conan Doyle\u2019s first Sherlock Holmes novel absent beside The Sign of the Four, The Adventures of Sherlock Holmes and The Hound of the Baskervilles.",
+      "status": "accepted",
+      "expect": [
+        14,
+        "Part I \u00b7 Chapter I \u2014 Mr. Sherlock Holmes",
+        "Part II \u00b7 The Country of the Saints \u00b7 Chapter VII \u2014 The Conclusion"
+      ]
     }
   ],
   "accepted": [],
