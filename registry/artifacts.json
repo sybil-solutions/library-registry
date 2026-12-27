@@ -5833,5 +5833,30 @@
         "sha256": "14678f256b1175c94a686fd7c773d2149e0dfa5a9edda4c3300762df72bff693"
       }
     ]
+  },
+  "hard-times": {
+    "artifactSha256": "6bc06b41645ea26fd34d1b29fedaaf65ae6608f9501c350b867a7af328535ad2",
+    "files": [
+      {
+        "path": "data/hard-times/all.json",
+        "bytes": 623513,
+        "sha256": "5daecaad081227f423ec0a354dd975f4b98a31158b4fb76d03066d2972f226b7"
+      },
+      {
+        "path": "data/hard-times/hard-times.json",
+        "bytes": 620310,
+        "sha256": "6be539b5ae4a6f432280af0de7495980fa71dfce4ec8472c375ce22a99c2877f"
+      },
+      {
+        "path": "data/hard-times/meta.json",
+        "bytes": 3233,
+        "sha256": "c064feb668a7496e42e7362bf5de70060ae0c23e2d523c04e1e35905a96c52d9"
+      },
+      {
+        "path": "assets/covers/hard-times.jpg",
+        "bytes": 10639,
+        "sha256": "b5b3d9bf0332ed415c98e3909a42f457ec3c0e9303ece166eb41254c47b63056"
+      }
+    ]
   }
 }

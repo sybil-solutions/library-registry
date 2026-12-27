@@ -1,0 +1,37 @@
+{
+  "id": "hard-times",
+  "book": "hard-times",
+  "title": "Hard Times",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1854",
+  "pages": 400,
+  "parts": 37,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 102,
+  "cover": "assets/covers/hard-times.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/786",
+  "license": "Public domain in the USA · Project Gutenberg #786",
+  "description": "Charles Dickens’s 1854 novel of Coketown, Thomas Gradgrind, Louisa and Stephen Blackpool, complete across all three books in thirty-seven chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "8416619f15d3881c22ff69700dbf1775b8796f4996cbec83b7d6800a8ad56253",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #786. Charles Dickens (1812–1870) published Hard Times in 1854; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s 1854 novel of Coketown, Thomas Gradgrind, Louisa and Stephen Blackpool, complete across all three books in thirty-seven chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #786",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #786. Charles Dickens (1812–1870) published Hard Times in 1854; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/786",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/786",
+    "revision": "",
+    "sha256": "8416619f15d3881c22ff69700dbf1775b8796f4996cbec83b7d6800a8ad56253"
+  },
+  "artifactSha256": "6bc06b41645ea26fd34d1b29fedaaf65ae6608f9501c350b867a7af328535ad2"
+}

@@ -2695,6 +2695,25 @@
         "Chapter I \u2014 The Shipwrecked Stranger",
         "Epilogue"
       ]
+    },
+    {
+      "id": "hard-times",
+      "title": "Hard Times",
+      "author": "Charles Dickens",
+      "pages": 400,
+      "written": "1854",
+      "group": "classics",
+      "rank": 102,
+      "translator": "",
+      "profile": "registry-v104-custom",
+      "description": "Charles Dickens\u2019s 1854 novel of Coketown, Thomas Gradgrind, Louisa and Stephen Blackpool, complete across all three books in thirty-seven chapters.",
+      "reason": "Dickens\u2019s Coketown industrial novel absent beside the growing Dickens shelf.",
+      "status": "accepted",
+      "expect": [
+        37,
+        "Book I \u00b7 Sowing \u00b7 Chapter I \u2014 The One Thing Needful",
+        "Book III \u00b7 Garnering \u00b7 Chapter IX \u2014 Final"
+      ]
     }
   ],
   "accepted": [],
