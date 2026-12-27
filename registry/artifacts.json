@@ -5883,5 +5883,30 @@
         "sha256": "1b8468bb95789dba126d5923255be98f47a621af2e680b2f8b166dc9146fd070"
       }
     ]
+  },
+  "the-eustace-diamonds": {
+    "artifactSha256": "ff5c6f44deb97bff7e934843a7166bc972318141737048c0250b8afab8ea9831",
+    "files": [
+      {
+        "path": "data/the-eustace-diamonds/all.json",
+        "bytes": 1540599,
+        "sha256": "6112aeee6fccb68b12e808849b9f2597b93b395973c12d953a14ac329eebe8c5"
+      },
+      {
+        "path": "data/the-eustace-diamonds/meta.json",
+        "bytes": 4848,
+        "sha256": "2a42aeb48de3474634b78911fd8603588038d5a20b210ca60235bccb3526a7e8"
+      },
+      {
+        "path": "data/the-eustace-diamonds/the-eustace-diamonds.json",
+        "bytes": 1535782,
+        "sha256": "4f28369a1867fc7e144ffe4ace6cb492c20b592e9e1a5ef1f2967a44c7605b3c"
+      },
+      {
+        "path": "assets/covers/the-eustace-diamonds.jpg",
+        "bytes": 13410,
+        "sha256": "821a05bf614fc49e65c4972ef3a5ee98959a710f672af6acdf93b2b84e10b03d"
+      }
+    ]
   }
 }

@@ -1,0 +1,37 @@
+{
+  "id": "the-eustace-diamonds",
+  "book": "the-eustace-diamonds",
+  "title": "The Eustace Diamonds",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1872",
+  "pages": 720,
+  "parts": 80,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 104,
+  "cover": "assets/covers/the-eustace-diamonds.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/7381",
+  "license": "Public domain in the USA · Project Gutenberg #7381",
+  "description": "Anthony Trollope’s Palliser novel of Lizzie Eustace, the disputed diamond necklace, Frank Greystock and Lucy Morris, complete in all eighty chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "170c826564f31433355c1cee3635783c3d789ef75d17a0f9a6396730e2ddadfe",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #7381. Anthony Trollope (1815–1882) published The Eustace Diamonds in book form in 1872; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope’s Palliser novel of Lizzie Eustace, the disputed diamond necklace, Frank Greystock and Lucy Morris, complete in all eighty chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #7381",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #7381. Anthony Trollope (1815–1882) published The Eustace Diamonds in book form in 1872; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/7381",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7381",
+    "revision": "",
+    "sha256": "170c826564f31433355c1cee3635783c3d789ef75d17a0f9a6396730e2ddadfe"
+  },
+  "artifactSha256": "ff5c6f44deb97bff7e934843a7166bc972318141737048c0250b8afab8ea9831"
+}

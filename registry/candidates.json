@@ -2734,6 +2734,25 @@
         "Epilogue \u00b7 II \u2014 Midwinter",
         "Appendix"
       ]
+    },
+    {
+      "id": "the-eustace-diamonds",
+      "title": "The Eustace Diamonds",
+      "author": "Anthony Trollope",
+      "pages": 720,
+      "written": "1872",
+      "group": "classics",
+      "rank": 104,
+      "translator": "",
+      "profile": "registry-v106-custom",
+      "description": "Anthony Trollope\u2019s Palliser novel of Lizzie Eustace, the disputed diamond necklace, Frank Greystock and Lucy Morris, complete in all eighty chapters.",
+      "reason": "Continues Trollope\u2019s Palliser series beside Phineas Finn and the Barsetshire novels.",
+      "status": "accepted",
+      "expect": [
+        80,
+        "Chapter I \u2014 Lizzie Greystock",
+        "Chapter LXXX \u2014 What Was Said About It All at Matching"
+      ]
     }
   ],
   "accepted": [],
