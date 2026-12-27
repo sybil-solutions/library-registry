@@ -2811,6 +2811,27 @@
         "Chapter 1",
         "Chapter the Last"
       ]
+    },
+    {
+      "id": "martin-chuzzlewit",
+      "title": "Martin Chuzzlewit",
+      "author": "Charles Dickens",
+      "pages": 880,
+      "written": "1844",
+      "group": "classics",
+      "rank": 108,
+      "translator": "",
+      "profile": "registry-v110-custom",
+      "description": "Charles Dickens\u2019s novel of the Chuzzlewit family, Martin, Tom Pinch, Pecksniff and the American journey, complete with the author\u2019s preface, postscript and all fifty-four chapters.",
+      "reason": "Dickens\u2019s Martin Chuzzlewit absent beside Pickwick, Oliver Twist, Nicholas Nickleby, Barnaby Rudge, Hard Times, Bleak House, David Copperfield and Great Expectations.",
+      "status": "accepted",
+      "expect": [
+        56,
+        "Preface",
+        "Postscript",
+        "Chapter 1 \u2014 Introductory, Concerning the Pedigree of the Chuzzlewit Family",
+        "Chapter 54 \u2014 Gives the Author Great Concern. For It Is the Last in the Book"
+      ]
     }
   ],
   "accepted": [],

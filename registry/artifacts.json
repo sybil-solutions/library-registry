@@ -5983,5 +5983,30 @@
         "sha256": "cb1e853310c79b1832d3f7cdea6c542c2bbbd135e4d74bf55e46f202d5ffc9ea"
       }
     ]
+  },
+  "martin-chuzzlewit": {
+    "artifactSha256": "d3f7522eab0627aa67ce7cd023989df73c5ff4ba354b66458176059cca595e77",
+    "files": [
+      {
+        "path": "data/martin-chuzzlewit/all.json",
+        "bytes": 2042188,
+        "sha256": "d12cd29f4a1190cd49aeebf515c68b4927271b79c495ae80339b28e70b87cb4b"
+      },
+      {
+        "path": "data/martin-chuzzlewit/martin-chuzzlewit.json",
+        "bytes": 2033700,
+        "sha256": "6a2c5be8146c933933b3dbc08a96f82752942a66bb00f39e04b3803a20aff28a"
+      },
+      {
+        "path": "data/martin-chuzzlewit/meta.json",
+        "bytes": 8519,
+        "sha256": "7fb63fbcd00f35c3d5c08215941718a1aff36192952dc31c5acbe0271dd497f4"
+      },
+      {
+        "path": "assets/covers/martin-chuzzlewit.jpg",
+        "bytes": 10949,
+        "sha256": "213d6b2019dd4082f40977c7c5d65fe8916bd274fc4b3d22f89f5b2822b353d4"
+      }
+    ]
   }
 }

@@ -1,0 +1,37 @@
+{
+  "id": "martin-chuzzlewit",
+  "book": "martin-chuzzlewit",
+  "title": "Martin Chuzzlewit",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1844",
+  "pages": 880,
+  "parts": 56,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 108,
+  "cover": "assets/covers/martin-chuzzlewit.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/968",
+  "license": "Public domain in the USA · Project Gutenberg #968",
+  "description": "Charles Dickens’s novel of the Chuzzlewit family, Martin, Tom Pinch, Pecksniff and the American journey, complete with the author’s preface, postscript and all fifty-four chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "06d8ea9734b51452c7f9c35a9ef5400f7cdd34d78742e30c8986867b9b6cb7c6",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #968. Charles Dickens (1812–1870) published Martin Chuzzlewit in book form in 1844; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s novel of the Chuzzlewit family, Martin, Tom Pinch, Pecksniff and the American journey, complete with the author’s preface, postscript and all fifty-four chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #968",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #968. Charles Dickens (1812–1870) published Martin Chuzzlewit in book form in 1844; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/968",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/968",
+    "revision": "",
+    "sha256": "06d8ea9734b51452c7f9c35a9ef5400f7cdd34d78742e30c8986867b9b6cb7c6"
+  },
+  "artifactSha256": "d3f7522eab0627aa67ce7cd023989df73c5ff4ba354b66458176059cca595e77"
+}
