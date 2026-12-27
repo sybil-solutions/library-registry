@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **242 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **243 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1694,6 +1694,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #10150](https://www.gutenberg.org/ebooks/10150)
 - **Licence:** Public domain in the USA · Project Gutenberg #10150
 - **Coverage:** Preface and all nine stories (10 reading parts); 57,151 words.
+
+### The War in the Air — H. G. Wells
+
+- **Edition/translation:** English original (1908)
+- **Source:** [Project Gutenberg #780](https://www.gutenberg.org/ebooks/780)
+- **Licence:** Public domain in the USA · Project Gutenberg #780
+- **Coverage:** Preface to the reprint edition, all eleven chapters and the epilogue (13 reading parts); 96,915 words.
 
 ## Typefaces
 

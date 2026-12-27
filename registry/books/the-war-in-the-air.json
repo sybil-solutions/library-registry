@@ -1,0 +1,37 @@
+{
+  "id": "the-war-in-the-air",
+  "book": "the-war-in-the-air",
+  "title": "The War in the Air",
+  "author": "H. G. Wells",
+  "translator": "",
+  "written": "1908",
+  "pages": 360,
+  "parts": 13,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 71,
+  "cover": "assets/covers/the-war-in-the-air.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/780",
+  "license": "Public domain in the USA · Project Gutenberg #780",
+  "description": "H. G. Wells’s 1908 vision of aerial warfare, following Bert Smallways from Bun Hill to the German air-fleet and a world at war, complete with the preface to the reprint edition, all eleven chapters and the epilogue.",
+  "downloadUrl": "",
+  "sourceSha256": "35a47fdab51493eed24f3be26ca1b3d8fc143b47a6d371caa39b672424cf37a6",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #780. H. G. Wells (1866–1946) published The War in the Air in 1908; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "H. G. Wells’s 1908 vision of aerial warfare, following Bert Smallways from Bun Hill to the German air-fleet and a world at war, complete with the preface to the reprint edition, all eleven chapters and the epilogue.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #780",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #780. H. G. Wells (1866–1946) published The War in the Air in 1908; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/780",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/780",
+    "revision": "",
+    "sha256": "35a47fdab51493eed24f3be26ca1b3d8fc143b47a6d371caa39b672424cf37a6"
+  },
+  "artifactSha256": "cd48a7db42beed63a74a991aa8313de252cfd1f9eca1d48ab707b7cb2664eff0"
+}

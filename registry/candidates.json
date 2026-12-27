@@ -3067,6 +3067,26 @@
         "Dracula\u2019s Guest",
         "Crooken Sands"
       ]
+    },
+    {
+      "id": "the-war-in-the-air",
+      "title": "The War in the Air",
+      "author": "H. G. Wells",
+      "pages": 360,
+      "written": "1908",
+      "group": "dark",
+      "rank": 71,
+      "translator": "",
+      "profile": "registry-v123-custom",
+      "description": "H. G. Wells\u2019s 1908 vision of aerial warfare, following Bert Smallways from Bun Hill to the German air-fleet and a world at war, complete with the preface to the reprint edition, all eleven chapters and the epilogue.",
+      "reason": "H. G. Wells\u2019s aerial-war novel absent beside his other scientific romances on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        13,
+        "Preface to Reprint Edition",
+        "Chapter I \u2014 Of Progress and the Smallways Family",
+        "The Epilogue"
+      ]
     }
   ],
   "accepted": [],

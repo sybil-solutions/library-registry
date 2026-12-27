@@ -6308,5 +6308,30 @@
         "sha256": "d5490408e711567e176a6e5871d98402557c0fb59af2b73f5452b7105a1d3279"
       }
     ]
+  },
+  "the-war-in-the-air": {
+    "artifactSha256": "cd48a7db42beed63a74a991aa8313de252cfd1f9eca1d48ab707b7cb2664eff0",
+    "files": [
+      {
+        "path": "data/the-war-in-the-air/all.json",
+        "bytes": 592247,
+        "sha256": "5d5326548c22aa66154aedb566ef8f7831eee8d24cb7b72336264187e1d51307"
+      },
+      {
+        "path": "data/the-war-in-the-air/meta.json",
+        "bytes": 1916,
+        "sha256": "f3599213942af3b4175521333f0e8046356d00bd25bcefade68ac85f84875d90"
+      },
+      {
+        "path": "data/the-war-in-the-air/the-war-in-the-air.json",
+        "bytes": 590361,
+        "sha256": "151b533ba927aa4dee6b8d72f6781ee2932b57a2305b22febcd1c273441065a2"
+      },
+      {
+        "path": "assets/covers/the-war-in-the-air.jpg",
+        "bytes": 23052,
+        "sha256": "cb78f8733ad04c85859233d3339ccc5e4016415c4634ab92e2f2e8e5eca0ac9f"
+      }
+    ]
   }
 }
