@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **219 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **220 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -166,6 +166,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Kreutzer Sonata and Other Stories** — Leo Tolstoy: Public domain in the USA · Project Gutenberg #689; [Project Gutenberg #689](https://www.gutenberg.org/ebooks/689).
 - **The Mantle, and Other Stories** — Nikolai Gogol: Public domain in the USA · Project Gutenberg #36238; [Project Gutenberg #36238](https://www.gutenberg.org/ebooks/36238).
 - **The Republic** — Plato: Public domain in the USA · Project Gutenberg #1497; [Project Gutenberg #1497](https://www.gutenberg.org/ebooks/1497).
+- **No Name** — Wilkie Collins: Public domain in the USA · Project Gutenberg #1438; [Project Gutenberg #1438](https://www.gutenberg.org/ebooks/1438).
 - **The Woman in White** — Wilkie Collins: Public domain in the USA · Project Gutenberg #583; [Project Gutenberg #583](https://www.gutenberg.org/ebooks/583).
 - **The Three Musketeers** — Alexandre Dumas: Public domain in the USA · Project Gutenberg #1257; [Project Gutenberg #1257](https://www.gutenberg.org/ebooks/1257).
 - **The Gradual Acceptance of the Copernican Theory of the Universe** — Dorothy Stimson: Public domain in the USA · Project Gutenberg #35744; [Project Gutenberg #35744](https://www.gutenberg.org/ebooks/35744).

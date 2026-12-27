@@ -5733,5 +5733,30 @@
         "sha256": "9aeed6045286419a4c0af07408202c671498d92c3f40fb43e8c12a310449909a"
       }
     ]
+  },
+  "no-name": {
+    "artifactSha256": "3137847acfaf9008b3ea2b3ca276193306a307dd6d875bdd5092f25b710746ad",
+    "files": [
+      {
+        "path": "data/no-name/all.json",
+        "bytes": 1588977,
+        "sha256": "b3e01693193873f2fc48c86eb12651103e4e635e85a3c88959c85fe2c0ef58f8"
+      },
+      {
+        "path": "data/no-name/meta.json",
+        "bytes": 4711,
+        "sha256": "3d781efd8fb2fb21ae97201146471052484cc916e4900c2485124b581f8323d2"
+      },
+      {
+        "path": "data/no-name/no-name.json",
+        "bytes": 1584297,
+        "sha256": "1e7da3e145dcc2338dcf0a5df8e84ec5e0ef97570b9fa7a1425fa21850c92a8d"
+      },
+      {
+        "path": "assets/covers/no-name.jpg",
+        "bytes": 26942,
+        "sha256": "4e5ae142402b4b90dd7837e23fbbb81c0abfd6bb1f93b0167a1bdea13158689d"
+      }
+    ]
   }
 }

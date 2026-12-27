@@ -1,0 +1,37 @@
+{
+  "id": "no-name",
+  "book": "no-name",
+  "title": "No Name",
+  "author": "Wilkie Collins",
+  "translator": "",
+  "written": "1862",
+  "pages": 736,
+  "parts": 57,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 98,
+  "cover": "assets/covers/no-name.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1438",
+  "license": "Public domain in the USA · Project Gutenberg #1438",
+  "description": "Wilkie Collins’s 1862 sensation novel of Magdalen and Norah Vanstone, complete with the preface, all seven scenes and forty-nine chapters, and every between-the-scenes documentary interlude.",
+  "downloadUrl": "",
+  "sourceSha256": "c1eaec59deb734c686603224b5bd73ecd1416faf844c7918d1095cf59d13271d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1438. Wilkie Collins (1824–1889) published No Name in 1862; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Wilkie Collins’s 1862 sensation novel of Magdalen and Norah Vanstone, complete with the preface, all seven scenes and forty-nine chapters, and every between-the-scenes documentary interlude.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1438",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1438. Wilkie Collins (1824–1889) published No Name in 1862; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1438",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1438",
+    "revision": "",
+    "sha256": "c1eaec59deb734c686603224b5bd73ecd1416faf844c7918d1095cf59d13271d"
+  },
+  "artifactSha256": "3137847acfaf9008b3ea2b3ca276193306a307dd6d875bdd5092f25b710746ad"
+}

@@ -2617,6 +2617,25 @@
         "Chapter I \u2014 Phineas Finn Proposes to Stand for Loughshane",
         "Chapter LXXVI \u2014 Conclusion"
       ]
+    },
+    {
+      "id": "no-name",
+      "title": "No Name",
+      "author": "Wilkie Collins",
+      "pages": 736,
+      "written": "1862",
+      "group": "classics",
+      "rank": 98,
+      "translator": "",
+      "profile": "registry-v100-custom",
+      "description": "Wilkie Collins\u2019s 1862 sensation novel of Magdalen and Norah Vanstone, complete with the preface, all seven scenes and forty-nine chapters, and every between-the-scenes documentary interlude.",
+      "reason": "Wilkie Collins\u2019s other major sensation novel absent beside The Woman in White and The Moonstone.",
+      "status": "accepted",
+      "expect": [
+        57,
+        "Preface",
+        "Last Scene \u00b7 Aaron\u2019s Buildings \u00b7 Chapter IV"
+      ]
     }
   ],
   "accepted": [],
