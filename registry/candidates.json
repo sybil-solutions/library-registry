@@ -2753,6 +2753,25 @@
         "Chapter I \u2014 Lizzie Greystock",
         "Chapter LXXX \u2014 What Was Said About It All at Matching"
       ]
+    },
+    {
+      "id": "phineas-redux",
+      "title": "Phineas Redux",
+      "author": "Anthony Trollope",
+      "pages": 700,
+      "written": "1874",
+      "group": "classics",
+      "rank": 105,
+      "translator": "",
+      "profile": "registry-v107-custom",
+      "description": "Anthony Trollope\u2019s fourth Palliser novel, following Phineas Finn from his return to Parliament through a sensational murder trial, complete in all eighty chapters.",
+      "reason": "Continues Trollope\u2019s Palliser series directly after Phineas Finn beside The Eustace Diamonds.",
+      "status": "accepted",
+      "expect": [
+        80,
+        "Chapter I \u2014 Temptation",
+        "Chapter LXXX \u2014 Conclusion"
+      ]
     }
   ],
   "accepted": [],

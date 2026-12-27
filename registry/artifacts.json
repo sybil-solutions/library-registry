@@ -5908,5 +5908,30 @@
         "sha256": "821a05bf614fc49e65c4972ef3a5ee98959a710f672af6acdf93b2b84e10b03d"
       }
     ]
+  },
+  "phineas-redux": {
+    "artifactSha256": "4928058e085d62f0420661401e319615a8c72611f7bc7f187cb095bd6238d8f7",
+    "files": [
+      {
+        "path": "data/phineas-redux/all.json",
+        "bytes": 1494521,
+        "sha256": "ff9b139c5c3911f00d2c2e38c8b1f7df7dbcd7ee140db843a59771d814773cec"
+      },
+      {
+        "path": "data/phineas-redux/meta.json",
+        "bytes": 4639,
+        "sha256": "b75f816b79a64276b96022c663ed5b12397b027508b3425baa66c77376650e58"
+      },
+      {
+        "path": "data/phineas-redux/phineas-redux.json",
+        "bytes": 1489913,
+        "sha256": "78bbf8160d6ffb104bf648315f871d1241728982c6a2b9b273d87e95692be416"
+      },
+      {
+        "path": "assets/covers/phineas-redux.jpg",
+        "bytes": 12645,
+        "sha256": "b33e558f0555dc5c6b9d09a083008a406a086a6c2e3977e3e23dbd7e26a4d93b"
+      }
+    ]
   }
 }

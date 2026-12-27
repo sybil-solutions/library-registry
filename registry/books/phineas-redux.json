@@ -1,0 +1,37 @@
+{
+  "id": "phineas-redux",
+  "book": "phineas-redux",
+  "title": "Phineas Redux",
+  "author": "Anthony Trollope",
+  "translator": "",
+  "written": "1874",
+  "pages": 700,
+  "parts": 80,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 105,
+  "cover": "assets/covers/phineas-redux.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/18640",
+  "license": "Public domain in the USA · Project Gutenberg #18640",
+  "description": "Anthony Trollope’s fourth Palliser novel, following Phineas Finn from his return to Parliament through a sensational murder trial, complete in all eighty chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "8662826bb778762738881eebd7f327fda8f4b2881b59af66c450b7064926b1fc",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #18640. Anthony Trollope (1815–1882) published Phineas Redux in book form in 1874; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Anthony Trollope’s fourth Palliser novel, following Phineas Finn from his return to Parliament through a sensational murder trial, complete in all eighty chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #18640",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #18640. Anthony Trollope (1815–1882) published Phineas Redux in book form in 1874; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-27"
+  },
+  "source": "https://www.gutenberg.org/ebooks/18640",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18640",
+    "revision": "",
+    "sha256": "8662826bb778762738881eebd7f327fda8f4b2881b59af66c450b7064926b1fc"
+  },
+  "artifactSha256": "4928058e085d62f0420661401e319615a8c72611f7bc7f187cb095bd6238d8f7"
+}
