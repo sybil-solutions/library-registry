@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **247 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **248 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1729,6 +1729,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #3095](https://www.gutenberg.org/ebooks/3095)
 - **Licence:** Public domain in the USA · Project Gutenberg #3095
 - **Coverage:** Framing journal, all nine books and footnotes (11 reading parts); 127,390 words.
+
+### She — H. Rider Haggard
+
+- **Edition/translation:** English original (1887)
+- **Source:** [Project Gutenberg #3155](https://www.gutenberg.org/ebooks/3155)
+- **Licence:** Public domain in the USA · Project Gutenberg #3155
+- **Coverage:** Introduction and all twenty-eight chapters (29 reading parts); 111,985 words.
 
 ## Typefaces
 

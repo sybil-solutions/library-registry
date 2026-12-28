@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **247 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **248 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -136,6 +136,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Three Impostors** — Arthur Machen: Public domain in the USA · Project Gutenberg #35517; [Project Gutenberg #35517](https://www.gutenberg.org/ebooks/35517).
 - **The Master of Ballantrae** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #864; [Project Gutenberg #864](https://www.gutenberg.org/ebooks/864).
 - **Kidnapped** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #421; [Project Gutenberg #421](https://www.gutenberg.org/ebooks/421).
+- **She** — H. Rider Haggard: Public domain in the USA · Project Gutenberg #3155; [Project Gutenberg #3155](https://www.gutenberg.org/ebooks/3155).
 - **King Solomon’s Mines** — H. Rider Haggard: Public domain in the USA · Project Gutenberg #2166; [Project Gutenberg #2166](https://www.gutenberg.org/ebooks/2166).
 - **The Second Jungle Book** — Rudyard Kipling: Public domain in the USA · Project Gutenberg #1937; [Project Gutenberg #1937](https://www.gutenberg.org/ebooks/1937).
 - **The Jungle Book** — Rudyard Kipling: Public domain in the USA · Project Gutenberg #236; [Project Gutenberg #236](https://www.gutenberg.org/ebooks/236).

@@ -6433,5 +6433,30 @@
         "sha256": "dc9ecebc4de4630c69180a3e29381b8c5258d1883418669869053c2840fb3f5c"
       }
     ]
+  },
+  "she": {
+    "artifactSha256": "e5d9767a0810532c95aeea90bd0b08eeb446ff6aa234893ecd9633a490bb28f4",
+    "files": [
+      {
+        "path": "data/she/all.json",
+        "bytes": 640486,
+        "sha256": "e55426c38e883326058ca1878ed0f6aa599de308951b6c5975b39141e8244373"
+      },
+      {
+        "path": "data/she/meta.json",
+        "bytes": 2383,
+        "sha256": "026ee7148b229b7b92a1e562d69bb677552b70087643e8626f93ea9bd96ef49c"
+      },
+      {
+        "path": "data/she/she.json",
+        "bytes": 638133,
+        "sha256": "5036c083b24d4bb0f3bd777b2e5540761fc7c56c2dc566d53bfd50d7aa90ea57"
+      },
+      {
+        "path": "assets/covers/she.jpg",
+        "bytes": 8395,
+        "sha256": "cb16c41f408a9b686a14d0fe1ed062ca85e05b31adca876d25bce8f98cc7076d"
+      }
+    ]
   }
 }

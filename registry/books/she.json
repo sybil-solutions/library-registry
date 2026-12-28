@@ -1,0 +1,37 @@
+{
+  "id": "she",
+  "book": "she",
+  "title": "She",
+  "author": "H. Rider Haggard",
+  "translator": "",
+  "written": "1887",
+  "pages": 420,
+  "parts": 29,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 116,
+  "cover": "assets/covers/she.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3155",
+  "license": "Public domain in the USA · Project Gutenberg #3155",
+  "description": "H. Rider Haggard’s 1887 adventure fantasy of Ayesha, the immortal queen of Kôr — introduction and all twenty-eight chapters recounting Ludwig Horace Holly and Leo Vincey’s journey to the lost city — complete in twenty-nine reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "155171ed6135a17d6d8c1fe772dfcbc48c05a7e95021c3c32b7f5b36f9d8f9a3",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3155. H. Rider Haggard (1856–1925) published She in 1887; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "H. Rider Haggard’s 1887 adventure fantasy of Ayesha, the immortal queen of Kôr — introduction and all twenty-eight chapters recounting Ludwig Horace Holly and Leo Vincey’s journey to the lost city — complete in twenty-nine reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3155",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3155. H. Rider Haggard (1856–1925) published She in 1887; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3155",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3155",
+    "revision": "",
+    "sha256": "155171ed6135a17d6d8c1fe772dfcbc48c05a7e95021c3c32b7f5b36f9d8f9a3"
+  },
+  "artifactSha256": "e5d9767a0810532c95aeea90bd0b08eeb446ff6aa234893ecd9633a490bb28f4"
+}

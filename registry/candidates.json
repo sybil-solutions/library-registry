@@ -3165,6 +3165,25 @@
         "From \u201cThe Journal of Occultism\u201d Mid-January, 1907",
         "Footnotes"
       ]
+    },
+    {
+      "id": "she",
+      "title": "She",
+      "author": "H. Rider Haggard",
+      "pages": 420,
+      "written": "1887",
+      "group": "classics",
+      "rank": 116,
+      "translator": "",
+      "profile": "registry-v128-custom",
+      "description": "H. Rider Haggard\u2019s 1887 adventure fantasy of Ayesha, the immortal queen of K\u00f4r \u2014 introduction and all twenty-eight chapters recounting Ludwig Horace Holly and Leo Vincey\u2019s journey to the lost city \u2014 complete in twenty-nine reading parts.",
+      "reason": "H. Rider Haggard\u2019s classic adventure fantasy absent beside King Solomon\u2019s Mines on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        29,
+        "Introduction",
+        "Chapter XXVIII \u2014 Over the Mountain"
+      ]
     }
   ],
   "accepted": [],
