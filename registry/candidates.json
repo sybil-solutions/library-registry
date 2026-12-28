@@ -3223,6 +3223,27 @@
         "Chapter I \u2014 The Consul\u2019s Yarn",
         "Authorities"
       ]
+    },
+    {
+      "id": "the-black-arrow",
+      "title": "The Black Arrow",
+      "author": "Robert Louis Stevenson",
+      "pages": 360,
+      "written": "1888",
+      "group": "classics",
+      "rank": 118,
+      "translator": "",
+      "profile": "registry-v131-custom",
+      "description": "Robert Louis Stevenson\u2019s 1888 tale of the Wars of the Roses \u2014 Critic on the Hearth, the prologue of John Amend-All, all five books of Dick Shelton\u2019s adventures and the footnotes \u2014 complete in eight reading parts.",
+      "reason": "Robert Louis Stevenson\u2019s historical adventure absent beside Kidnapped and The Master of Ballantrae on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        8,
+        "Critic on the Hearth",
+        "Prologue \u2014 John Amend-All",
+        "Book V \u2014 Crookback",
+        "Footnotes"
+      ]
     }
   ],
   "accepted": [],

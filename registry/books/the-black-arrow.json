@@ -1,0 +1,37 @@
+{
+  "id": "the-black-arrow",
+  "book": "the-black-arrow",
+  "title": "The Black Arrow",
+  "author": "Robert Louis Stevenson",
+  "translator": "",
+  "written": "1888",
+  "pages": 360,
+  "parts": 8,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 118,
+  "cover": "assets/covers/the-black-arrow.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/848",
+  "license": "Public domain in the USA · Project Gutenberg #848",
+  "description": "Robert Louis Stevenson’s 1888 tale of the Wars of the Roses — Critic on the Hearth, the prologue of John Amend-All, all five books of Dick Shelton’s adventures and the footnotes — complete in eight reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "3c25e7d45d2adf1cefefc261060bcee5603bbf07764d0e29d104bb93d884e12f",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #848. Robert Louis Stevenson (1850–1894) published The Black Arrow in 1888; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Robert Louis Stevenson’s 1888 tale of the Wars of the Roses — Critic on the Hearth, the prologue of John Amend-All, all five books of Dick Shelton’s adventures and the footnotes — complete in eight reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #848",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #848. Robert Louis Stevenson (1850–1894) published The Black Arrow in 1888; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/848",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/848",
+    "revision": "",
+    "sha256": "3c25e7d45d2adf1cefefc261060bcee5603bbf07764d0e29d104bb93d884e12f"
+  },
+  "artifactSha256": "2c98594908af5e06e1b8c39e3123e845757420e3b5a3f2be13fb3b9773f4ab85"
+}

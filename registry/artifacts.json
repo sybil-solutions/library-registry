@@ -6508,5 +6508,30 @@
         "sha256": "9fcfedc0b1d071e54d4fdedbb172795e3bdf4f6f1c226b3f68cf6487e2334131"
       }
     ]
+  },
+  "the-black-arrow": {
+    "artifactSha256": "2c98594908af5e06e1b8c39e3123e845757420e3b5a3f2be13fb3b9773f4ab85",
+    "files": [
+      {
+        "path": "data/the-black-arrow/all.json",
+        "bytes": 478602,
+        "sha256": "7e3e91275f70def9210f2fc560ba31ff4de9c14ecbec81256c7b8f3050fa7390"
+      },
+      {
+        "path": "data/the-black-arrow/meta.json",
+        "bytes": 1620,
+        "sha256": "ff34b9242eaaff23fff0abe89f7c4d9a6ba99162e47ab237b92e1fb6a2d9409d"
+      },
+      {
+        "path": "data/the-black-arrow/the-black-arrow.json",
+        "bytes": 477011,
+        "sha256": "e69d210558f1baf795420ef0a732fc059ac150a75dd690e5e4dc909215de8506"
+      },
+      {
+        "path": "assets/covers/the-black-arrow.jpg",
+        "bytes": 14366,
+        "sha256": "c0013a8e88f2505da5a0ee542a24803ddf281bb6c818e26a9c5a2e90a9db251e"
+      }
+    ]
   }
 }
