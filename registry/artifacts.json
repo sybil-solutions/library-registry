@@ -6583,5 +6583,30 @@
         "sha256": "b0751725538f1ebc7e5eec990d02976f35ae35e3833994d4002d926c00b7c1e7"
       }
     ]
+  },
+  "little-dorrit": {
+    "artifactSha256": "7f067068b6e378778307e37a5de1c0377c9d84613d07dd688e9feba000410eb0",
+    "files": [
+      {
+        "path": "data/little-dorrit/all.json",
+        "bytes": 2020595,
+        "sha256": "4cbe8f3f1cd6e3a070c8361ac9f1d49fe3d0fb80ea15241205311ca1c5846ab5"
+      },
+      {
+        "path": "data/little-dorrit/little-dorrit.json",
+        "bytes": 2015120,
+        "sha256": "467eb9497f4e9e1ab7d2d8b0a2d88cbd482bcb480f9094936b93f5104d9607fd"
+      },
+      {
+        "path": "data/little-dorrit/meta.json",
+        "bytes": 5506,
+        "sha256": "15fb000a36b8cc881151c6c2d75732a68c914304310dabb5799998ceece69114"
+      },
+      {
+        "path": "assets/covers/little-dorrit.jpg",
+        "bytes": 15351,
+        "sha256": "cac547e608567f2dd291f1e23ebe2802a36e1680cc027727881b041e01e0902e"
+      }
+    ]
   }
 }

@@ -3282,6 +3282,25 @@
         "Preface",
         "Chapter XX"
       ]
+    },
+    {
+      "id": "little-dorrit",
+      "title": "Little Dorrit",
+      "author": "Charles Dickens",
+      "pages": 950,
+      "written": "1857",
+      "group": "classics",
+      "rank": 120,
+      "translator": "",
+      "profile": "registry-v134-custom",
+      "description": "Charles Dickens\u2019s 1857 novel of the Marshalsea, Arthur Clennam and Amy Dorrit \u2014 preface and all seventy chapters across Books the First and Second \u2014 complete in seventy-one reading parts.",
+      "reason": "Charles Dickens\u2019s Little Dorrit absent from the library\u2019s extensive Dickens shelf.",
+      "status": "accepted",
+      "expect": [
+        71,
+        "Preface to the 1857 Edition",
+        "Book the Second \u00b7 Chapter 34 \u2014 Gone"
+      ]
     }
   ],
   "accepted": [],

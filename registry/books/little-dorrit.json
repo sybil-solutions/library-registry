@@ -1,0 +1,37 @@
+{
+  "id": "little-dorrit",
+  "book": "little-dorrit",
+  "title": "Little Dorrit",
+  "author": "Charles Dickens",
+  "translator": "",
+  "written": "1857",
+  "pages": 950,
+  "parts": 71,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 120,
+  "cover": "assets/covers/little-dorrit.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/963",
+  "license": "Public domain in the USA · Project Gutenberg #963",
+  "description": "Charles Dickens’s 1857 novel of the Marshalsea, Arthur Clennam and Amy Dorrit — preface and all seventy chapters across Books the First and Second — complete in seventy-one reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "3dd85a75eda0c266d3cb622a74c7ec6a76a63126cc0061d906699e3cd93d6275",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #963. Charles Dickens (1812–1870) published Little Dorrit in 1857; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Charles Dickens’s 1857 novel of the Marshalsea, Arthur Clennam and Amy Dorrit — preface and all seventy chapters across Books the First and Second — complete in seventy-one reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #963",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #963. Charles Dickens (1812–1870) published Little Dorrit in 1857; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/963",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/963",
+    "revision": "",
+    "sha256": "3dd85a75eda0c266d3cb622a74c7ec6a76a63126cc0061d906699e3cd93d6275"
+  },
+  "artifactSha256": "7f067068b6e378778307e37a5de1c0377c9d84613d07dd688e9feba000410eb0"
+}
