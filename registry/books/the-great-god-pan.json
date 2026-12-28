@@ -1,0 +1,37 @@
+{
+  "id": "the-great-god-pan",
+  "book": "the-great-god-pan",
+  "title": "The Great God Pan",
+  "author": "Arthur Machen",
+  "translator": "",
+  "written": "1890",
+  "pages": 140,
+  "parts": 8,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 73,
+  "cover": "assets/covers/the-great-god-pan.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/389",
+  "license": "Public domain in the USA · Project Gutenberg #389",
+  "description": "Arthur Machen’s classic tale of supernatural horror — all eight chapters from The Experiment to The Fragments, tracing the terrible legacy of Dr. Raymond’s experiment — complete in eight reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "85f5d62a401d48628162b612981b1255728c178f671295ac502bebf4c6dc4af5",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #389. Arthur Machen (1863–1947) published The Great God Pan in 1890; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Arthur Machen’s classic tale of supernatural horror — all eight chapters from The Experiment to The Fragments, tracing the terrible legacy of Dr. Raymond’s experiment — complete in eight reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #389",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #389. Arthur Machen (1863–1947) published The Great God Pan in 1890; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/389",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/389",
+    "revision": "",
+    "sha256": "85f5d62a401d48628162b612981b1255728c178f671295ac502bebf4c6dc4af5"
+  },
+  "artifactSha256": "ff04ee7d3337e77fd2ea80b5c2147335420b2464be0549347fb0dd4176ca5ab4"
+}

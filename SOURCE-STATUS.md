@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **248 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **249 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -133,6 +133,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Lady of the Shroud** — Bram Stoker: Public domain in the USA · Project Gutenberg #3095; [Project Gutenberg #3095](https://www.gutenberg.org/ebooks/3095).
 - **Dracula’s Guest** — Bram Stoker: Public domain in the USA · Project Gutenberg #10150; [Project Gutenberg #10150](https://www.gutenberg.org/ebooks/10150).
 - **The Mystery of the Sea** — Bram Stoker: Public domain in the USA · Project Gutenberg #42455; [Project Gutenberg #42455](https://www.gutenberg.org/ebooks/42455).
+- **The Great God Pan** — Arthur Machen: Public domain in the USA · Project Gutenberg #389; [Project Gutenberg #389](https://www.gutenberg.org/ebooks/389).
 - **The Three Impostors** — Arthur Machen: Public domain in the USA · Project Gutenberg #35517; [Project Gutenberg #35517](https://www.gutenberg.org/ebooks/35517).
 - **The Master of Ballantrae** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #864; [Project Gutenberg #864](https://www.gutenberg.org/ebooks/864).
 - **Kidnapped** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #421; [Project Gutenberg #421](https://www.gutenberg.org/ebooks/421).

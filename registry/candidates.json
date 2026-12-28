@@ -3184,6 +3184,25 @@
         "Introduction",
         "Chapter XXVIII \u2014 Over the Mountain"
       ]
+    },
+    {
+      "id": "the-great-god-pan",
+      "title": "The Great God Pan",
+      "author": "Arthur Machen",
+      "pages": 140,
+      "written": "1890",
+      "group": "dark",
+      "rank": 73,
+      "translator": "",
+      "profile": "registry-v129-custom",
+      "description": "Arthur Machen\u2019s classic tale of supernatural horror \u2014 all eight chapters from The Experiment to The Fragments, tracing the terrible legacy of Dr. Raymond\u2019s experiment \u2014 complete in eight reading parts.",
+      "reason": "Arthur Machen\u2019s classic supernatural novella absent beside The Three Impostors on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        8,
+        "Chapter I \u2014 The Experiment",
+        "Chapter VIII \u2014 The Fragments"
+      ]
     }
   ],
   "accepted": [],

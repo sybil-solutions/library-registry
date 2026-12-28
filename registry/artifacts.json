@@ -6458,5 +6458,30 @@
         "sha256": "cb16c41f408a9b686a14d0fe1ed062ca85e05b31adca876d25bce8f98cc7076d"
       }
     ]
+  },
+  "the-great-god-pan": {
+    "artifactSha256": "ff04ee7d3337e77fd2ea80b5c2147335420b2464be0549347fb0dd4176ca5ab4",
+    "files": [
+      {
+        "path": "data/the-great-god-pan/all.json",
+        "bytes": 125489,
+        "sha256": "be9fb521e15789c08908f97635ada9abc60e27108e3113b296e2d0f6d83d80b2"
+      },
+      {
+        "path": "data/the-great-god-pan/meta.json",
+        "bytes": 1689,
+        "sha256": "830894ce7f694183218ea7a76baf01015ff6de452628bf55d800decf33b785f5"
+      },
+      {
+        "path": "data/the-great-god-pan/the-great-god-pan.json",
+        "bytes": 123829,
+        "sha256": "e1600c6f53dbab9a78c8ad0f55d62b725852367ea89635d621506b046b06bffc"
+      },
+      {
+        "path": "assets/covers/the-great-god-pan.jpg",
+        "bytes": 11749,
+        "sha256": "7bb0a886b8182c1ce3f1d1a5728996bb748e1ee6d9040a86440ebce89ce80ba3"
+      }
+    ]
   }
 }
