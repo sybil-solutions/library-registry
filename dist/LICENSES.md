@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **252 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **253 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1764,6 +1764,13 @@ Public-domain notices refer primarily to the United States. Check your local law
 - **Source:** [Project Gutenberg #902](https://www.gutenberg.org/ebooks/902)
 - **Licence:** Public domain in the USA · Project Gutenberg #902
 - **Coverage:** All five tales (5 reading parts); 16,145 words.
+
+### The Picture of Dorian Gray — Oscar Wilde
+
+- **Edition/translation:** English original (1891 book edition)
+- **Source:** [Project Gutenberg #174](https://www.gutenberg.org/ebooks/174)
+- **Licence:** Public domain in the USA · Project Gutenberg #174
+- **Coverage:** Preface and all twenty chapters (21 reading parts); 78,886 words.
 
 ## Typefaces
 

@@ -1,0 +1,37 @@
+{
+  "id": "the-picture-of-dorian-gray",
+  "book": "the-picture-of-dorian-gray",
+  "title": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "translator": "",
+  "written": "1891",
+  "pages": 320,
+  "parts": 21,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 74,
+  "cover": "assets/covers/the-picture-of-dorian-gray.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/174",
+  "license": "Public domain in the USA · Project Gutenberg #174",
+  "description": "Oscar Wilde’s Gothic novel of art, beauty and corruption — the Preface and all twenty chapters of Dorian Gray’s portrait — complete in twenty-one reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "82ca9779e55fcbb34166bb73edee1366dde53ae55ffb193f69c402786b3aaf7e",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #174. Oscar Wilde (1854–1900) published The Picture of Dorian Gray in book form in 1891; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Oscar Wilde’s Gothic novel of art, beauty and corruption — the Preface and all twenty chapters of Dorian Gray’s portrait — complete in twenty-one reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #174",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #174. Oscar Wilde (1854–1900) published The Picture of Dorian Gray in book form in 1891; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/174",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/174",
+    "revision": "",
+    "sha256": "82ca9779e55fcbb34166bb73edee1366dde53ae55ffb193f69c402786b3aaf7e"
+  },
+  "artifactSha256": "5ca670e08e5f68f924269d57bec1911fb8aad93cb7d64c63140d34077397d98f"
+}

@@ -3263,6 +3263,25 @@
         "The Happy Prince",
         "The Remarkable Rocket"
       ]
+    },
+    {
+      "id": "the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "pages": 320,
+      "written": "1891",
+      "group": "dark",
+      "rank": 74,
+      "translator": "",
+      "profile": "registry-v133-custom",
+      "description": "Oscar Wilde\u2019s Gothic novel of art, beauty and corruption \u2014 the Preface and all twenty chapters of Dorian Gray\u2019s portrait \u2014 complete in twenty-one reading parts.",
+      "reason": "Oscar Wilde\u2019s Gothic novel absent beside his fairy tales and the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        21,
+        "Preface",
+        "Chapter XX"
+      ]
     }
   ],
   "accepted": [],

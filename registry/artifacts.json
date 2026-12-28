@@ -6558,5 +6558,30 @@
         "sha256": "97c02bdb47f473c97df169f4aac9d249aec9fea0895ee880f2990273719fe32f"
       }
     ]
+  },
+  "the-picture-of-dorian-gray": {
+    "artifactSha256": "5ca670e08e5f68f924269d57bec1911fb8aad93cb7d64c63140d34077397d98f",
+    "files": [
+      {
+        "path": "data/the-picture-of-dorian-gray/all.json",
+        "bytes": 461508,
+        "sha256": "0e7d23ffaa412d3c7a61f238224168c3a8728a3aef2efbbb4bffdcec0557aac7"
+      },
+      {
+        "path": "data/the-picture-of-dorian-gray/meta.json",
+        "bytes": 1671,
+        "sha256": "5e67f213da1bc161e294a1e6d3785e166b6488ba9853d2acfc0df1b38c6d9cfb"
+      },
+      {
+        "path": "data/the-picture-of-dorian-gray/the-picture-of-dorian-gray.json",
+        "bytes": 459867,
+        "sha256": "ee0fad8c09bc478bc1a6221759498c244d5453251fa3be756e3737e3de1450b7"
+      },
+      {
+        "path": "assets/covers/the-picture-of-dorian-gray.jpg",
+        "bytes": 29669,
+        "sha256": "b0751725538f1ebc7e5eec990d02976f35ae35e3833994d4002d926c00b7c1e7"
+      }
+    ]
   }
 }
