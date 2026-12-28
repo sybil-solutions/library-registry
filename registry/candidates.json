@@ -3203,6 +3203,26 @@
         "Chapter I \u2014 The Experiment",
         "Chapter VIII \u2014 The Fragments"
       ]
+    },
+    {
+      "id": "allan-quatermain",
+      "title": "Allan Quatermain",
+      "author": "H. Rider Haggard",
+      "pages": 460,
+      "written": "1887",
+      "group": "classics",
+      "rank": 117,
+      "translator": "",
+      "profile": "registry-v130-custom",
+      "description": "H. Rider Haggard\u2019s 1887 sequel to King Solomon\u2019s Mines \u2014 introduction, all twenty-four chapters of Allan Quatermain\u2019s final African adventure, George Curtis\u2019s note and the authorities \u2014 complete in twenty-seven reading parts.",
+      "reason": "H. Rider Haggard\u2019s Allan Quatermain absent beside King Solomon\u2019s Mines and She on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        27,
+        "Introduction",
+        "Chapter I \u2014 The Consul\u2019s Yarn",
+        "Authorities"
+      ]
     }
   ],
   "accepted": [],

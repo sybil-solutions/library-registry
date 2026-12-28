@@ -6483,5 +6483,30 @@
         "sha256": "7bb0a886b8182c1ce3f1d1a5728996bb748e1ee6d9040a86440ebce89ce80ba3"
       }
     ]
+  },
+  "allan-quatermain": {
+    "artifactSha256": "38dda17f32f74db73cc6e10def7e5294cd1dfeb72a6aab00ef3a54744de7127b",
+    "files": [
+      {
+        "path": "data/allan-quatermain/all.json",
+        "bytes": 599676,
+        "sha256": "736db72c9a0caaa831ef3c26e5869fe52a0606ea3ce8d9ea0fa2e47cdf100289"
+      },
+      {
+        "path": "data/allan-quatermain/allan-quatermain.json",
+        "bytes": 597304,
+        "sha256": "e675960adc7ab29053c233d31d4e94c0d96205257d6ba35aeae9319d20b8cd46"
+      },
+      {
+        "path": "data/allan-quatermain/meta.json",
+        "bytes": 2402,
+        "sha256": "1b910245ec1eb27da2486f7907afbc90c1a67d968f1915e06f1752efc7b88839"
+      },
+      {
+        "path": "assets/covers/allan-quatermain.jpg",
+        "bytes": 23655,
+        "sha256": "9fcfedc0b1d071e54d4fdedbb172795e3bdf4f6f1c226b3f68cf6487e2334131"
+      }
+    ]
   }
 }

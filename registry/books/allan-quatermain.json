@@ -1,0 +1,37 @@
+{
+  "id": "allan-quatermain",
+  "book": "allan-quatermain",
+  "title": "Allan Quatermain",
+  "author": "H. Rider Haggard",
+  "translator": "",
+  "written": "1887",
+  "pages": 460,
+  "parts": 27,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 117,
+  "cover": "assets/covers/allan-quatermain.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/711",
+  "license": "Public domain in the USA · Project Gutenberg #711",
+  "description": "H. Rider Haggard’s 1887 sequel to King Solomon’s Mines — introduction, all twenty-four chapters of Allan Quatermain’s final African adventure, George Curtis’s note and the authorities — complete in twenty-seven reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "8efd98d046f3c8562adeb63108e91a6a60496b0a9526ff7554b4f40cf6cabbaf",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #711. H. Rider Haggard (1856–1925) published Allan Quatermain in 1887; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "H. Rider Haggard’s 1887 sequel to King Solomon’s Mines — introduction, all twenty-four chapters of Allan Quatermain’s final African adventure, George Curtis’s note and the authorities — complete in twenty-seven reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #711",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #711. H. Rider Haggard (1856–1925) published Allan Quatermain in 1887; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/711",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/711",
+    "revision": "",
+    "sha256": "8efd98d046f3c8562adeb63108e91a6a60496b0a9526ff7554b4f40cf6cabbaf"
+  },
+  "artifactSha256": "38dda17f32f74db73cc6e10def7e5294cd1dfeb72a6aab00ef3a54744de7127b"
+}
