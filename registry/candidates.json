@@ -3244,6 +3244,25 @@
         "Book V \u2014 Crookback",
         "Footnotes"
       ]
+    },
+    {
+      "id": "the-happy-prince",
+      "title": "The Happy Prince and Other Tales",
+      "author": "Oscar Wilde",
+      "pages": 90,
+      "written": "1888",
+      "group": "classics",
+      "rank": 119,
+      "translator": "",
+      "profile": "registry-v132-custom",
+      "description": "Oscar Wilde\u2019s five literary fairy tales \u2014 The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend and The Remarkable Rocket \u2014 complete in five reading parts.",
+      "reason": "Oscar Wilde\u2019s classic fairy-tale collection absent from the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        5,
+        "The Happy Prince",
+        "The Remarkable Rocket"
+      ]
     }
   ],
   "accepted": [],

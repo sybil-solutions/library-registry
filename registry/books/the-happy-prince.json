@@ -1,0 +1,37 @@
+{
+  "id": "the-happy-prince",
+  "book": "the-happy-prince",
+  "title": "The Happy Prince and Other Tales",
+  "author": "Oscar Wilde",
+  "translator": "",
+  "written": "1888",
+  "pages": 90,
+  "parts": 5,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 119,
+  "cover": "assets/covers/the-happy-prince.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/902",
+  "license": "Public domain in the USA · Project Gutenberg #902",
+  "description": "Oscar Wilde’s five literary fairy tales — The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend and The Remarkable Rocket — complete in five reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "8926a499152ff25a236056bb41b9ac406cde4d1fa41b6a861da7be55180aa3f2",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #902. Oscar Wilde (1854–1900) published The Happy Prince and Other Tales in 1888; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Oscar Wilde’s five literary fairy tales — The Happy Prince, The Nightingale and the Rose, The Selfish Giant, The Devoted Friend and The Remarkable Rocket — complete in five reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #902",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #902. Oscar Wilde (1854–1900) published The Happy Prince and Other Tales in 1888; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/902",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/902",
+    "revision": "",
+    "sha256": "8926a499152ff25a236056bb41b9ac406cde4d1fa41b6a861da7be55180aa3f2"
+  },
+  "artifactSha256": "aa9541304aded43e1ba73660f7e6aabec4925e736f49e4ea1098e459cf1cd764"
+}

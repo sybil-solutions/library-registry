@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **251 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **252 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -136,6 +136,7 @@ The requested reading list contains **51 new titles**, plus the existing La Vita
 - **The Great God Pan** — Arthur Machen: Public domain in the USA · Project Gutenberg #389; [Project Gutenberg #389](https://www.gutenberg.org/ebooks/389).
 - **The Three Impostors** — Arthur Machen: Public domain in the USA · Project Gutenberg #35517; [Project Gutenberg #35517](https://www.gutenberg.org/ebooks/35517).
 - **The Master of Ballantrae** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #864; [Project Gutenberg #864](https://www.gutenberg.org/ebooks/864).
+- **The Happy Prince and Other Tales** — Oscar Wilde: Public domain in the USA · Project Gutenberg #902; [Project Gutenberg #902](https://www.gutenberg.org/ebooks/902).
 - **The Black Arrow** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #848; [Project Gutenberg #848](https://www.gutenberg.org/ebooks/848).
 - **Kidnapped** — Robert Louis Stevenson: Public domain in the USA · Project Gutenberg #421; [Project Gutenberg #421](https://www.gutenberg.org/ebooks/421).
 - **Allan Quatermain** — H. Rider Haggard: Public domain in the USA · Project Gutenberg #711; [Project Gutenberg #711](https://www.gutenberg.org/ebooks/711).

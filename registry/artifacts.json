@@ -6533,5 +6533,30 @@
         "sha256": "c0013a8e88f2505da5a0ee542a24803ddf281bb6c818e26a9c5a2e90a9db251e"
       }
     ]
+  },
+  "the-happy-prince": {
+    "artifactSha256": "aa9541304aded43e1ba73660f7e6aabec4925e736f49e4ea1098e459cf1cd764",
+    "files": [
+      {
+        "path": "data/the-happy-prince/all.json",
+        "bytes": 95369,
+        "sha256": "537acec0c7b1e577695343a9311149b8e125f55a7a40fae8af2ad026db1e6381"
+      },
+      {
+        "path": "data/the-happy-prince/meta.json",
+        "bytes": 1529,
+        "sha256": "e93e05ad5be2dcc1dcfa10b18738e1df1b6a6555c1d41786b4abab7e901c41c9"
+      },
+      {
+        "path": "data/the-happy-prince/the-happy-prince.json",
+        "bytes": 93868,
+        "sha256": "51ae633705d7d58ce70d22df42707ffec94228569dc230278b104d476a52e92c"
+      },
+      {
+        "path": "assets/covers/the-happy-prince.jpg",
+        "bytes": 15334,
+        "sha256": "97c02bdb47f473c97df169f4aac9d249aec9fea0895ee880f2990273719fe32f"
+      }
+    ]
   }
 }
