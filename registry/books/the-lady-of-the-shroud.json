@@ -1,0 +1,37 @@
+{
+  "id": "the-lady-of-the-shroud",
+  "book": "the-lady-of-the-shroud",
+  "title": "The Lady of the Shroud",
+  "author": "Bram Stoker",
+  "translator": "",
+  "written": "1909",
+  "pages": 450,
+  "parts": 11,
+  "group": "Dark literature",
+  "groupId": "dark",
+  "rank": 72,
+  "cover": "assets/covers/the-lady-of-the-shroud.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3095",
+  "license": "Public domain in the USA · Project Gutenberg #3095",
+  "description": "Bram Stoker’s 1909 Gothic adventure novel — the framing journal of occultism, all nine books from The Will of Roger Melton to Balka, and the author’s footnotes — complete in eleven reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "cb471595aa649d22a0edae82b704db81cfa9010f0fa8e2823a8cbe3fc645b586",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #3095. Bram Stoker (1847–1912) published The Lady of the Shroud in 1909; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Bram Stoker’s 1909 Gothic adventure novel — the framing journal of occultism, all nine books from The Will of Roger Melton to Balka, and the author’s footnotes — complete in eleven reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #3095",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #3095. Bram Stoker (1847–1912) published The Lady of the Shroud in 1909; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/3095",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3095",
+    "revision": "",
+    "sha256": "cb471595aa649d22a0edae82b704db81cfa9010f0fa8e2823a8cbe3fc645b586"
+  },
+  "artifactSha256": "e79b1310ea0a0f1cc96c0d0e5ec287a20772263ca52d85c4f451490831224758"
+}

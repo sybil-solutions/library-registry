@@ -6408,5 +6408,30 @@
         "sha256": "929aa2565088d691112927ceab94071ef7a1d4afc8652a93e16f9c2e2ffe760f"
       }
     ]
+  },
+  "the-lady-of-the-shroud": {
+    "artifactSha256": "e79b1310ea0a0f1cc96c0d0e5ec287a20772263ca52d85c4f451490831224758",
+    "files": [
+      {
+        "path": "data/the-lady-of-the-shroud/all.json",
+        "bytes": 723856,
+        "sha256": "2aad1f2f1571d0879629039c592ef9fff4ea83687b32fe88bbdf8d9b7dac6271"
+      },
+      {
+        "path": "data/the-lady-of-the-shroud/meta.json",
+        "bytes": 1769,
+        "sha256": "d084ae60fb18293ac7dd043ed2372727f4184eb773a75447ed0d2245b025dde4"
+      },
+      {
+        "path": "data/the-lady-of-the-shroud/the-lady-of-the-shroud.json",
+        "bytes": 722117,
+        "sha256": "606b061e2ea7ef66140cc63c19c878cee12d25d70299a57df940a15f3b2d1ab5"
+      },
+      {
+        "path": "assets/covers/the-lady-of-the-shroud.jpg",
+        "bytes": 12689,
+        "sha256": "dc9ecebc4de4630c69180a3e29381b8c5258d1883418669869053c2840fb3f5c"
+      }
+    ]
   }
 }

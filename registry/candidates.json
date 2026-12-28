@@ -3146,6 +3146,25 @@
         "Introduction",
         "Chapter XX \u2014 Found"
       ]
+    },
+    {
+      "id": "the-lady-of-the-shroud",
+      "title": "The Lady of the Shroud",
+      "author": "Bram Stoker",
+      "pages": 450,
+      "written": "1909",
+      "group": "dark",
+      "rank": 72,
+      "translator": "",
+      "profile": "registry-v127-custom",
+      "description": "Bram Stoker\u2019s 1909 Gothic adventure novel \u2014 the framing journal of occultism, all nine books from The Will of Roger Melton to Balka, and the author\u2019s footnotes \u2014 complete in eleven reading parts.",
+      "reason": "Bram Stoker\u2019s Gothic novel absent beside Dracula, Dracula\u2019s Guest and The Mystery of the Sea on the dark literature shelf.",
+      "status": "accepted",
+      "expect": [
+        11,
+        "From \u201cThe Journal of Occultism\u201d Mid-January, 1907",
+        "Footnotes"
+      ]
     }
   ],
   "accepted": [],
