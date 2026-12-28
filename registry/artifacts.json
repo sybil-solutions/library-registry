@@ -6333,5 +6333,30 @@
         "sha256": "cb78f8733ad04c85859233d3339ccc5e4016415c4634ab92e2f2e8e5eca0ac9f"
       }
     ]
+  },
+  "the-jungle-book": {
+    "artifactSha256": "0bc1b6e944cf1f0c866960f4e707919fe032d92c338314d5472c0871cd2d1d43",
+    "files": [
+      {
+        "path": "data/the-jungle-book/all.json",
+        "bytes": 298588,
+        "sha256": "162e768d3dd27f35fda97d06c970b378498f4966ec7f4de569d2c99ce64a4b02"
+      },
+      {
+        "path": "data/the-jungle-book/meta.json",
+        "bytes": 1867,
+        "sha256": "aea00d5276e8b9f4ead476bd73606e10e16e7299778a5f9abb88f3ba16dd7764"
+      },
+      {
+        "path": "data/the-jungle-book/the-jungle-book.json",
+        "bytes": 296751,
+        "sha256": "ed47f246b9be9eda474d4d0327a68ece38f0bf2cbed8793acc5def946fe78da5"
+      },
+      {
+        "path": "assets/covers/the-jungle-book.jpg",
+        "bytes": 19666,
+        "sha256": "822f24615e63b9dbfae58711b64dd8b00660bd1b72c2665e489d06eb93f6bbc7"
+      }
+    ]
   }
 }

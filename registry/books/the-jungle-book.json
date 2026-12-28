@@ -1,0 +1,37 @@
+{
+  "id": "the-jungle-book",
+  "book": "the-jungle-book",
+  "title": "The Jungle Book",
+  "author": "Rudyard Kipling",
+  "translator": "",
+  "written": "1894",
+  "pages": 200,
+  "parts": 14,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 113,
+  "cover": "assets/covers/the-jungle-book.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/236",
+  "license": "Public domain in the USA · Project Gutenberg #236",
+  "description": "Rudyard Kipling’s 1894 collection of Mowgli stories, animal tales and verses — Mowgli’s Brothers, Kaa’s Hunting, Tiger! Tiger!, The White Seal, Rikki-Tikki-Tavi, Toomai of the Elephants and Her Majesty’s Servants — with all their songs, complete in fourteen reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "0ec006f6cad95b49df5790a45d15a503a07e8fe5b9db9c8cecc922bd77b15844",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #236. Rudyard Kipling (1865–1936) published The Jungle Book in 1894; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Rudyard Kipling’s 1894 collection of Mowgli stories, animal tales and verses — Mowgli’s Brothers, Kaa’s Hunting, Tiger! Tiger!, The White Seal, Rikki-Tikki-Tavi, Toomai of the Elephants and Her Majesty’s Servants — with all their songs, complete in fourteen reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #236",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #236. Rudyard Kipling (1865–1936) published The Jungle Book in 1894; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/236",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/236",
+    "revision": "",
+    "sha256": "0ec006f6cad95b49df5790a45d15a503a07e8fe5b9db9c8cecc922bd77b15844"
+  },
+  "artifactSha256": "0bc1b6e944cf1f0c866960f4e707919fe032d92c338314d5472c0871cd2d1d43"
+}

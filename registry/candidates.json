@@ -3087,6 +3087,25 @@
         "Chapter I \u2014 Of Progress and the Smallways Family",
         "The Epilogue"
       ]
+    },
+    {
+      "id": "the-jungle-book",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "pages": 200,
+      "written": "1894",
+      "group": "classics",
+      "rank": 113,
+      "translator": "",
+      "profile": "registry-v124-custom",
+      "description": "Rudyard Kipling\u2019s 1894 collection of Mowgli stories, animal tales and verses \u2014 Mowgli\u2019s Brothers, Kaa\u2019s Hunting, Tiger! Tiger!, The White Seal, Rikki-Tikki-Tavi, Toomai of the Elephants and Her Majesty\u2019s Servants \u2014 with all their songs, complete in fourteen reading parts.",
+      "reason": "Rudyard Kipling\u2019s classic story collection absent from the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        14,
+        "Mowgli\u2019s Brothers",
+        "Parade Song of the Camp Animals"
+      ]
     }
   ],
   "accepted": [],
