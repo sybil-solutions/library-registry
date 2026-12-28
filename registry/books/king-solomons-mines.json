@@ -1,0 +1,37 @@
+{
+  "id": "king-solomons-mines",
+  "book": "king-solomons-mines",
+  "title": "King Solomon's Mines",
+  "author": "H. Rider Haggard",
+  "translator": "",
+  "written": "1885",
+  "pages": 280,
+  "parts": 23,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 115,
+  "cover": "assets/covers/king-solomons-mines.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2166",
+  "license": "Public domain in the USA · Project Gutenberg #2166",
+  "description": "H. Rider Haggard’s 1885 adventure of Allan Quatermain, Sir Henry Curtis and Umbopa in search of Solomon’s treasure, complete with author’s note, post scriptum, introduction and all twenty chapters.",
+  "downloadUrl": "",
+  "sourceSha256": "f315767e10720ab1e562ef79e82afdc02c81538b2b52f84e5f8b02b880f9b7be",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #2166. H. Rider Haggard (1856–1925) published King Solomon’s Mines in 1885; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "H. Rider Haggard’s 1885 adventure of Allan Quatermain, Sir Henry Curtis and Umbopa in search of Solomon’s treasure, complete with author’s note, post scriptum, introduction and all twenty chapters.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #2166",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #2166. H. Rider Haggard (1856–1925) published King Solomon’s Mines in 1885; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/2166",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2166",
+    "revision": "",
+    "sha256": "f315767e10720ab1e562ef79e82afdc02c81538b2b52f84e5f8b02b880f9b7be"
+  },
+  "artifactSha256": "1e05c8d767e76d7a5d6d5cd7cb95315cb76e27aeceefe24a8bd216cc19de38b7"
+}

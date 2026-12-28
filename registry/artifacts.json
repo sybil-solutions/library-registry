@@ -6383,5 +6383,30 @@
         "sha256": "b9bb1f53250a36693d31caca6ede20b4eacb445e978d9bf3f7275d9f333c90e2"
       }
     ]
+  },
+  "king-solomons-mines": {
+    "artifactSha256": "1e05c8d767e76d7a5d6d5cd7cb95315cb76e27aeceefe24a8bd216cc19de38b7",
+    "files": [
+      {
+        "path": "data/king-solomons-mines/all.json",
+        "bytes": 476440,
+        "sha256": "a131ea9bc291dc3242568f45fb44d39fb9e82b51c8718c73a32c87a3cb6768bf"
+      },
+      {
+        "path": "data/king-solomons-mines/king-solomons-mines.json",
+        "bytes": 474265,
+        "sha256": "75e8156ad49ce13e9dbc95a30ae653b474e7428641f6eec09c743f74b9ed66ed"
+      },
+      {
+        "path": "data/king-solomons-mines/meta.json",
+        "bytes": 2205,
+        "sha256": "629b66e6cb72f3ab6b8cfa61329ea83f693c163fcd0e530b496a6170122ce945"
+      },
+      {
+        "path": "assets/covers/king-solomons-mines.jpg",
+        "bytes": 15695,
+        "sha256": "929aa2565088d691112927ceab94071ef7a1d4afc8652a93e16f9c2e2ffe760f"
+      }
+    ]
   }
 }

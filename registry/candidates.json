@@ -3125,6 +3125,27 @@
         "How Fear Came",
         "The Outsong"
       ]
+    },
+    {
+      "id": "king-solomons-mines",
+      "title": "King Solomon's Mines",
+      "author": "H. Rider Haggard",
+      "pages": 280,
+      "written": "1885",
+      "group": "classics",
+      "rank": 115,
+      "translator": "",
+      "profile": "registry-v126-custom",
+      "description": "H. Rider Haggard\u2019s 1885 adventure of Allan Quatermain, Sir Henry Curtis and Umbopa in search of Solomon\u2019s treasure, complete with author\u2019s note, post scriptum, introduction and all twenty chapters.",
+      "reason": "H. Rider Haggard\u2019s classic adventure novel absent from the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        23,
+        "Author\u2019s Note",
+        "Post Scriptum",
+        "Introduction",
+        "Chapter XX \u2014 Found"
+      ]
     }
   ],
   "accepted": [],
