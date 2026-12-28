@@ -6358,5 +6358,30 @@
         "sha256": "822f24615e63b9dbfae58711b64dd8b00660bd1b72c2665e489d06eb93f6bbc7"
       }
     ]
+  },
+  "the-second-jungle-book": {
+    "artifactSha256": "5d1799e657a1c7c77293cd2d44079fa6eb52583ededa821ff198e082670aaa39",
+    "files": [
+      {
+        "path": "data/the-second-jungle-book/all.json",
+        "bytes": 368199,
+        "sha256": "a9448f5a2bb40cbd40bd5b49fec95a9a680bdae169e400f015d2f073ae9c564d"
+      },
+      {
+        "path": "data/the-second-jungle-book/meta.json",
+        "bytes": 1780,
+        "sha256": "d86dc15941281e82233107d1e1ba578caa768f95e20678b7695c3db2fdf43fea"
+      },
+      {
+        "path": "data/the-second-jungle-book/the-second-jungle-book.json",
+        "bytes": 366449,
+        "sha256": "40a6e65fc4a6a9abb39202faffb202be783fa468e5fae7a31824934e3fdaf247"
+      },
+      {
+        "path": "assets/covers/the-second-jungle-book.jpg",
+        "bytes": 13211,
+        "sha256": "b9bb1f53250a36693d31caca6ede20b4eacb445e978d9bf3f7275d9f333c90e2"
+      }
+    ]
   }
 }

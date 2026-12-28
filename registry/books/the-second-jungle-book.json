@@ -1,0 +1,37 @@
+{
+  "id": "the-second-jungle-book",
+  "book": "the-second-jungle-book",
+  "title": "The Second Jungle Book",
+  "author": "Rudyard Kipling",
+  "translator": "",
+  "written": "1895",
+  "pages": 220,
+  "parts": 16,
+  "group": "Public-domain classics",
+  "groupId": "classics",
+  "rank": 114,
+  "cover": "assets/covers/the-second-jungle-book.jpg",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1937",
+  "license": "Public domain in the USA · Project Gutenberg #1937",
+  "description": "Rudyard Kipling’s 1895 second Jungle Book — How Fear Came, Letting in the Jungle, The King’s Ankus, Quiquern, Red Dog, The Spring Running and their accompanying songs — complete in sixteen reading parts.",
+  "downloadUrl": "",
+  "sourceSha256": "8a1e727f8d65dc339e4cfd52f1effb1873134aca30a52811fc1128c0c63d070d",
+  "repoUrl": "",
+  "copyright": "Public domain in the USA · Project Gutenberg #1937. Rudyard Kipling (1865–1936) published The Second Jungle Book in 1895; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+  "editionNote": "Rudyard Kipling’s 1895 second Jungle Book — How Fear Came, Letting in the Jungle, The King’s Ankus, Quiquern, Red Dog, The Spring Running and their accompanying songs — complete in sixteen reading parts.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "Public domain in the USA · Project Gutenberg #1937",
+    "jurisdiction": "US",
+    "basis": "Public domain in the USA · Project Gutenberg #1937. Rudyard Kipling (1865–1936) published The Second Jungle Book in 1895; Project Gutenberg declares this eBook public domain in the USA. Project Gutenberg’s licence notice is omitted from the reading text.",
+    "checked": "2026-12-28"
+  },
+  "source": "https://www.gutenberg.org/ebooks/1937",
+  "sourcePin": {
+    "kind": "project-gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1937",
+    "revision": "",
+    "sha256": "8a1e727f8d65dc339e4cfd52f1effb1873134aca30a52811fc1128c0c63d070d"
+  },
+  "artifactSha256": "5d1799e657a1c7c77293cd2d44079fa6eb52583ededa821ff198e082670aaa39"
+}

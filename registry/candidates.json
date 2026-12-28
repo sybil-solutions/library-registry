@@ -3106,6 +3106,25 @@
         "Mowgli\u2019s Brothers",
         "Parade Song of the Camp Animals"
       ]
+    },
+    {
+      "id": "the-second-jungle-book",
+      "title": "The Second Jungle Book",
+      "author": "Rudyard Kipling",
+      "pages": 220,
+      "written": "1895",
+      "group": "classics",
+      "rank": 114,
+      "translator": "",
+      "profile": "registry-v125-custom",
+      "description": "Rudyard Kipling\u2019s 1895 second Jungle Book \u2014 How Fear Came, Letting in the Jungle, The King\u2019s Ankus, Quiquern, Red Dog, The Spring Running and their accompanying songs \u2014 complete in sixteen reading parts.",
+      "reason": "Rudyard Kipling\u2019s second Jungle Book absent beside The Jungle Book on the public-domain classics shelf.",
+      "status": "accepted",
+      "expect": [
+        16,
+        "How Fear Came",
+        "The Outsong"
+      ]
     }
   ],
   "accepted": [],
