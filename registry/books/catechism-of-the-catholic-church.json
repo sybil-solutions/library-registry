@@ -1,0 +1,38 @@
+{
+  "id": "catechism-of-the-catholic-church",
+  "book": "catechism-of-the-catholic-church",
+  "title": "Catechism of the Catholic Church",
+  "author": "Catholic Church",
+  "translator": "United States Conference of Catholic Bishops · Libreria Editrice Vaticana",
+  "written": "1992",
+  "pages": 925,
+  "parts": 114,
+  "group": "Ancient & religious",
+  "groupId": "ancient",
+  "rank": 30,
+  "cover": "assets/covers/catechism-of-the-catholic-church.jpg",
+  "sourceUrl": "https://www.scborromeo.org/ccc/ccc_toc.htm",
+  "license": "© Libreria Editrice Vaticana · USCCB English translation · all rights reserved · source posted with permission (APSA case 130389)",
+  "description": "The complete Second Edition English text of the Catechism of the Catholic Church, with the Apostolic Letter Laetamur Magnopere, the Apostolic Constitution Fidei Depositum, the Prologue, all four parts and paragraphs 1–2865, the Credo and Ten Commandments charts, Abbreviations, and the 2018 revision of paragraph 2267.",
+  "downloadUrl": "",
+  "sourceSha256": "",
+  "repoUrl": "",
+  "copyright": "English translation for the United States © 1994, 1997 United States Conference of Catholic Bishops—Libreria Editrice Vaticana; Latin text © 1994, 1997 Libreria Editrice Vaticana. Second Edition revised according to the 1997 Latin text, with the 2018 revision of paragraph 2267 promulgated by Pope Francis. Mounted from the Vatican-approved text posted by Saint Charles Borromeo Catholic Church under Amministrazione Del Patrimonio Della Sede Apostolica case number 130389; attribution and all rights reserved notices retained. This is not a public-domain or openly licensed edition.",
+  "editionNote": "The complete Second Edition English text of the Catechism of the Catholic Church, with the Apostolic Letter Laetamur Magnopere, the Apostolic Constitution Fidei Depositum, the Prologue, all four parts and paragraphs 1–2865, the Credo and Ten Commandments charts, Abbreviations, and the 2018 revision of paragraph 2267.",
+  "parser": "registry-v1",
+  "rights": {
+    "license": "© Libreria Editrice Vaticana · USCCB English translation · all rights reserved · source posted with permission (APSA case 130389)",
+    "jurisdiction": "US",
+    "basis": "English translation for the United States © 1994, 1997 United States Conference of Catholic Bishops—Libreria Editrice Vaticana; Latin text © 1994, 1997 Libreria Editrice Vaticana. Second Edition revised according to the 1997 Latin text, with the 2018 revision of paragraph 2267 promulgated by Pope Francis. Mounted from the Vatican-approved text posted by Saint Charles Borromeo Catholic Church under Amministrazione Del Patrimonio Della Sede Apostolica case number 130389; attribution and all rights reserved notices retained. This is not a public-domain or openly licensed edition.",
+    "checked": "2026-12-31"
+  },
+  "source": "https://www.scborromeo.org/ccc/ccc_toc.htm",
+  "artifactSha256": "ef062104d16f49118446a1d3e9a69de1bc990e8803283d9717b707b2ec70b207",
+  "sourcePin": {
+    "kind": "url",
+    "url": "https://www.scborromeo.org/ccc/ccc_toc.htm",
+    "revision": "",
+    "sha256": "ef062104d16f49118446a1d3e9a69de1bc990e8803283d9717b707b2ec70b207",
+    "pinBasis": "Normalized 114-part reading artifact from the Vatican-approved Second Edition HTML pages (Amministrazione Del Patrimonio Della Sede Apostolica case number 130389); every paragraph 1–2865 verified exactly once."
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Scope
 
-The Library contains **254 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
+The Library contains **256 complete English reading editions**, plus one clearly labelled permission-limited preview (*When Demons Surface — Chapter One Preview*), following the Bible reader's navigation and reading UI. Every entry is stored locally with its source reference, licence, real cover assets, and reading-part structure. There are no summaries, placeholder transcriptions, or machine translations.
 
 Public-domain notices refer primarily to the United States. Check your local laws before downloading or redistributing a work. Standard Ebooks’ editorial contributions are CC0. Original image assets are downloaded from their named editions, not generated or replaced by screenshots.
 
@@ -1786,3 +1786,10 @@ Literata © 2022 The Literata Project Authors. Inter © 2016 The Inter Project A
 ## Reader code
 
 Navigation, pagination and reader interactions are adapted from [Bible for Omarchy](https://github.com/sybil-solutions/omarchy-bible), also MIT-licensed. The Library is a separate application with separate Cloudflare and local-storage keys. It does not modify Bible.sybilsolutions.ai or its saved data.
+
+### Catechism of the Catholic Church — Catholic Church
+
+- **Edition/translation:** Second Edition English translation for the United States (1994; revised according to the 1997 Latin text, with the 2018 revision of paragraph 2267), United States Conference of Catholic Bishops and Libreria Editrice Vaticana
+- **Source:** [Saint Charles Borromeo Catholic Church, Vatican-approved online edition](https://www.scborromeo.org/ccc/ccc_toc.htm)
+- **Licence:** © Libreria Editrice Vaticana · USCCB English translation · all rights reserved · source posted with permission (APSA case 130389). This is a protected reference edition, not public domain or openly licensed.
+- **Coverage:** Apostolic Letter Laetamur Magnopere, Apostolic Constitution Fidei Depositum, Prologue, all four parts and every numbered paragraph 1–2865, the Credo and Ten Commandments charts, and Abbreviations (114 reading parts); all 2,865 paragraphs verified once.

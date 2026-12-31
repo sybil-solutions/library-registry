@@ -1,6 +1,6 @@
 # Requested reading list: source and rights audit
 
-The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **254 complete English editions** after adding verified Project Gutenberg public-domain classics. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
+The requested reading list contains **51 new titles**, plus the existing La Vita Nuova: **52 unique works**. All **38** reading-list works with reusable complete English editions are included, and the Library holds **256 complete English editions** after adding verified Project Gutenberg public-domain classics and the complete Second Edition Catechism of the Catholic Church. One additional clearly labelled, permission-limited preview is carried alongside them (*When Demons Surface — Chapter One Preview* by Steve Dabbs, used by permission of Baker Books). The remaining **14** reading-list works are not accompanied by excerpts, summaries, generated covers, or protected mirrors.
 
 ## Complete local editions
 
@@ -356,6 +356,10 @@ Andrew Hurley’s English translation, introduction and notes are protected; no 
 Project Gutenberg #7849 carries David Wyllie’s translation under a translator copyright notice (“Translation Copyright © by David Wyllie”), not a public-domain release; Project Gutenberg #5200 of Metamorphosis carries the same restriction. The Library therefore keeps only Ian Johnston’s explicitly public-domain Kafka translations.
 
 [Authorized edition](https://www.gutenberg.org/ebooks/7849)
+
+## Licensed reference edition
+
+***Catechism of the Catholic Church*** (Second Edition English translation for the United States, Libreria Editrice Vaticana / USCCB) is included complete at the explicit request of the library owner. It is not public domain or openly licensed: the copyright notice reserves all rights, and the Vatican-approved source posted by Saint Charles Borromeo Catholic Church carries permission from Amministrazione Del Patrimonio Della Sede Apostolica (case number 130389). Attribution, source provenance and all rights notices are retained; all 2,865 numbered paragraphs are present exactly once, with paragraph 2267 in its 2018 revised form.
 
 ## Special licensing note
 
